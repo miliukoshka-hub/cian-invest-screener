@@ -1,6 +1,6 @@
 ---
 name: Обслуживание проекта «Инвестиционный скринер ЦИАН»
-description: "Единый навык проекта cian-invest-screener: карта файлов, запуск и перезапуск локального сервера, внесение изменений в дашборд, калькулятор, ядро скоринга и расширение, полная методика инвестиционного расчёта аренды и флиппинга с налогами и отчётами, проверки ошибок, обновление README и подготовка публикации на GitHub."
+description: "Единый навык проекта cian-invest-screener: карта файлов, запуск и перезапуск локального сервера, внесение изменений в дашборд, калькулятор, ядро скоринга и сбор через Selenium, полная методика инвестиционного расчёта аренды и флиппинга с налогами и отчётами, проверки ошибок, обновление README и подготовка публикации на GitHub."
 ---
 
 # Назначение навыка
@@ -122,10 +122,12 @@ description: "Единый навык проекта cian-invest-screener: ка�
 | `start-parser.bat` | Запуск сервера и открытие дашборда (Windows) | Абсолютный путь к Node.js |
 | `parser/server.js` | HTTP-сервер, API, статика, Excel, архив | Маршруты, CORS, передача `strategy` в скоринг |
 | `parser/cian-scraper-core.js` | Разбор карточек, ликвидность, этажи, скоринг | `scoreInvestments()`, `buildCianSearchUrl()`, `parseCianHtmlOrJson()` |
+| `parser/cian-selenium.js` | Сбор текущей выдачи ЦИАН через Selenium + Chrome | `collectCianListings()` |
+| `parser/cian-card-extractor.js` | Извлечение полей видимых карточек на странице | `collectVisibleCianCards()` |
 | `parser/excel-export.js` | Генерация `.xlsx` на `fflate` | Колонки и форматирование |
 | `parser/listings-archive.js` | Архив уникальных объектов, отметки 🆕 | Дедупликация |
 | `parser/sync-live-data.js` | Синхронизация снимков выдачи | Источники данных |
-| `chrome-extension/cian-collector/` | Расширение: сбор видимых карточек ЦИАН | `popup.js` (`readDashboardSettings()`), `popup.html`, `manifest.json` |
+| `chrome-extension/cian-collector/` | Запасной ручной сбор с уже открытой вкладки | Не нужен для основного сценария |
 | `data/` | Текущие снимки, CSV/JSON, Excel, архив объектов | Только через код сервера |
 | `templates/` | Анкета объекта, шаблон отчёта, чек-лист | Поля отчёта |
 | `reports/` | Готовые инвестиционные заключения | Новые отчёты по шаблону |
@@ -133,7 +135,7 @@ description: "Единый навык проекта cian-invest-screener: ка�
 | `.opencode/agents/`, `.opencode/skills/` | Агент парсинга, субагент рынка, методика анализа | — |
 | `opencode.json` | MCP-серверы (Node, Playwright, Context7) | Путь к Node.js на другой машине |
 
-Основные API локального сервера: `POST /api/build-url`, `POST /api/browser-import`, `POST /api/search`, `POST /api/recalculate-latest`, `GET /api/latest-results`, `GET /api/export-xlsx`, `GET /api/archive-xlsx`. Статика отдаётся с `Cache-Control: no-store` — после правок в браузере делать `Ctrl+F5`.
+Основные API локального сервера: `POST /api/build-url`, `POST /api/search` (живой сбор через Selenium), `POST /api/browser-import` (запасной импорт карточек), `POST /api/recalculate-latest`, `GET /api/latest-results`, `GET /api/export-xlsx`, `GET /api/archive-xlsx`. Статика отдаётся с `Cache-Control: no-store` — после правок в браузере делать `Ctrl+F5`.
 
 ---
 
@@ -166,7 +168,7 @@ Stop-Process -Id <PID> -Force
 
 Перезапуск сервера — частичное изменение рабочего состояния; выполняй его как часть запрошенной задачи и сообщи пользователю.
 
-Расширение загружается распакованным из `chrome-extension/cian-collector` через `chrome://extensions` → «Режим разработчика». После правки `popup.js` или `manifest.json` расширение нужно перезагрузить в браузере.
+Сбор выдачи идёт через Selenium (`parser/cian-selenium.js`): нужен установленный Google Chrome. Профиль браузера хранится в `%LOCALAPPDATA%\cian-invest-screener\chrome-profile`, без русских букв в пути. После правки `parser/*.js` сервер нужно перезапустить.
 
 ---
 
@@ -182,11 +184,11 @@ Stop-Process -Id <PID> -Force
    - `enrich()` — локальный пересчёт при импорте HTML/оффлайн;
    - `calcData` — передача в калькулятор;
    - массив пресетов и массив применяемых ключей в обработчике `[data-preset]`;
-   - `chrome-extension/cian-collector/popup.js` → `readDashboardSettings()`.
+   - серверный сбор Selenium (`parser/cian-selenium.js` и `parser/cian-card-extractor.js`).
 3. **Калькулятор** — функции глобальные (`calculate()`, `loadPreset()`, `renderSavedTable()`, `exportTableToCSV()`, `applyImportedObject()`). Вердикт и оценка считаются по `strategyChoice`; при `auto` выбирается лучшая стратегия. Новые поля добавляй и в возвращаемый объект `calculate()`, и в таблицу сравнения, и в CSV.
 4. **Ядро скоринга** — `scoreInvestments(items, investorSettings)`. Внутренний `investScore` (отбор 9–10) должен оставаться стабильным и считаться по лучшей из трёх доходностей; выбранная стратегия меняет `bestStrategy`, `recommendedYield` и `recommendation`. Не обнуляй список лотов при выборе аренды.
 5. **Сервер** — не перезаписывай `strategy` принудительно; бери `investorSettings.strategy` с fallback на `filters.analysisStrategy`, иначе `auto`.
-6. **Расширение** — читает настройки из вкладки дашборда; новые поля дашборда обязательно дублируй в `readDashboardSettings()`.
+6. **Сбор ЦИАН** — основной путь: `POST /api/search` → `collectCianListings()`. Настройки инвестора берутся с дашборда в теле запроса. Капча не обходится.
 7. **Документация** — после правки обнови `README.md`, а при изменении интерфейса ещё и `step-by-step-guide.md`; при изменении формул — правила в `AGENTS.md`, этот навык и шаблон отчёта.
 8. **Отчитайся** коротко: что изменено, какие проверки прошли, новый коммит (если публиковали).
 
@@ -202,7 +204,7 @@ Stop-Process -Id <PID> -Force
 
 ### Браузер
 
-Через инструменты `browser` (или Playwright с установленным браузером) открыть обе страницы и проверить:
+Через инструменты `browser` открыть обе страницы и проверить:
 
 - дашборд: `.brand .brand-title` = «Подбор инвестиционных лотов», в `.intro` нет `h2`, `img.naturalWidth` логотипа = 150;
 - есть строки в `#listingContent tbody tr`, таблица не пуста;
@@ -262,7 +264,7 @@ README — лицо проекта. После любой заметной пр�
 | --- | --- | --- |
 | Дашборд не открывается | Сервер не запущен или занят порт 3456 | Запустить `start-parser.bat`, проверить порт |
 | Старые цифры после правки | HTML закэширован браузером; `parser/*.js` загружены в память | `Ctrl+F5`; перезапустить сервер |
-| Расширение не передаёт новое поле | Не обновлён `readDashboardSettings()` | Добавить поле в `popup.js`, перезагрузить расширение |
+| Chrome не стартует из Selenium или страница белая | Нет бинарника Chrome, занят профиль или путь профиля с русскими буквами | Проверить путь к Chrome и профиль `%LOCALAPPDATA%\cian-invest-screener\chrome-profile` |
 | Список лотов пуст после выбора стратегии | Стратегия случайно применена к внутреннему `investScore` | Вернуть отбор к max из трёх доходностей |
 | В вердикте снова низкая оценка по аренде | Вердикт считается не по `strategyChoice` | Проверить `calculate()` и передачу `strategy` в `calcData` |
 | Excel не открывается | Использован не `.xlsx`, а CSV/другая библиотека | `parser/excel-export.js` + `fflate` |

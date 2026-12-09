@@ -57,6 +57,73 @@ function seedExistingRecords() {
   return [...seeded.values()];
 }
 
+const DAILY_NEW_LIMIT = 20;
+
+function localDay(value) {
+  const date = value instanceof Date ? value : new Date(value);
+  if (Number.isNaN(date.getTime())) return '';
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${date.getFullYear()}-${month}-${day}`;
+}
+
+function readArchiveDailyState(now = new Date()) {
+  const existing = readJson(ARCHIVE_JSON);
+  const items = Array.isArray(existing?.items) ? existing.items : [];
+  const ids = [];
+  const today = localDay(now);
+  let todayNewCount = 0;
+  for (const item of items) {
+    if (!isRealCianListing(item)) continue;
+    ids.push(String(item.id));
+    if (localDay(item.firstSeenAt) === today) todayNewCount += 1;
+  }
+  return {
+    ids,
+    todayNewCount,
+    slots: Math.max(0, DAILY_NEW_LIMIT - todayNewCount),
+    dailyNewLimit: DAILY_NEW_LIMIT,
+  };
+}
+
+function selectDailyListings(items, records, now = new Date()) {
+  const today = localDay(now);
+  const stamp = now.toISOString();
+  const alreadyToday = [...records.values()].filter((item) => localDay(item.firstSeenAt) === today).length;
+  let slots = Math.max(0, DAILY_NEW_LIMIT - alreadyToday);
+  const kept = [];
+  const newIds = [];
+  const deferredIds = [];
+  for (const item of items) {
+    if (!isRealCianListing(item)) continue;
+    const key = String(item.id);
+    const existing = records.get(key);
+    if (existing) {
+      kept.push({
+        ...item,
+        isNew: localDay(existing.firstSeenAt) === today,
+        firstSeenAt: existing.firstSeenAt,
+      });
+      continue;
+    }
+    if (slots <= 0) {
+      deferredIds.push(key);
+      continue;
+    }
+    slots -= 1;
+    newIds.push(key);
+    records.set(key, { ...item, firstSeenAt: stamp, isNew: true });
+    kept.push({ ...item, isNew: true, firstSeenAt: stamp });
+  }
+  return {
+    kept,
+    newIds,
+    deferredIds,
+    todayNewCount: alreadyToday + newIds.length,
+    dailyNewLimit: DAILY_NEW_LIMIT,
+  };
+}
+
 function archiveListings(items = []) {
   fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
   const existing = readJson(ARCHIVE_JSON);
@@ -66,20 +133,25 @@ function archiveListings(items = []) {
     if (isRealCianListing(item)) records.set(String(item.id), { ...item, isNew: false });
   }
 
-  const newIds = new Set();
-  const now = new Date().toISOString();
-  const current = items.filter(isRealCianListing).map((item) => {
-    const key = String(item.id);
-    const firstTime = !records.has(key);
-    if (firstTime) {
-      newIds.add(key);
-      records.set(key, { ...item, firstSeenAt: now, isNew: true });
-    }
-    return { ...item, isNew: firstTime, firstSeenAt: records.get(key).firstSeenAt };
-  });
-
+  const selected = selectDailyListings(items, records, new Date());
   writeArchive([...records.values()]);
-  return { items: current, newCount: newIds.size, archiveCount: records.size, archiveDir: ARCHIVE_DIR };
+  return {
+    items: selected.kept,
+    newCount: selected.newIds.length,
+    deferredCount: selected.deferredIds.length,
+    todayNewCount: selected.todayNewCount,
+    dailyNewLimit: selected.dailyNewLimit,
+    archiveCount: records.size,
+    archiveDir: ARCHIVE_DIR,
+  };
 }
 
-module.exports = { archiveListings, ARCHIVE_DIR, ARCHIVE_JSON, ARCHIVE_CSV };
+module.exports = {
+  archiveListings,
+  selectDailyListings,
+  readArchiveDailyState,
+  DAILY_NEW_LIMIT,
+  ARCHIVE_DIR,
+  ARCHIVE_JSON,
+  ARCHIVE_CSV,
+};

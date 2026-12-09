@@ -1,0 +1,5 @@
+[    4533ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.cian.ru/price-estimator/v1/check-access-to-admin-api/:0
+[    9827ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[    9827ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[    9838ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[   10890ms] [WARNING] [AdFox] Unknown bundle banner.html {bannerId: 16488919, campaignId: 3680573, placeId: 833195, adLabel: true, socialAdvertising: false} @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0

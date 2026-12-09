@@ -12,32 +12,21 @@ const {
   isShareListing,
   getRealisticSampleListings,
 } = require('./cian-scraper-core.js');
-const { archiveListings, ARCHIVE_DIR, ARCHIVE_JSON } = require('./listings-archive.js');
+const { archiveListings, readArchiveDailyState, ARCHIVE_JSON } = require('./listings-archive.js');
 const { makeExcelBuffer } = require('./excel-export.js');
+const { collectCianListings } = require('./cian-selenium.js');
+const {
+  createCollectIntent,
+  getCollectIntent,
+  completeCollectIntent,
+  clearCollectIntent,
+} = require('./collect-intent.js');
 
 const PORT = Number(process.env.PORT) || 3456;
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
-const REQUEST_STATE_PATH = path.join(DATA_DIR, 'cian-request-state.json');
 const BROWSER_PAGE_CACHE_PATH = path.join(DATA_DIR, 'cian-browser-page-cache.json');
 const EXTENSION_ORIGIN = 'chrome-extension://pipppffpliadmndnbibaldhioonogope';
-const CIAN_MIN_INTERVAL_MS = Math.max(30, Number(process.env.CIAN_MIN_INTERVAL_SECONDS) || 120) * 1000;
-const CIAN_FAILURE_COOLDOWN_MS = Math.max(1, Number(process.env.CIAN_FAILURE_COOLDOWN_MINUTES) || 30) * 60 * 1000;
-
-function readCianRequestState() {
-  try {
-    return JSON.parse(fs.readFileSync(REQUEST_STATE_PATH, 'utf8'));
-  } catch (_) {
-    return { nextAllowedAt: 0, cooldownUntil: 0 };
-  }
-}
-
-let cianRequestState = readCianRequestState();
-
-function saveCianRequestState() {
-  fs.mkdirSync(DATA_DIR, { recursive: true });
-  fs.writeFileSync(REQUEST_STATE_PATH, JSON.stringify(cianRequestState, null, 2), 'utf8');
-}
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -49,39 +38,61 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml; charset=utf-8',
 };
 
-async function fetchHtmlViaChrome(targetUrl, timeoutMs = 60000) {
-  const { chromium } = require('playwright');
-  const chromePath = process.env.CHROME_PATH || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
-  const browser = await chromium.launch({
-    executablePath: chromePath,
-    headless: process.env.CIAN_HEADLESS === '1',
-    args: ['--lang=ru-RU'],
-  });
-  try {
-    const context = await browser.newContext({
-      locale: 'ru-RU',
-      timezoneId: 'Europe/Moscow',
-      viewport: { width: 1440, height: 1000 },
-    });
-    const page = await context.newPage();
-    await page.goto(targetUrl, { waitUntil: 'domcontentloaded', timeout: timeoutMs });
-    await page.waitForTimeout(1800);
-    let html = await page.content();
-    const hasCards = await page.locator('[data-name="CardComponent"]').count().catch(() => 0);
-    const challenge = /captcha|showcaptcha|подтвердите, что вы не робот|проверка безопасности/i.test(html);
-    if (!hasCards && challenge && process.env.CIAN_HEADLESS !== '1') {
-      console.log('ЦИАН запросил проверку в открытом Chrome. Если появится капча, пройдите её вручную — парсер подождёт до 45 секунд.');
-      const deadline = Date.now() + 45000;
-      while (Date.now() < deadline) {
-        await page.waitForTimeout(1500);
-        if (await page.locator('[data-name="CardComponent"]').count().catch(() => 0)) break;
-      }
-      html = await page.content();
-    }
-    return { statusCode: 200, body: html, transport: 'chrome' };
-  } finally {
-    await browser.close().catch(() => {});
+let seleniumBusy = false;
+
+async function fetchListingsViaSelenium(targetUrl, options) {
+  if (seleniumBusy) {
+    const err = new Error('Уже идёт сбор выдачи ЦИАН. Дождитесь окончания текущего запуска.');
+    err.code = 'SELENIUM_BUSY';
+    throw err;
   }
+  seleniumBusy = true;
+  try {
+    return await collectCianListings(targetUrl, options);
+  } finally {
+    seleniumBusy = false;
+  }
+}
+
+function listingRejectionCounts(allScored, filters = {}) {
+  const districtFilter = String(filters.districtFilter || '').trim().toLocaleLowerCase('ru-RU');
+  const counts = { lowScore: 0, district: 0, floor: 0, inactive: 0, kept: 0 };
+  for (const item of allScored) {
+    if (item.activeListing !== true) {
+      counts.inactive += 1;
+      continue;
+    }
+    if (Number(item.investScore) < 9) {
+      counts.lowScore += 1;
+      continue;
+    }
+    const place = `${item.address || ''} ${item.metro || ''} ${item.district || ''}`.toLocaleLowerCase('ru-RU');
+    if (districtFilter && !place.includes(districtFilter)) {
+      counts.district += 1;
+      continue;
+    }
+    const floor = Number(item.floor);
+    const floorsTotal = Number(item.floorsTotal);
+    if (filters.floorFilter === 'not_first' && (!floor || floor === 1)) {
+      counts.floor += 1;
+      continue;
+    }
+    if (filters.floorFilter === 'not_first_last' && (!floor || floor === 1 || (floorsTotal && floor === floorsTotal))) {
+      counts.floor += 1;
+      continue;
+    }
+    counts.kept += 1;
+  }
+  return counts;
+}
+
+function rejectionText(counts) {
+  const parts = [];
+  if (counts.lowScore) parts.push(`рейтинг ниже 9 у ${counts.lowScore}`);
+  if (counts.district) parts.push(`район не совпал у ${counts.district}`);
+  if (counts.floor) parts.push(`этаж не прошёл фильтр у ${counts.floor}`);
+  if (counts.inactive) parts.push(`не из текущей выдачи: ${counts.inactive}`);
+  return parts.join('; ');
 }
 
 function readJsonBody(req) {
@@ -143,6 +154,85 @@ function filtersFromCianUrl(value) {
   } catch (_) {
     return { region: 'all', propertyType: 'all', marketType: 'all', rooms: [], floorFilter: 'all', repairFilter: 'all', investorSort: 'flip_desc' };
   }
+}
+
+function processVisibleImport({ sourceUrl, items, filters = {}, investorSettings = {}, pages = 1 }) {
+  let source;
+  try { source = new URL(sourceUrl); } catch (_) { source = null; }
+  if (!source || !/(^|\.)cian\.ru$/i.test(source.hostname)) {
+    const err = new Error('Источник должен быть открытой страницей cian.ru.');
+    err.statusCode = 400;
+    throw err;
+  }
+  let validIncoming = (Array.isArray(items) ? items : []).filter((item) =>
+    !isShareListing(item) && /^https:\/\/www\.cian\.ru\/sale\/flat\/\d{6,}\/?$/i.test(item.url || '') && item.price > 0 && item.area > 0
+  ).map((item) => ({ ...item, activeListing: true, sourceStatus: 'visible_in_current_cian_results', snapshotAt: new Date().toISOString() }));
+
+  const search = new URL(source.toString());
+  search.searchParams.delete('p');
+  search.searchParams.delete('page');
+  const pageKey = search.toString();
+  const today = new Date().toISOString().slice(0, 10);
+  let cached = { date: today, pageKey, items: [] };
+  try {
+    const old = JSON.parse(fs.readFileSync(BROWSER_PAGE_CACHE_PATH, 'utf8'));
+    if (old.date === today && old.pageKey === pageKey && Array.isArray(old.items)) {
+      cached.items = old.items.filter((item) => !isShareListing(item) && item.activeListing === true && Number(item.investScore) >= 9);
+    }
+  } catch (_) {}
+  const merged = new Map(cached.items.map((item) => [String(item.id), item]));
+  validIncoming.forEach((item) => merged.set(String(item.id), item));
+  const rawItems = [...merged.values()];
+
+  const allScored = scoreInvestments(rawItems, { ...investorSettings, strategy: investorSettings?.strategy || filters.analysisStrategy || 'auto' });
+  const districtFilter = String(filters.districtFilter || '').trim().toLocaleLowerCase('ru-RU');
+  const scored = allScored.filter((item) => {
+    if (item.activeListing !== true || item.investScore < 9.0) return false;
+    if (districtFilter && !`${item.address || ''} ${item.metro || ''} ${item.district || ''}`.toLocaleLowerCase('ru-RU').includes(districtFilter)) return false;
+    if (filters.floorFilter === 'not_first' && (!item.floor || item.floor === 1)) return false;
+    if (filters.floorFilter === 'not_first_last' && (!item.floor || item.floor === 1 || (item.floorsTotal && item.floor === item.floorsTotal))) return false;
+    return true;
+  });
+  const sortMode = filters.investorSort || 'discount_desc';
+  scored.sort((a, b) => {
+    const primary = sortMode === 'rent_desc'
+      ? Math.max(b.longNetYield, b.shortNetYield) - Math.max(a.longNetYield, a.shortNetYield)
+      : sortMode === 'flip_desc' ? b.flipAnnualizedROI - a.flipAnnualizedROI
+      : sortMode === 'sqm_asc' ? a.pricePerSqm - b.pricePerSqm
+      : (b.discountPct || 0) - (a.discountPct || 0);
+    return primary || b.investScore - a.investScore;
+  });
+  const archived = archiveListings(scored);
+  const exported = archived.items;
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+  fs.writeFileSync(BROWSER_PAGE_CACHE_PATH, JSON.stringify({ date: today, pageKey, items: exported }, null, 2), 'utf8');
+  const whyHidden = rejectionText(listingRejectionCounts(allScored, filters));
+  const dailyNote = `Новых за сегодня: ${archived.todayNewCount} из ${archived.dailyNewLimit}.`;
+  const deferredNote = archived.deferredCount ? ` Ещё ${archived.deferredCount} новых отложены до завтра.` : '';
+  const meta = {
+    totalCount: exported.length,
+    scannedCount: validIncoming.length,
+    avgSqmPrice: allScored.avgSqmPrice || 0,
+    medianSqmPrice: allScored.medianSqmPrice || 0,
+    sourceType: exported.length ? 'selenium_cian' : 'no_live_data',
+    statusLabel: exported.length ? 'ЦИАН · автоматический сбор' : (archived.deferredCount ? 'Лимит новых на сегодня' : 'Нет объектов с отбором 9+'),
+    emptyReason: exported.length ? '' : (archived.deferredCount ? 'daily_new_limit' : 'filtered_out'),
+    snapshotAt: new Date().toISOString(),
+    flipCycleMonths: Number(investorSettings?.flipCycleMonths) || 3,
+    renovationCostPerSqm: Number(investorSettings?.renovationCostPerSqm) || 50000,
+    filters,
+    investorSettings,
+    newlySeenCount: archived.newCount,
+    deferredCount: archived.deferredCount,
+    todayNewCount: archived.todayNewCount,
+    dailyNewLimit: archived.dailyNewLimit,
+    pages: Number(pages) || 1,
+    note: exported.length
+      ? `Просмотрено страниц: ${Number(pages) || 1}; карточек: ${validIncoming.length}; в таблицу: ${exported.length}. ${dailyNote}${deferredNote} Новые отмечены значком 🆕.`
+      : `Просмотрено страниц: ${Number(pages) || 1}; карточек: ${validIncoming.length}. ${dailyNote}${deferredNote} В таблицу не попала ни одна${whyHidden ? `: ${whyHidden}` : ''}.`,
+  };
+  saveResultsToFiles(exported, pageKey, meta);
+  return { meta, items: exported };
 }
 
 function saveResultsToFiles(items, searchUrl, meta) {
@@ -261,72 +351,57 @@ const server = http.createServer(async (req, res) => {
       return;
     }
 
+    if (pathname === '/api/collect-intent' && req.method === 'GET') {
+      const state = getCollectIntent();
+      sendJson(res, 200, { ok: true, ...state });
+      return;
+    }
+
+    if (pathname === '/api/collect-intent' && req.method === 'POST') {
+      const body = await readJsonBody(req);
+      const targetUrl = body.targetUrl || buildCianSearchUrl(body.filters || {});
+      const intent = createCollectIntent({
+        targetUrl,
+        filters: body.filters || {},
+        investorSettings: body.investorSettings || {},
+      });
+      sendJson(res, 200, {
+        ok: true,
+        active: true,
+        status: 'waiting',
+        intent,
+        note: 'Откройте выдачу ЦИАН в браузере с установленным расширением. Карточки передадутся автоматически.',
+      });
+      return;
+    }
+
+    if (pathname === '/api/collect-intent/complete' && req.method === 'POST') {
+      const body = await readJsonBody(req);
+      const intent = completeCollectIntent(body || {});
+      sendJson(res, 200, { ok: true, status: intent?.status || 'idle', intent });
+      return;
+    }
+
+    if (pathname === '/api/collect-intent' && req.method === 'DELETE') {
+      clearCollectIntent();
+      sendJson(res, 200, { ok: true, status: 'idle' });
+      return;
+    }
+
     if (pathname === '/api/browser-import' && req.method === 'POST') {
       const body = await readJsonBody(req);
-      let source;
-      try { source = new URL(body.sourceUrl); } catch (_) { source = null; }
-      if (!source || !/(^|\.)cian\.ru$/i.test(source.hostname)) {
-        sendJson(res, 400, { ok: false, error: 'Источник должен быть открытой страницей cian.ru.' });
-        return;
-      }
-      const incoming = Array.isArray(body.items) ? body.items : [];
-      let validIncoming = incoming.filter((item) =>
-        !isShareListing(item) && /^https:\/\/www\.cian\.ru\/sale\/flat\/\d{6,}\/?$/i.test(item.url || '') && item.price > 0 && item.area > 0
-      ).map((item) => ({ ...item, activeListing: true, sourceStatus: 'visible_in_current_cian_results', snapshotAt: new Date().toISOString() }));
-      const archived = archiveListings(validIncoming);
-      validIncoming = archived.items;
-
-      const search = new URL(source.toString());
-      search.searchParams.delete('p');
-      search.searchParams.delete('page');
-      const pageKey = search.toString();
-      const today = new Date().toISOString().slice(0, 10);
-      let cached = { date: today, pageKey, items: [] };
       try {
-        const old = JSON.parse(fs.readFileSync(BROWSER_PAGE_CACHE_PATH, 'utf8'));
-        if (old.date === today && old.pageKey === pageKey && Array.isArray(old.items)) cached.items = old.items.filter((item) => !isShareListing(item));
-      } catch (_) {}
-      const merged = new Map(cached.items.map((item) => [String(item.id), item]));
-      validIncoming.forEach((item) => merged.set(String(item.id), item));
-      const rawItems = [...merged.values()];
-      fs.mkdirSync(DATA_DIR, { recursive: true });
-      fs.writeFileSync(BROWSER_PAGE_CACHE_PATH, JSON.stringify({ date: today, pageKey, items: rawItems }, null, 2), 'utf8');
-
-      const filters = body.filters || {};
-      const allScored = scoreInvestments(rawItems, { ...(body.investorSettings || {}), strategy: body.investorSettings?.strategy || filters.analysisStrategy || 'auto' });
-      const districtFilter = String(filters.districtFilter || '').trim().toLocaleLowerCase('ru-RU');
-      const items = allScored.filter((item) => {
-        if (item.activeListing !== true || item.investScore < 9.0) return false;
-        if (districtFilter && !`${item.address || ''} ${item.metro || ''} ${item.district || ''}`.toLocaleLowerCase('ru-RU').includes(districtFilter)) return false;
-        if (filters.floorFilter === 'not_first' && (!item.floor || item.floor === 1)) return false;
-        if (filters.floorFilter === 'not_first_last' && (!item.floor || item.floor === 1 || (item.floorsTotal && item.floor === item.floorsTotal))) return false;
-        return true;
-      });
-      const sortMode = filters.investorSort || 'discount_desc';
-      items.sort((a, b) => {
-        const primary = sortMode === 'rent_desc'
-          ? Math.max(b.longNetYield, b.shortNetYield) - Math.max(a.longNetYield, a.shortNetYield)
-          : sortMode === 'flip_desc' ? b.flipAnnualizedROI - a.flipAnnualizedROI
-          : sortMode === 'sqm_asc' ? a.pricePerSqm - b.pricePerSqm
-          : (b.discountPct || 0) - (a.discountPct || 0);
-        return primary || b.investScore - a.investScore;
-      });
-      const meta = {
-        totalCount: items.length,
-        scannedCount: rawItems.length,
-        avgSqmPrice: allScored.avgSqmPrice || 0,
-        medianSqmPrice: allScored.medianSqmPrice || 0,
-        sourceType: 'browser_visible_cian',
-        snapshotAt: new Date().toISOString(),
-        flipCycleMonths: Number(body.investorSettings?.flipCycleMonths) || 3,
-        renovationCostPerSqm: Number(body.investorSettings?.renovationCostPerSqm) || 50000,
-        filters,
-        investorSettings: body.investorSettings || {},
-        newlySeenCount: archived.newCount,
-        note: `Просмотрено карточек: ${rawItems.length}; новых для архива: ${archived.newCount}. Объекты отсортированы от наиболее привлекательных к менее привлекательным. Новые отмечены значком 🆕.`
-      };
-      saveResultsToFiles(items, pageKey, meta);
-      sendJson(res, 200, { ok: true, meta, items });
+        const result = processVisibleImport({
+          sourceUrl: body.sourceUrl,
+          items: body.items,
+          filters: body.filters || {},
+          investorSettings: body.investorSettings || {},
+        });
+        result.meta.sourceType = 'browser_visible_cian';
+        sendJson(res, 200, { ok: true, ...result });
+      } catch (err) {
+        sendJson(res, err.statusCode || 400, { ok: false, error: err.message });
+      }
       return;
     }
 
@@ -446,7 +521,7 @@ const server = http.createServer(async (req, res) => {
       const latest = JSON.parse(fs.readFileSync(latestPath, 'utf8'));
       const meta = { ...(latest.meta || {}), lastExportAt: latest.updatedAt || latest.meta?.lastExportAt || null };
       let items = latest.items || [];
-      if (meta.sourceType === 'browser_visible_cian' && fs.existsSync(BROWSER_PAGE_CACHE_PATH)) {
+      if (['browser_visible_cian', 'selenium_cian'].includes(meta.sourceType) && fs.existsSync(BROWSER_PAGE_CACHE_PATH)) {
         try {
           const cache = JSON.parse(fs.readFileSync(BROWSER_PAGE_CACHE_PATH, 'utf8'));
           if (Array.isArray(cache.items) && (!latest.searchUrl || cache.pageKey === latest.searchUrl)) {
@@ -561,6 +636,9 @@ const server = http.createServer(async (req, res) => {
       let rawListings = [];
       let sourceType = 'unverified';
       let note = '';
+      let statusLabel = '';
+      let emptyReason = '';
+      let diagnostics = null;
       let chromeIssue = '';
 
       if (mode === 'html' && body.rawHtml) {
@@ -570,55 +648,58 @@ const server = http.createServer(async (req, res) => {
             .filter((item) => !isShareListing(item) && /^https:\/\/www\.cian\.ru\/sale\/flat\/\d{6,}\/?$/i.test(item.url || '') && item.price > 0 && item.area > 0)
             .map((item) => ({ ...item, activeListing: true }));
           sourceType = 'live_cian_snapshot';
-          note = `Извлечено ${rawListings.length} карточек из только что сохранённой страницы текущей выдачи ЦИАН. Проверьте, что HTML сохранён после открытия свежего поиска.`;
+          statusLabel = rawListings.length ? 'Файл текущей выдачи' : 'В файле нет карточек';
+          emptyReason = rawListings.length ? '' : 'html_without_cards';
+          note = rawListings.length
+            ? `Извлечено ${rawListings.length} карточек из только что сохранённой страницы текущей выдачи ЦИАН. Проверьте, что HTML сохранён после открытия свежего поиска.`
+            : 'В сохранённом HTML нет карточек продажи с ценой и площадью. Файл подтверждён, но разобрать объявления из него не удалось.';
         } else {
           sourceType = 'unverified_html';
-          note = 'Импорт не подтверждён как свежая выдача ЦИАН; результаты скрыты, чтобы не показывать снятые объявления.';
+          statusLabel = 'Файл не подтверждён';
+          emptyReason = 'html_not_confirmed';
+          note = 'Импорт не подтверждён как свежая выдача ЦИАН: галочка «это не старый сохранённый файл» не стоит. Результаты скрыты, чтобы не показывать снятые объявления.';
           rawListings = [];
         }
       } else if (mode === 'live' || mode === 'auto') {
-        const now = Date.now();
-        const nextAllowedAt = Math.max(cianRequestState.nextAllowedAt || 0, cianRequestState.cooldownUntil || 0);
-        if (now < nextAllowedAt) {
-          sourceType = 'request_cooldown';
-          const seconds = Math.ceil((nextAllowedAt - now) / 1000);
-          note = `Запросы намеренно выполняются реже: повторите поиск через ${seconds} секунд. После тайм-аута или проверки ЦИАН действует увеличенная пауза.`;
-        } else {
-          cianRequestState.nextAllowedAt = now + CIAN_MIN_INTERVAL_MS;
-          saveCianRequestState();
-          try {
-            const response = await fetchHtmlViaChrome(searchUrl, 60000);
-            const isCaptcha =
-              response.statusCode === 403 ||
-              response.statusCode === 429 ||
-              /captcha|showcaptcha|робот|подтвердите/i.test(response.body);
-            if (!isCaptcha) {
-              rawListings = parseCianHtmlOrJson(response.body, searchUrl);
-            }
-            if (rawListings.length > 0) {
-              rawListings = rawListings
-                .filter((item) => !isShareListing(item) && /^https:\/\/www\.cian\.ru\/sale\/flat\/\d{6,}\/?$/i.test(item.url || '') && item.price > 0 && item.area > 0)
-                .map((item) => ({ ...item, activeListing: true }));
-              sourceType = 'live_cian';
-              cianRequestState.cooldownUntil = 0;
-              note = `Текущая выдача cian.ru через Chrome (${rawListings.length} активных карточек до инвест-фильтра).`;
-            } else {
-              sourceType = 'no_live_data';
-              cianRequestState.cooldownUntil = Date.now() + CIAN_FAILURE_COOLDOWN_MS;
-              note = isCaptcha
-                ? `ЦИАН показал проверку. Новый автоматический запрос будет не раньше чем через ${Math.round(CIAN_FAILURE_COOLDOWN_MS / 60000)} мин.; пройдите её в обычном браузере и импортируйте свежую HTML-выдачу.`
-                : `В текущей выдаче не обнаружены карточки. Следующая попытка — через ${Math.round(CIAN_FAILURE_COOLDOWN_MS / 60000)} мин.; устаревшие объявления не показываются.`;
-            }
-          } catch (err) {
-            sourceType = 'no_live_data';
-            cianRequestState.cooldownUntil = Date.now() + CIAN_FAILURE_COOLDOWN_MS;
-            chromeIssue = err.message;
-            note = `Запрос к ЦИАН завершился тайм-аутом (${chromeIssue}). Повторный запрос отложен на ${Math.round(CIAN_FAILURE_COOLDOWN_MS / 60000)} мин., чтобы не перегружать сайт. Проверьте доступ к cian.ru в обычном браузере; пока можно загрузить свежую HTML-выдачу.`;
+        try {
+          const archiveState = readArchiveDailyState();
+          const response = await fetchListingsViaSelenium(searchUrl, {
+            knownIds: archiveState.ids,
+            dailyNewSlots: archiveState.slots,
+          });
+          rawListings = Array.isArray(response.cards) ? response.cards.slice() : [];
+          if (!rawListings.length && response.html) {
+            rawListings = parseCianHtmlOrJson(response.html, searchUrl);
           }
-          saveCianRequestState();
+          if (rawListings.length > 0) {
+            const imported = processVisibleImport({
+                sourceUrl: response.url || searchUrl,
+                items: rawListings,
+                filters,
+                investorSettings,
+                pages: response.pages || 1,
+              });
+            sendJson(res, 200, { ok: true, searchUrl, ...imported });
+            return;
+          }
+          sourceType = 'no_live_data';
+          emptyReason = response.emptyReason || 'no_cards';
+          statusLabel = response.statusLabel || 'Карточки не получены';
+          diagnostics = response.diagnostics || null;
+          note = response.reason || 'Chrome открыл страницу, но причину пустой выдачи прочитать не удалось.';
+        } catch (err) {
+          sourceType = 'no_live_data';
+          chromeIssue = err.message;
+          emptyReason = err.code === 'SELENIUM_BUSY' ? 'busy' : 'chrome_failed';
+          statusLabel = err.code === 'SELENIUM_BUSY' ? 'Сбор уже идёт' : 'Сбор не выполнен';
+          note = err.code === 'SELENIUM_BUSY'
+            ? err.message
+            : `Сбор через Chrome не удался: ${chromeIssue}`;
         }
       } else {
         sourceType = 'no_live_data';
+        emptyReason = 'sample_disabled';
+        statusLabel = 'Демо отключено';
         note = 'Демо-данные отключены: показываются только объявления из текущей живой выдачи ЦИАН.';
       }
 
@@ -643,11 +724,23 @@ const server = http.createServer(async (req, res) => {
         return primary || b.investScore - a.investScore;
       });
 
+      if (rawListings.length && !scored.length) {
+        const whyHidden = rejectionText(listingRejectionCounts(allScored, filters));
+        emptyReason = 'filtered_out';
+        statusLabel = 'Нет объектов с отбором 9+';
+        note = `${note} В таблицу не попала ни одна карточка${whyHidden ? `: ${whyHidden}` : ''}.`.trim();
+      }
+      if (!statusLabel) statusLabel = scored.length ? 'Расчёт завершён' : 'Карточки не получены';
+
       const meta = {
         totalCount: scored.length,
+        scannedCount: rawListings.length,
         avgSqmPrice: allScored.avgSqmPrice || 0,
         medianSqmPrice: allScored.medianSqmPrice || 0,
         sourceType,
+        statusLabel,
+        emptyReason,
+        diagnostics,
         note,
       };
 

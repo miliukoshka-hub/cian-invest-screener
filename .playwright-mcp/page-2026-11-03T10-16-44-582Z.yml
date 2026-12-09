@@ -1,0 +1,2524 @@
+- generic [active] [ref=f7e1]:
+  - banner [ref=f7e2]:
+    - generic [ref=f7e6]:
+      - generic [ref=f7e7]:
+        - link [ref=f7e8] [cursor=pointer]:
+          - /url: //www.cian.ru
+        - generic [ref=f7e13]:
+          - button "Cube Умный помощник" [ref=f7e15] [cursor=pointer]:
+            - img "Cube" [ref=f7e16]
+            - generic [ref=f7e17]: Умный помощник
+          - generic [ref=f7e19]:
+            - link [ref=f7e20] [cursor=pointer]:
+              - /url: //www.cian.ru/compare/
+            - link [ref=f7e25] [cursor=pointer]:
+              - /url: //www.cian.ru/dialogs/
+            - link [ref=f7e31] [cursor=pointer]:
+              - /url: https://www.cian.ru/rent/flat/favorites/
+            - generic [ref=f7e34] [cursor=pointer]
+          - link "+ Разместить за 0 ₽" [ref=f7e40] [cursor=pointer]:
+            - /url: https://www.cian.ru/razmestit-obyavlenie/
+          - link "Войти" [ref=f7e43] [cursor=pointer]:
+            - /url: /authenticate/?returnUrl=https://www.cian.ru/cat.php?deal_type=sale&engine_version=2&offer_type=flat&region=1&object_type%5B0%5D=1&repair%5B0%5D=1&maxprice=25000000&only_foot=2&foot_min=15
+      - navigation [ref=f7e47]:
+        - list [ref=f7e48]:
+          - listitem [ref=f7e49]:
+            - link "Аренда" [ref=f7e50] [cursor=pointer]:
+              - /url: https://www.cian.ru/snyat/
+          - listitem [ref=f7e51]:
+            - link "Продажа" [ref=f7e52] [cursor=pointer]:
+              - /url: https://www.cian.ru/kupit/
+          - listitem [ref=f7e53]:
+            - link "Новостройки" [ref=f7e54] [cursor=pointer]:
+              - /url: https://www.cian.ru/novostrojki/
+          - listitem [ref=f7e55]:
+            - link "Дома и участки" [ref=f7e56] [cursor=pointer]:
+              - /url: /zagorod
+          - listitem [ref=f7e57]:
+            - link "Коммерческая" [ref=f7e58] [cursor=pointer]:
+              - /url: https://www.cian.ru/commercial/
+          - listitem [ref=f7e59]:
+            - link "Ипотека" [ref=f7e60] [cursor=pointer]:
+              - /url: https://www.cian.ru/ipoteka?cian_source=cian&cian_medium=trap&cian_campaign=mortgage_button&cian_content=mortgage_header_tab
+          - listitem [ref=f7e61]:
+            - link "Мой дом" [ref=f7e62] [cursor=pointer]:
+              - /url: https://www.cian.ru/my-home/?from=main_menu
+          - listitem [ref=f7e64]:
+            - link "Сделка" [ref=f7e65] [cursor=pointer]:
+              - /url: https://www.cian.ru/sdelka?cian_source=header_web
+          - listitem [ref=f7e67]:
+            - generic [ref=f7e68] [cursor=pointer]: Сервисы
+          - listitem
+        - link [ref=f7e72] [cursor=pointer]:
+          - /url: /zastroishchik-pik-9/
+  - generic [ref=f7e76]:
+    - generic [ref=f7e82]:
+      - generic [ref=f7e83]:
+        - generic [ref=f7e84]:
+          - button "Купить" [ref=f7e88] [cursor=pointer]
+          - button "Квартиру во вторичке" [ref=f7e93] [cursor=pointer]
+          - button "Комнатность" [ref=f7e98] [cursor=pointer]
+          - button "до 25 млн ₽" [ref=f7e103] [cursor=pointer]
+          - button "Ещё фильтры" [ref=f7e108] [cursor=pointer]
+        - generic [ref=f7e110]:
+          - generic [ref=f7e112]:
+            - textbox "Адрес, ЖК или Застройщик" [ref=f7e118]
+            - generic [ref=f7e120]:
+              - button "Регион" [ref=f7e121] [cursor=pointer]
+              - button "Район" [ref=f7e122] [cursor=pointer]
+              - button "Метро" [ref=f7e123] [cursor=pointer]
+          - button "Сохранить поиск" [ref=f7e125] [cursor=pointer]
+      - generic [ref=f7e132]:
+        - generic [ref=f7e134]:
+          - button "Без ремонта" [ref=f7e135]
+          - button [ref=f7e137] [cursor=pointer]
+        - generic [ref=f7e141]:
+          - button "До метро 15 мин. пешком" [ref=f7e142]
+          - button [ref=f7e144] [cursor=pointer]
+        - button "Очистить" [ref=f7e149] [cursor=pointer]
+    - generic [ref=f7e152]:
+      - generic [ref=f7e153]:
+        - link "Недвижимость в Москве /" [ref=f7e155] [cursor=pointer]:
+          - /url: https://www.cian.ru/
+          - text: Недвижимость в Москве
+          - generic [ref=f7e156]: /
+        - link "Продажа" [ref=f7e158] [cursor=pointer]:
+          - /url: https://www.cian.ru/kupit/
+      - heading "Купить квартиру в Москве" [level=1] [ref=f7e159]
+    - generic [ref=f7e161]:
+      - heading "Найдено 2 177 объявлений" [level=5] [ref=f7e163]
+      - button "По умолчанию" [ref=f7e166] [cursor=pointer]
+      - link "На карте" [ref=f7e172] [cursor=pointer]:
+        - /url: /map/?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&region=1&repair%5B0%5D=1
+    - generic [ref=f7e177]:
+      - article [ref=f7e179]:
+        - generic [ref=f7e180] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e181]:
+            - /url: https://www.cian.ru/sale/flat/334852636/?context=4.sLc39HTDQUk.wAUda1tU32_MlmMr_hYnmlgG8MntNpip6t5wGbZj8QARpICWVqnrns6EnaKENj4I5IYE4mwBDJH1LA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e184]:
+              - listitem [ref=f7e185]
+              - listitem [ref=f7e188]
+              - listitem [ref=f7e191]
+              - listitem [ref=f7e194]
+              - listitem [ref=f7e197]
+              - listitem [ref=f7e200]
+              - listitem [ref=f7e203]
+              - listitem [ref=f7e206]
+              - listitem [ref=f7e209]
+              - listitem [ref=f7e212]
+              - listitem [ref=f7e215]
+              - listitem [ref=f7e218]
+              - listitem [ref=f7e221]
+              - listitem [ref=f7e224]
+              - listitem [ref=f7e227]
+          - generic [ref=f7e245]:
+            - generic [ref=f7e247]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334852636/?context=4.sLc39HTDQUk.wAUda1tU32_MlmMr_hYnmlgG8MntNpip6t5wGbZj8QARpICWVqnrns6EnaKENj4I5IYE4mwBDJH1LA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "1-комн. 3 мин. от м. Бабушкинская 1-комн. квартира, 38,4 м², 2/17 этаж" [ref=f7e250]:
+                - /url: https://www.cian.ru/sale/flat/334852636/?context=4.sLc39HTDQUk.wAUda1tU32_MlmMr_hYnmlgG8MntNpip6t5wGbZj8QARpICWVqnrns6EnaKENj4I5IYE4mwBDJH1LA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e251]: 1-комн. 3 мин. от м. Бабушкинская
+                - generic [ref=f7e252]: 1-комн. квартира, 38,4 м², 2/17 этаж
+              - generic [ref=f7e256]:
+                - generic [ref=f7e257]: Хорошая цена
+                - generic [ref=f7e260]: С мебелью
+              - generic [ref=f7e268]:
+                - generic [ref=f7e269]:
+                  - link "Бабушкинская" [ref=f7e270]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=10&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e276]: ・3 минуты пешком
+                - generic [ref=f7e277]:
+                  - link "Москва" [ref=f7e278]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СВАО" [ref=f7e279]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=6&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Бабушкинский" [ref=f7e280]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=41&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Бабушкинская" [ref=f7e281]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=10&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Менжинского" [ref=f7e282]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1476
+                  - text: ","
+                  - link "23к2" [ref=f7e283]:
+                    - /url: https://www.cian.ru/dom/moskva-ulica-menzhinskogo-dom-23k2-918072/
+              - generic [ref=f7e286]:
+                - generic [ref=f7e287]: 14 300 000 ₽
+                - generic [ref=f7e289]: 372 396 ₽/м²
+              - generic [ref=f7e291]: "Предлагаем на продажу классический вариант ликвидной 1-комнатнгой квартиры 38,4 кв.м. в обжитом районе Москвы. ХАРАТЕРИСТИКА ДОМА И КВАРТИРЫ: - Дом панельный, популярной и удачной серии П-44 (1989 года постройки). - 17 этажей, грузовой и пассажирский лифты (менялись не так давно) - Высота потолков 2,64 м, стандартная планировка с совмещенным санузлом и просторной для своего класса кухней (обычно около 7,5-8 кв. м), а также небольшой застекленный балкон. Окна выходят на школу. - На этаже всего 4 квартиры (меньше шума и случайных прохожих), аккуратный подъезд без лишних запахов. ЛОКАЦИЯ И ТРАНСПОРТ: - Близость к метро: Дом расположен в шаговой доступности (порядка 3-4 минуты пешком) от станции м. Бабушкинская (Калужско-Рижская оранжевая ветка), что обеспечивает очень быстрый выезд в сторону центра без пересадок. - Наземный транспорт: Рядом проходят маршруты автобусов и трамваев, ведущих к ВДНХ и соседним районам. - Автомобилистам: Удобный выезд на Енисейскую улицу и Осташковское шоссе, достаточно парковочных мест во дворе. ИНФРАСТРУКТУРА И СРЕДА: - Бабушкинский район — зеленый, обжитой и спокойный, с развитой социальной инфраструктурой. - В пешей доступности находятся сетевые супермаркеты, аптеки, школы, детские сады, поликлиники и скверы (например, парковые зоны вдоль реки Яузы и Олонецкий проезд). - Район считается относительно спокойным и семейным, без промышленных зон-загрязнителей под боком. КОМУ ПОДОЙДЕТ ЭТОТ ВАРИАНТ: - Для жизни (студенты, молодые пары, родители с детьми, один человек или пожилые люди): Главное преимущество — метро в двух шагах и готовая инфраструктура \"под рукой\". Низкий этаж легко подняться и спуститься, нет зависимости от лифта. - Под сдачу в аренду: Ликвидность объекта крайне высокая из-за близости к метро и оранжевой ветке; 1-комнатные квартиры в домах серии П-44 здесь пользуются стабильным спросом у арендаторов как на долгосрок(семьи), так и посуточно (для командировочных и гостей города) ЮРИДИЧЕСКАЯ ЧИСТОТА: - в квартире нет зарегистрированных; - мат.капитал не использовался; - нет обременений и долгов; - свободная продажа и быстрый выход на сделку."
+            - generic [ref=f7e294]:
+              - generic [ref=f7e295]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334852636/?context=4.sLc39HTDQUk.wAUda1tU32_MlmMr_hYnmlgG8MntNpip6t5wGbZj8QARpICWVqnrns6EnaKENj4I5IYE4mwBDJH1LA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e299]:
+                  - generic [ref=f7e303]:
+                    - generic [ref=f7e305]:
+                      - generic [ref=f7e306]: Агентство недвижимости
+                      - link "Мистер Флип" [ref=f7e308]:
+                        - /url: https://cian.ru/company/3047716/
+                    - generic [ref=f7e310]: Суперагент
+                  - generic [ref=f7e319]:
+                    - link "Посмотреть все объекты" [ref=f7e320]:
+                      - /url: /cat.php?id_user=3047716&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 916 978-85-..." [ref=f7e322]
+                    - button "Написать" [ref=f7e326]
+                - generic [ref=f7e330]:
+                  - button [ref=f7e335]
+                  - button [ref=f7e340]
+              - generic [ref=f7e349]:
+                - generic [ref=f7e350]:
+                  - generic [ref=f7e351]: пять дней назад
+                  - generic [ref=f7e353]: 29 окт, 13:05
+                - generic [ref=f7e355]: Как опередить это объявление?
+      - article [ref=f7e357]:
+        - generic [ref=f7e358] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e359]:
+            - /url: https://www.cian.ru/sale/flat/332697890/?context=4.z7GoMmgs9xA.ykaWdou5w43oUXpi7nuuE5bj43V2XKCYDMq67bqhAa2Qh2aRf7qzGNOHPtnSHEOqSKr552xBjPSIIw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e362]:
+              - listitem [ref=f7e363]
+              - listitem [ref=f7e366]
+              - listitem [ref=f7e369]
+              - listitem [ref=f7e372]
+              - listitem [ref=f7e375]
+              - listitem [ref=f7e378]
+              - listitem [ref=f7e381]
+              - listitem [ref=f7e384]
+              - listitem [ref=f7e387]
+              - listitem [ref=f7e390]
+              - listitem [ref=f7e393]
+              - listitem [ref=f7e396]
+              - listitem [ref=f7e399]
+              - listitem [ref=f7e402]
+              - listitem [ref=f7e405]
+              - listitem [ref=f7e408]
+          - generic [ref=f7e430]:
+            - generic [ref=f7e432]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/332697890/?context=4.z7GoMmgs9xA.ykaWdou5w43oUXpi7nuuE5bj43V2XKCYDMq67bqhAa2Qh2aRf7qzGNOHPtnSHEOqSKr552xBjPSIIw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Лучшая однокомнатная квартира 1-комн. квартира, 37,8 м², 9/26 этаж" [ref=f7e435]:
+                - /url: https://www.cian.ru/sale/flat/332697890/?context=4.z7GoMmgs9xA.ykaWdou5w43oUXpi7nuuE5bj43V2XKCYDMq67bqhAa2Qh2aRf7qzGNOHPtnSHEOqSKr552xBjPSIIw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e436]: Лучшая однокомнатная квартира
+                - generic [ref=f7e437]: 1-комн. квартира, 37,8 м², 9/26 этаж
+              - generic [ref=f7e439]: Хорошая цена
+              - generic [ref=f7e445]:
+                - link "ЖК «Символ»" [ref=f7e447]:
+                  - /url: https://zhk-simvol-i.cian.ru/
+                - generic [ref=f7e448]:
+                  - link "Авиамоторная" [ref=f7e449]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=1&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e455]: ・8 минут пешком
+                - generic [ref=f7e456]:
+                  - link "Москва" [ref=f7e457]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮВАО" [ref=f7e458]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=8&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Лефортово" [ref=f7e459]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=75&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Авиамоторная" [ref=f7e460]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=1&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Крузенштерна" [ref=f7e461]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1242072
+                  - text: ","
+                  - link "12к3" [ref=f7e462]:
+                    - /url: https://www.cian.ru/dom/moskva-ulica-kruzenshterna-dom-12k3-12197514/
+              - generic [ref=f7e465]:
+                - generic [ref=f7e466]: 21 800 000 ₽
+                - generic [ref=f7e468]: 576 720 ₽/м²
+              - generic [ref=f7e470]: Предлагаем вашему вниманию однокомнатную квартиру в ЖК Символ. Общая площадь 37,8 кв.м., кухня-гостиная 17,7 кв.м., спальня 12,4 кв.м., совмещенный санузел 4,2 кв.м. Высокие потолки 3,1 м. Оптимальная площадь, комфортная и с точки зрения жизни, и с точки зрения инвестиций. Хороший, видовой 9 этаж. Закрытая территория, уютное внутреннее пространство для детей и взрослых. Много зелени и цветов. Отличная детская площадка и зона воркаута для взрослых. Хороший вид из окна. Дом находится в пешей доступности от всей социальной и торговой инфраструктуры, в пешей доступности от метро Авиамоторная. Зеленый район, прекрасные видовые характеристики в любой точке квартала. Качественное жилье от ведущего девелопера столицы, компании Донстрой. Свободная продажа. Полная стоимость в договоре. Будем рады показать вам наш объект и ответить на ваши вопросы.
+            - generic [ref=f7e473]:
+              - generic [ref=f7e474]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/332697890/?context=4.z7GoMmgs9xA.ykaWdou5w43oUXpi7nuuE5bj43V2XKCYDMq67bqhAa2Qh2aRf7qzGNOHPtnSHEOqSKr552xBjPSIIw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e478]:
+                  - generic [ref=f7e482]:
+                    - generic [ref=f7e484]:
+                      - generic [ref=f7e485]: Агентство недвижимости
+                      - link "do A.S.A.P." [ref=f7e487]:
+                        - /url: https://cian.ru/company/49314598/
+                    - generic [ref=f7e489]: Документы проверены
+                  - generic [ref=f7e496]:
+                    - link "Посмотреть все объекты" [ref=f7e497]:
+                      - /url: /cat.php?id_user=49314598&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 916 356-20-..." [ref=f7e499]
+                - generic [ref=f7e503]:
+                  - button [ref=f7e508]
+                  - button [ref=f7e513]
+              - generic [ref=f7e522]:
+                - generic [ref=f7e523]:
+                  - generic [ref=f7e524]: вчера
+                  - generic [ref=f7e526]: вчера, 22:40
+                - generic [ref=f7e528]: Как опередить это объявление?
+      - article [ref=f7e530]:
+        - generic [ref=f7e531] [cursor=pointer]:
+          - link [ref=f7e532]:
+            - /url: https://www.cian.ru/sale/flat/334594535/?context=4.77VFIDtYBXc.laDUvjUTRvY34iDerx2abIZxaEtC3_D-We8X2clLQBugRVrJL24uHOBlEPwo6pI6fpst-W47T_ZdFA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e535]:
+              - listitem [ref=f7e536]
+              - listitem [ref=f7e539]
+              - listitem [ref=f7e542]
+              - listitem [ref=f7e545]
+          - generic [ref=f7e548]:
+            - generic [ref=f7e550]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334594535/?context=4.77VFIDtYBXc.laDUvjUTRvY34iDerx2abIZxaEtC3_D-We8X2clLQBugRVrJL24uHOBlEPwo6pI6fpst-W47T_ZdFA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Апартаменты-студия, 13 м², 1/9 этаж" [ref=f7e553]:
+                - /url: https://www.cian.ru/sale/flat/334594535/?context=4.77VFIDtYBXc.laDUvjUTRvY34iDerx2abIZxaEtC3_D-We8X2clLQBugRVrJL24uHOBlEPwo6pI6fpst-W47T_ZdFA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e555]:
+                - generic [ref=f7e556]:
+                  - link "Римская" [ref=f7e557]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=108&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e563]: ・13 минут пешком
+                - generic [ref=f7e564]:
+                  - link "Москва" [ref=f7e565]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЦАО" [ref=f7e566]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=4&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Таганский" [ref=f7e567]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=19&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Москва-Товарная" [ref=f7e568]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=425&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Нижегородская улица" [ref=f7e569]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=68
+                  - text: ","
+                  - link "13А" [ref=f7e570]:
+                    - /url: https://www.cian.ru/dom/moskva-nizhegorodskaya-ulica-dom-13a-52846/
+              - generic [ref=f7e573]:
+                - generic [ref=f7e574]: 2 850 000 ₽
+                - generic [ref=f7e576]: 219 231 ₽/м²
+              - generic [ref=f7e578]: Продаются апартаменты-студия в кирпичном доме 1961 года постройки. Общая площадь составляет 13 кв. м, и расположены они на минус первом этаже девятиэтажного здания. Окна находятся в приямке, что гарантирует тишину и уют. Апартамент передается в. черновом ремонте, что предоставляет отличную возможность для воплощения ваших дизайнерских идей и создания интерьера по своему вкусу. В апартаментах есть совмещенный санузел, что удобно для небольшой площади. Дом находится в хорошем состоянии, благодаря кирпичному материалу постройки, который отличается долговечностью и надежностью. Рядом с домом предусмотрены все необходимые удобства для комфортного проживания. В пешей доступности от апартаментов находятся школы, детские сады, клиники и магазины. До станции метро Москва-Товарная можно дойти за 10 минут, что обеспечивает отличную транспортную доступность и удобство перемещения по городу. Приглашаем вас на просмотр, чтобы оценить все преимущества этих апартаментов лично. Это отличный вариант для тех, кто ищет уютное жилье в Москве с возможностью создать пространство по своему вкусу.
+            - generic [ref=f7e581]:
+              - generic [ref=f7e582]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334594535/?context=4.77VFIDtYBXc.laDUvjUTRvY34iDerx2abIZxaEtC3_D-We8X2clLQBugRVrJL24uHOBlEPwo6pI6fpst-W47T_ZdFA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e586]:
+                  - generic [ref=f7e590]:
+                    - generic [ref=f7e592]:
+                      - generic [ref=f7e593]: Риелтор
+                      - generic [ref=f7e594]: ID 139716194
+                    - generic [ref=f7e596]: Документы проверены
+                  - generic [ref=f7e603]:
+                    - button "+7 967 585-02-..." [ref=f7e605]
+                    - button "Написать" [ref=f7e609]
+                - generic [ref=f7e613]:
+                  - button [ref=f7e618]
+                  - button [ref=f7e623]
+              - generic [ref=f7e633]:
+                - generic [ref=f7e634]: 3 часа назад
+                - generic [ref=f7e636]: сегодня, 09:33
+      - generic [ref=f7e639] [cursor=pointer]:
+        - generic [ref=f7e640]:
+          - generic [ref=f7e641]: Удобно искать квартиру с Циан-помощником
+          - generic [ref=f7e642]: Напишите ему, какая квартира нужна, и выбирайте только из подходящих вариантов
+        - button "Попробовать" [ref=f7e644]
+      - article [ref=f7e651]:
+        - generic [ref=f7e652] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e653]:
+            - /url: https://www.cian.ru/sale/flat/335323871/?context=4.CdjHzuWbDb0.xzBQqZfq1H1ys9IOR3R1PTaF5XbKHc3sqLDmUcA2G0Qr0op-lL9YMZQ1tiiSCvMv-6ozwB585aTtNA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e656]:
+              - listitem [ref=f7e657]
+              - listitem [ref=f7e660]
+              - listitem [ref=f7e663]
+              - listitem [ref=f7e666]
+              - listitem [ref=f7e669]
+              - listitem [ref=f7e672]
+              - listitem [ref=f7e675]
+              - listitem [ref=f7e678]
+              - listitem [ref=f7e681]
+              - listitem [ref=f7e684]
+              - listitem [ref=f7e687]
+              - listitem [ref=f7e690]
+              - listitem [ref=f7e693]
+              - listitem [ref=f7e696]
+              - listitem [ref=f7e699]
+              - listitem [ref=f7e702]
+              - listitem [ref=f7e705]
+              - listitem [ref=f7e708]
+              - listitem [ref=f7e711]
+          - generic [ref=f7e729]:
+            - generic [ref=f7e731]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/335323871/?context=4.CdjHzuWbDb0.xzBQqZfq1H1ys9IOR3R1PTaF5XbKHc3sqLDmUcA2G0Qr0op-lL9YMZQ1tiiSCvMv-6ozwB585aTtNA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Лучшее предложение в Митино! 3-комн. квартира, 74,3 м², 2/17 этаж" [ref=f7e734]:
+                - /url: https://www.cian.ru/sale/flat/335323871/?context=4.CdjHzuWbDb0.xzBQqZfq1H1ys9IOR3R1PTaF5XbKHc3sqLDmUcA2G0Qr0op-lL9YMZQ1tiiSCvMv-6ozwB585aTtNA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e735]: Лучшее предложение в Митино!
+                - generic [ref=f7e736]: 3-комн. квартира, 74,3 м², 2/17 этаж
+              - generic [ref=f7e738]: Проверено в Росреестре
+              - generic [ref=f7e744]:
+                - generic [ref=f7e745]:
+                  - link "Волоколамская" [ref=f7e746]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=234&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e752]: ・8 минут пешком
+                - generic [ref=f7e753]:
+                  - link "Москва" [ref=f7e754]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СЗАО" [ref=f7e755]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=1&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Митино" [ref=f7e756]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=126&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Волоколамская" [ref=f7e757]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=234&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Пятницкое шоссе" [ref=f7e758]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1937
+                  - text: ","
+                  - link "13К1" [ref=f7e759]:
+                    - /url: https://www.cian.ru/dom/moskva-pyatnickoe-shosse-dom-13k1-67699/
+              - generic [ref=f7e762]:
+                - generic [ref=f7e763]: 19 500 000 ₽
+                - generic [ref=f7e765]: 262 450 ₽/м²
+              - generic [ref=f7e767]: Предлагается трехкомнатная квартира в одном из лучших домов в Митино! Дом серии П-44. Изолированные комнаты. Хорошие соседи. Чистый подъезд. Квартира полностью готова под ремонт (пианино в комнате уже нет). Новая входная дверь. БЕЗ долгов, БЕЗ обременений/арестов, БЕЗ мат.капа. Свободная продажа. Никто не прописан. Полная стоимость в ДКП. Один взрослый собственник, НЕ состоящий на учетах в НД и ПНД.
+            - generic [ref=f7e770]:
+              - generic [ref=f7e771]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/335323871/?context=4.CdjHzuWbDb0.xzBQqZfq1H1ys9IOR3R1PTaF5XbKHc3sqLDmUcA2G0Qr0op-lL9YMZQ1tiiSCvMv-6ozwB585aTtNA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e775]:
+                  - generic [ref=f7e779]:
+                    - generic [ref=f7e781]:
+                      - generic [ref=f7e782]: Агентство недвижимости
+                      - link "Mango Realty" [ref=f7e784]:
+                        - /url: https://cian.ru/company/113158400/
+                    - generic [ref=f7e786]: Суперагент
+                  - generic [ref=f7e795]:
+                    - link "Посмотреть все объекты" [ref=f7e796]:
+                      - /url: /cat.php?id_user=113158400&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 986 314-24-..." [ref=f7e798]
+                    - button "Написать" [ref=f7e802]
+                - generic [ref=f7e806]:
+                  - button [ref=f7e811]
+                  - button [ref=f7e816]
+              - generic [ref=f7e825]:
+                - generic [ref=f7e826]:
+                  - generic [ref=f7e827]: неделю назад
+                  - generic [ref=f7e829]: 27 окт, 13:02
+                - generic [ref=f7e831]: Как опередить это объявление?
+      - article [ref=f7e833]:
+        - generic [ref=f7e834] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e835]:
+            - /url: https://www.cian.ru/sale/flat/333332465/?context=4.UJ4KaoFYNAA.ym9as5XtsDSMSQ-jtiZke0VGdpBD2UB7uLhub61ewIb6_Mgh-aKJ3z80sZNbCr7lPKxX0v5o06U5Lg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e838]:
+              - listitem [ref=f7e839]
+              - listitem [ref=f7e842]
+              - listitem [ref=f7e845]
+              - listitem [ref=f7e848]
+              - listitem [ref=f7e851]
+              - listitem [ref=f7e854]
+              - listitem [ref=f7e857]
+              - listitem [ref=f7e860]
+              - listitem [ref=f7e863]
+              - listitem [ref=f7e866]
+              - listitem [ref=f7e869]
+          - generic [ref=f7e887]:
+            - generic [ref=f7e889]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333332465/?context=4.UJ4KaoFYNAA.ym9as5XtsDSMSQ-jtiZke0VGdpBD2UB7uLhub61ewIb6_Mgh-aKJ3z80sZNbCr7lPKxX0v5o06U5Lg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Отличное Предложение! 1-комн. квартира, 39,2 м², 11/25 этаж" [ref=f7e892]:
+                - /url: https://www.cian.ru/sale/flat/333332465/?context=4.UJ4KaoFYNAA.ym9as5XtsDSMSQ-jtiZke0VGdpBD2UB7uLhub61ewIb6_Mgh-aKJ3z80sZNbCr7lPKxX0v5o06U5Lg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e893]: Отличное Предложение!
+                - generic [ref=f7e894]: 1-комн. квартира, 39,2 м², 11/25 этаж
+              - generic [ref=f7e896]:
+                - link "ЖК «Первый Нагатинский»" [ref=f7e898]:
+                  - /url: https://zhk-1-y-nagatinskiy-i.cian.ru/
+                - generic [ref=f7e899]:
+                  - link "Нагатинская" [ref=f7e900]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=73&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e906]: ・7 минут пешком
+                - generic [ref=f7e907]:
+                  - link "Москва" [ref=f7e908]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮАО" [ref=f7e909]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=9&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Нагатино-Садовники" [ref=f7e910]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=91&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Нагатинская" [ref=f7e911]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=73&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Первый Нагатинский ЖК" [ref=f7e912]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&location%5B0%5D=1319200&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "1.3" [ref=f7e913]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=16192921&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e916]:
+                - generic [ref=f7e917]: 24 200 000 ₽
+                - generic [ref=f7e919]: 617 347 ₽/м²
+              - generic [ref=f7e921]: "КЛЮЧИ НА РУКАХ! Предлагаем к покупке прекрасный вариант евро 2-х комнатной квартиры в современном комплексе бизнес-класса \"1-й Нагатинский\" - вблизи благоустроенных набережных: Нагатинская, Новоданиловская и Набережная Марка Шагала. Один взрослый собственник. Полная стоимость в ДКП. Быстрый выход на сделку. Квартира c функциональной планировкой, общей площадью 39,69 кв.м: Кухня-гостинная - 16.63 кв. м Спальня - 12.04 кв. м Коридор - 5.85 кв. м C/у- 5.17 кв.м Высота потолков: 3,15 м Высота панорамных окон: 2,75 м Квартира с отделкой White Box (предчистовая), включает в себя: стяжку пола, возведенные межкомнатные перегородки, шпаклевку стен и потолков, разводку электросетей. О комплексе: Настоящий бизнес-класс с премиальной инфраструктурой Дизайнерские лобби Sky-бар для резидентов на крыше Приватные пространства для мероприятий Благоустроенная территория Расположение: Шаговая доступность метро Нагатинская и МЦК Верхние котлы Рядом живописная набережная для прогулок Строящийся детский сад в непосредственной близости. Звоните и приходите на просмотр."
+            - generic [ref=f7e924]:
+              - generic [ref=f7e925]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333332465/?context=4.UJ4KaoFYNAA.ym9as5XtsDSMSQ-jtiZke0VGdpBD2UB7uLhub61ewIb6_Mgh-aKJ3z80sZNbCr7lPKxX0v5o06U5Lg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e929]:
+                  - generic [ref=f7e933]:
+                    - generic [ref=f7e935]:
+                      - generic [ref=f7e936]: Агентство недвижимости
+                      - link "do A.S.A.P." [ref=f7e938]:
+                        - /url: https://cian.ru/company/49314598/
+                    - generic [ref=f7e940]: Документы проверены
+                  - generic [ref=f7e947]:
+                    - link "Посмотреть все объекты" [ref=f7e948]:
+                      - /url: /cat.php?id_user=49314598&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 951 044-04-..." [ref=f7e950]
+                    - button "Написать" [ref=f7e954]
+                - generic [ref=f7e958]:
+                  - button [ref=f7e963]
+                  - button [ref=f7e968]
+              - generic [ref=f7e977]:
+                - generic [ref=f7e978]:
+                  - generic [ref=f7e979]: 2 часа назад
+                  - generic [ref=f7e981]: сегодня, 11:16
+                - generic [ref=f7e983]: Как опередить это объявление?
+      - article [ref=f7e987]:
+        - generic [ref=f7e988] [cursor=pointer]:
+          - link [ref=f7e989]:
+            - /url: https://www.cian.ru/sale/flat/332450564/?context=4.w5s1XiMfBJM.aThLnhWuJMfITV8S-AYj35zPUmqKoD7WYU1hUu6WXBUBCnTY3U8WdA3u_ZvC-B1bxSPmTkAtWv837g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e992]:
+              - listitem [ref=f7e993]
+              - listitem [ref=f7e996]
+              - listitem [ref=f7e999]
+              - listitem [ref=f7e1002]
+              - listitem [ref=f7e1005]
+              - listitem [ref=f7e1008]
+              - listitem [ref=f7e1011]
+              - listitem [ref=f7e1014]
+              - listitem [ref=f7e1017]
+              - listitem [ref=f7e1020]
+              - listitem [ref=f7e1023]
+              - listitem [ref=f7e1026]
+              - listitem [ref=f7e1029]
+              - listitem [ref=f7e1032]
+              - listitem [ref=f7e1035]
+              - listitem [ref=f7e1038]
+              - listitem [ref=f7e1041]
+              - listitem [ref=f7e1044]
+              - listitem [ref=f7e1047]
+              - listitem [ref=f7e1050]
+              - listitem [ref=f7e1053]
+              - listitem [ref=f7e1056]
+              - listitem [ref=f7e1059]
+              - listitem [ref=f7e1062]
+              - listitem [ref=f7e1065]
+              - listitem [ref=f7e1068]
+          - generic [ref=f7e1071]:
+            - generic [ref=f7e1073]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/332450564/?context=4.w5s1XiMfBJM.aThLnhWuJMfITV8S-AYj35zPUmqKoD7WYU1hUu6WXBUBCnTY3U8WdA3u_ZvC-B1bxSPmTkAtWv837g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 60,9 м², 3/22 этаж" [ref=f7e1076]:
+                - /url: https://www.cian.ru/sale/flat/332450564/?context=4.w5s1XiMfBJM.aThLnhWuJMfITV8S-AYj35zPUmqKoD7WYU1hUu6WXBUBCnTY3U8WdA3u_ZvC-B1bxSPmTkAtWv837g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e1078]: С мебелью
+              - generic [ref=f7e1089]:
+                - generic [ref=f7e1090]:
+                  - link "Новаторская" [ref=f7e1091]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=391&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e1097]: ・12 минут пешком
+                - generic [ref=f7e1098]:
+                  - link "Москва" [ref=f7e1099]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮЗАО" [ref=f7e1100]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=10&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Обручевский" [ref=f7e1101]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=106&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Новаторская" [ref=f7e1102]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=391&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Новаторов" [ref=f7e1103]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1608
+                  - text: ","
+                  - link "36К2" [ref=f7e1104]:
+                    - /url: https://www.cian.ru/dom/moskva-ulica-novatorov-dom-36k2-53811/
+              - generic [ref=f7e1107]:
+                - generic [ref=f7e1108]: 23 500 000 ₽
+                - generic [ref=f7e1110]: 385 878 ₽/м²
+              - generic [ref=f7e1112]: "Номер объекта: 556333. 2-комнатная квартира с отличной планировкой в одном из самых зеленых районов Москвы О квартире Удобная планировка, которая остается актуальной независимо от моды: -две большие изолированные комнаты; -просторный коридор без ощущения тесноты; -раздельный санузел; -большая кухня; -эркерные окна, благодаря которым в квартире много естественного света; -просторный балкон.Квартира требует ремонта, а значит вы сможете реализовать именно тот интерьер, о котором давно мечтали, не переплачивая за демонтаж чужого ремонта. О доме и районе Дом расположен в тихом зеленом дворе вдали от шумных магистралей. Рядом несколько школ, детские сады, магазины, поликлиники, спортивные клубы и все необходимое для комфортной жизни семьи. Настоящее преимущество этой локации — большое количество парков и мест для прогулок. В пешей доступности находятся Воронцовский парк, Юго-Западный лесопарк и ландшафтный заказник \"Тропарёвский\" — отличные места для прогулок, пробежек, велосипедных маршрутов и отдыха на природе в любое время года. До метро можно дойти пешком, а удобный выезд на Ленинский проспект и другие крупные магистрали позволяет быстро добраться в любую часть города. Для кого эта квартира Это отличный вариант для семьи с детьми, молодой пары или тех, кто хочет приобрести квартиру в престижном районе Москвы и создать пространство полностью под свои желания. Звоните — с удовольствием отвечу на вопросы и организую просмотр в удобное для вас время."
+            - generic [ref=f7e1115]:
+              - generic [ref=f7e1116]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/332450564/?context=4.w5s1XiMfBJM.aThLnhWuJMfITV8S-AYj35zPUmqKoD7WYU1hUu6WXBUBCnTY3U8WdA3u_ZvC-B1bxSPmTkAtWv837g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1120]:
+                  - generic [ref=f7e1124]:
+                    - generic [ref=f7e1126]:
+                      - generic [ref=f7e1127]: Агентство недвижимости
+                      - link "ИНФИНИТИ" [ref=f7e1129]:
+                        - /url: https://cian.ru/company/99896812/
+                    - generic [ref=f7e1131]: Суперагент
+                  - generic [ref=f7e1140]:
+                    - button "+7 989 407-08-..." [ref=f7e1142]
+                    - button "Написать" [ref=f7e1146]
+                - generic [ref=f7e1150]:
+                  - button [ref=f7e1155]
+                  - button [ref=f7e1160]
+              - generic [ref=f7e1170]:
+                - generic [ref=f7e1171]: вчера
+                - generic [ref=f7e1173]: 1 ноя, 14:10
+      - article [ref=f7e1176]:
+        - generic [ref=f7e1177] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e1178]:
+            - /url: https://www.cian.ru/sale/flat/332695504/?context=4.wAni1dZWV84.PtXbeSQHNbPPidR9NgmOlEcKLUBg2A-8z90v4z3sCipigULNwiVOYgUkEtdsvmL6CkvGeAmyzXSUSw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e1181]:
+              - listitem [ref=f7e1182]
+              - listitem [ref=f7e1185]
+              - listitem [ref=f7e1188]
+              - listitem [ref=f7e1191]
+              - listitem [ref=f7e1194]
+              - listitem [ref=f7e1197]
+              - listitem [ref=f7e1200]
+              - listitem [ref=f7e1203]
+              - listitem [ref=f7e1206]
+              - listitem [ref=f7e1209]
+              - listitem [ref=f7e1212]
+              - listitem [ref=f7e1215]
+              - listitem [ref=f7e1218]
+              - listitem [ref=f7e1221]
+              - listitem [ref=f7e1224]
+              - listitem [ref=f7e1227]
+              - listitem [ref=f7e1230]
+              - listitem [ref=f7e1233]
+              - listitem [ref=f7e1236]
+          - generic [ref=f7e1258]:
+            - generic [ref=f7e1260]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/332695504/?context=4.wAni1dZWV84.PtXbeSQHNbPPidR9NgmOlEcKLUBg2A-8z90v4z3sCipigULNwiVOYgUkEtdsvmL6CkvGeAmyzXSUSw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Отличная студия Студия, 24,5 м², 4/26 этаж" [ref=f7e1263]:
+                - /url: https://www.cian.ru/sale/flat/332695504/?context=4.wAni1dZWV84.PtXbeSQHNbPPidR9NgmOlEcKLUBg2A-8z90v4z3sCipigULNwiVOYgUkEtdsvmL6CkvGeAmyzXSUSw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1264]: Отличная студия
+                - generic [ref=f7e1265]: Студия, 24,5 м², 4/26 этаж
+              - generic [ref=f7e1267]:
+                - link "ЖК «Символ»" [ref=f7e1269]:
+                  - /url: https://zhk-simvol-i.cian.ru/
+                - generic [ref=f7e1270]:
+                  - link "Авиамоторная" [ref=f7e1271]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=1&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e1277]: ・14 минут пешком
+                - generic [ref=f7e1278]:
+                  - link "Москва" [ref=f7e1279]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮВАО" [ref=f7e1280]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=8&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Лефортово" [ref=f7e1281]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=75&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Авиамоторная" [ref=f7e1282]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=1&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "проезд Невельского" [ref=f7e1283]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1051309
+                  - text: ","
+                  - link "1к2" [ref=f7e1284]:
+                    - /url: https://www.cian.ru/dom/moskva-proezd-nevelskogo-dom-1k2-8709866/
+              - generic [ref=f7e1287]:
+                - generic [ref=f7e1288]: 16 300 000 ₽
+                - generic [ref=f7e1290]: 665 306 ₽/м²
+              - generic [ref=f7e1292]: Предлагаем вашему вниманию отличную студию в ЖК Символ. Общая площадь с балконом 25,5 кв.м., без балкона 24,5 кв.м., комната 20,1 кв.м., совмещенный санузел 4,4 кв.м. Высокие потолки 3,1 м. Оптимальная площадь, комфортная и с точки зрения жизни, и с точки зрения инвестиций. Комфортный 4 этаж. Закрытая территория, уютное внутреннее пространство для детей и взрослых. Хороший вид из окна. Дом находится в пешей доступности от всей социальной и торговой инфраструктуры. Зеленый район, прекрасные видовые характеристики в любой точке квартала. Качественное жилье от ведущего девелопера столицы, компании Донстрой. Свободная продажа. Полная стоимость в договоре. Будем рады показать вам наш объект и ответить на ваши вопросы.
+            - generic [ref=f7e1295]:
+              - generic [ref=f7e1296]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/332695504/?context=4.wAni1dZWV84.PtXbeSQHNbPPidR9NgmOlEcKLUBg2A-8z90v4z3sCipigULNwiVOYgUkEtdsvmL6CkvGeAmyzXSUSw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1300]:
+                  - generic [ref=f7e1304]:
+                    - generic [ref=f7e1306]:
+                      - generic [ref=f7e1307]: Агентство недвижимости
+                      - link "do A.S.A.P." [ref=f7e1309]:
+                        - /url: https://cian.ru/company/49314598/
+                    - generic [ref=f7e1311]: Документы проверены
+                  - generic [ref=f7e1318]:
+                    - link "Посмотреть все объекты" [ref=f7e1319]:
+                      - /url: /cat.php?id_user=49314598&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 916 356-20-..." [ref=f7e1321]
+                - generic [ref=f7e1325]:
+                  - button [ref=f7e1330]
+                  - button [ref=f7e1335]
+              - generic [ref=f7e1344]:
+                - generic [ref=f7e1345]:
+                  - generic [ref=f7e1346]: 5 минут назад
+                  - generic [ref=f7e1348]: сегодня, 13:10
+                - generic [ref=f7e1350]: Как опередить это объявление?
+      - article [ref=f7e1353]:
+        - generic [ref=f7e1354] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e1355]:
+            - /url: https://www.cian.ru/sale/flat/334697668/?context=4.nVi3BHjbxAY.JlFbdnajwMCmhSXloY6dXfVv0eJduOZHT0-VlYaEtAJV48ZrgWbHu-a2FRSgOaX1I1R5cbwNB-AY2Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e1358]:
+              - listitem [ref=f7e1359]
+              - listitem [ref=f7e1362]
+              - listitem [ref=f7e1365]
+              - listitem [ref=f7e1368]
+              - listitem [ref=f7e1371]
+              - listitem [ref=f7e1374]
+              - listitem [ref=f7e1377]
+              - listitem [ref=f7e1380]
+              - listitem [ref=f7e1383]
+              - listitem [ref=f7e1386]
+              - listitem [ref=f7e1389]
+              - listitem [ref=f7e1392]
+              - listitem [ref=f7e1395]
+              - listitem [ref=f7e1398]
+              - listitem [ref=f7e1401]
+              - listitem [ref=f7e1404]
+              - listitem [ref=f7e1407]
+              - listitem [ref=f7e1410]
+          - generic [ref=f7e1428]:
+            - generic [ref=f7e1430]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334697668/?context=4.nVi3BHjbxAY.JlFbdnajwMCmhSXloY6dXfVv0eJduOZHT0-VlYaEtAJV48ZrgWbHu-a2FRSgOaX1I1R5cbwNB-AY2Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "1-комн. квартира, 44,43 м², 36/55 этаж" [ref=f7e1433]:
+                - /url: https://www.cian.ru/sale/flat/334697668/?context=4.nVi3BHjbxAY.JlFbdnajwMCmhSXloY6dXfVv0eJduOZHT0-VlYaEtAJV48ZrgWbHu-a2FRSgOaX1I1R5cbwNB-AY2Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e1435]:
+                - link "ЖК «Мод»" [ref=f7e1437]:
+                  - /url: https://zhk-mod-i.cian.ru/
+                - generic [ref=f7e1438]:
+                  - link "Марьина Роща" [ref=f7e1439]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=236&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e1445]: ・7 минут пешком
+                - generic [ref=f7e1446]:
+                  - link "Москва" [ref=f7e1447]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СВАО" [ref=f7e1448]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=6&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Марьина роща" [ref=f7e1449]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=47&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Марьина Роща" [ref=f7e1450]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=516&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица 4-я Марьиной рощи" [ref=f7e1451]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1447
+                  - text: ","
+                  - link "10к3" [ref=f7e1452]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=15991159&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e1455]:
+                - generic [ref=f7e1456]: 25 000 000 ₽
+                - generic [ref=f7e1458]: 562 683 ₽/м²
+              - generic [ref=f7e1460]: "id 246171 Предлагаем к покупке квартиру 2Е формата, в ЖК MOD, на 36 этаже / 55 этажного корпуса MANN - общей площадью 44,43 м2. Окна на Восток. Вид: панорама города, Пак Соколики Лесной массив. В дополнение кладовка на -2 этаже: 7,8 м2 в цену квартиры не входит. После застройщика Отделка Whitebox была приведена в порядок - полностью перезалита новая стяжка. Этажность полностью нивелирует шум дорог. Панорамные окна в пол. Установлено Две Сплитсистемы (охлаждения воздуха). Есть Новый дизайн проект - пепредадим покупателю в подарок. Стоит отметить и просторную кухню-гостиную 21,15 кв.м. , из которых ниша кухни составила 4,65 кв.м. отличное деление комнаты позволяет сохранить зонирование пространства. Территория комплекса закрытая, с контролем доступа, умный дом. Высокий уровень безопасности обеспечивают камеры видеонаблюдения, охранные службы и консьерж. Для пешеходных прогулок и отдыха в центре двора расположен мост со смотровой площадкой и зеркальной поверхностью основания. На придомовой территории спроектированы игровые площадки для детей разных возрастов и зоны ожидания для родителей. Для любителей активного отдыха разработаны многофункциональные спортивные площадки, турники для различных уровней физической подготовки. На территории комплекса расположены тихие, уютные зоны отдыха с гамаками и скамейками, 3 искусственных водоёма с подсветкой, проведено ландшафтное озеленение. В проекте предусмотрена центральная площадь — место для проведения масштабных мероприятий: ярмарки, выставки цветов, установка центральной елки. На ней расположились: места для отдыха, напольные шахматы, сухой фонтан. Для владельцев автомобилей и мотоциклов предусмотрен двухуровневый подземный паркинг, оборудованный контролем доступа: въезд возможен только по биометрии или по звонку хозяина квартиры. Жилой комплекс расположен в историческом районе Москвы — Марьина Роща. Инфраструктура развита, в шаговой доступности: школы, детские сады, салоны красоты, поликлиники. До метро Марьина Роща и парка Фестивальный — 5 минут пешком. Звоните, пишите! Отвечу на все вопросы."
+            - generic [ref=f7e1463]:
+              - generic [ref=f7e1464]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334697668/?context=4.nVi3BHjbxAY.JlFbdnajwMCmhSXloY6dXfVv0eJduOZHT0-VlYaEtAJV48ZrgWbHu-a2FRSgOaX1I1R5cbwNB-AY2Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1468]:
+                  - generic [ref=f7e1472]:
+                    - generic [ref=f7e1474]:
+                      - generic [ref=f7e1475]: Агентство недвижимости
+                      - link "Prime" [ref=f7e1477]:
+                        - /url: https://cian.ru/company/491653/
+                    - generic [ref=f7e1479]: Суперагент
+                  - generic [ref=f7e1488]:
+                    - link "Посмотреть все объекты" [ref=f7e1489]:
+                      - /url: /cat.php?id_user=491653&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 985 304-81-..." [ref=f7e1491]
+                    - button "Написать" [ref=f7e1495]
+                - generic [ref=f7e1499]:
+                  - button [ref=f7e1504]
+                  - button [ref=f7e1509]
+              - generic [ref=f7e1518]:
+                - generic [ref=f7e1519]:
+                  - generic [ref=f7e1520]: 2 недели назад
+                  - generic [ref=f7e1522]: 19 окт, 10:23
+                - generic [ref=f7e1524]: Как опередить это объявление?
+      - article [ref=f7e1526]:
+        - generic [ref=f7e1527] [cursor=pointer]:
+          - link [ref=f7e1528]:
+            - /url: https://www.cian.ru/sale/flat/335045639/?context=4.NWQbfmOHjZk.5hL9Eq0mMYSez6lHh2Cu-LDdskfXE7QZpuFyBoeiKWfUmgoMn8x5IZg_YwvPaHYTXpZds4GLZeTpdQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e1531]:
+              - listitem [ref=f7e1532]
+              - listitem [ref=f7e1535]
+              - listitem [ref=f7e1538]
+              - listitem [ref=f7e1541]
+              - listitem [ref=f7e1544]
+              - listitem [ref=f7e1547]
+              - listitem [ref=f7e1550]
+              - listitem [ref=f7e1553]
+              - listitem [ref=f7e1556]
+              - listitem [ref=f7e1559]
+              - listitem [ref=f7e1562]
+              - listitem [ref=f7e1565]
+              - listitem [ref=f7e1568]
+              - listitem [ref=f7e1571]
+              - listitem [ref=f7e1574]
+              - listitem [ref=f7e1577]
+              - listitem [ref=f7e1580]
+              - listitem [ref=f7e1583]
+              - listitem [ref=f7e1586]
+              - listitem [ref=f7e1589]
+              - listitem [ref=f7e1592]
+              - listitem [ref=f7e1595]
+              - listitem [ref=f7e1598]
+              - listitem [ref=f7e1601]
+              - listitem [ref=f7e1604]
+              - listitem [ref=f7e1607]
+              - listitem [ref=f7e1610]
+              - listitem [ref=f7e1613]
+              - listitem [ref=f7e1616]
+              - listitem [ref=f7e1619]
+              - listitem [ref=f7e1622]
+              - listitem [ref=f7e1625]
+              - listitem [ref=f7e1628]
+              - listitem [ref=f7e1631]
+              - listitem [ref=f7e1634]
+              - listitem [ref=f7e1637]
+              - listitem [ref=f7e1640]
+          - generic [ref=f7e1643]:
+            - generic [ref=f7e1645]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/335045639/?context=4.NWQbfmOHjZk.5hL9Eq0mMYSez6lHh2Cu-LDdskfXE7QZpuFyBoeiKWfUmgoMn8x5IZg_YwvPaHYTXpZds4GLZeTpdQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Просторная двушка 2-комн. квартира, 45,2 м², 2/5 этаж" [ref=f7e1648]:
+                - /url: https://www.cian.ru/sale/flat/335045639/?context=4.NWQbfmOHjZk.5hL9Eq0mMYSez6lHh2Cu-LDdskfXE7QZpuFyBoeiKWfUmgoMn8x5IZg_YwvPaHYTXpZds4GLZeTpdQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1649]: Просторная двушка
+                - generic [ref=f7e1650]: 2-комн. квартира, 45,2 м², 2/5 этаж
+              - generic [ref=f7e1652]: Хорошая цена
+              - generic [ref=f7e1658]:
+                - generic [ref=f7e1659]:
+                  - link "Академическая" [ref=f7e1660]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=3&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e1666]: ・12 минут пешком
+                - generic [ref=f7e1667]:
+                  - link "Москва" [ref=f7e1668]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮЗАО" [ref=f7e1669]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=10&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Академический" [ref=f7e1670]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=100&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Академическая" [ref=f7e1671]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=3&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Винокурова" [ref=f7e1672]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=789
+                  - text: ","
+                  - link "7/5К2" [ref=f7e1673]:
+                    - /url: https://www.cian.ru/dom/moskva-ulica-vinokurova-dom-7-5k2-37622/
+              - generic [ref=f7e1676]:
+                - generic [ref=f7e1677]: 17 900 000 ₽
+                - generic [ref=f7e1679]: 396 018 ₽/м²
+              - generic [ref=f7e1681]: Продается уютная двухкомнатная квартира общей площадью 45.2 кв. м на улице Винокурова, 7/5к2. Жилая площадь составляет 26.1 кв. м, а кухня — 6.3 кв. м. Квартира расположена на 2 этаже из 5 в кирпичном доме 1960 года постройки. Высота потолков — 2.77 метра. Из окон открывается вид во двор, что обеспечивает тишину и уют. Квартира без ремонта, что позволяет новому владельцу воплотить свои дизайнерские идеи и создать идеальное пространство для жизни. В квартире есть один балкон и отдельный санузел. Дом в хорошем состоянии, с мусоропроводом для удобства жильцов. В шаговой доступности находятся школы, детские сады, клиники и магазины, поэтому можно быстро и легко добраться до всех необходимых учреждений. До метро "Академическая" всего 12 минут пешком, что делает этот район особенно привлекательным для проживания. По документам 1 собственник по ДКП Продажа свободная Без обременений и мат.капиталов Быстрый выход на сделку Приглашаем вас на просмотр квартиры, чтобы вы могли лично оценить все ее преимущества. Записывайтесь на удобное для вас время!
+            - generic [ref=f7e1684]:
+              - generic [ref=f7e1685]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/335045639/?context=4.NWQbfmOHjZk.5hL9Eq0mMYSez6lHh2Cu-LDdskfXE7QZpuFyBoeiKWfUmgoMn8x5IZg_YwvPaHYTXpZds4GLZeTpdQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1689]:
+                  - generic [ref=f7e1693]:
+                    - generic [ref=f7e1695]:
+                      - generic [ref=f7e1696]: Агентство недвижимости
+                      - link "Мистер Флип" [ref=f7e1698]:
+                        - /url: https://cian.ru/company/3047716/
+                    - generic [ref=f7e1700]: Документы проверены
+                  - generic [ref=f7e1707]:
+                    - button "+7 986 264-21-..." [ref=f7e1709]
+                    - button "Написать" [ref=f7e1713]
+                - generic [ref=f7e1717]:
+                  - button [ref=f7e1722]
+                  - button [ref=f7e1727]
+              - generic [ref=f7e1737]:
+                - generic [ref=f7e1738]: вчера
+                - generic [ref=f7e1740]: вчера, 14:01
+      - article [ref=f7e1743]:
+        - generic [ref=f7e1744] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e1745]:
+            - /url: https://www.cian.ru/sale/flat/323374339/?context=4.QHTaq2eMO90.kyiJVsA7agYYDsjgrKAQOnBT-r5SARosqSB0nZFnVKnkrN268ZgOoGD5gjGmfncXGgOKegEczCSJwg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e1748]:
+              - listitem [ref=f7e1749]
+              - listitem [ref=f7e1752]
+              - listitem [ref=f7e1755]
+              - listitem [ref=f7e1758]
+              - listitem [ref=f7e1761]
+              - listitem [ref=f7e1764]
+              - listitem [ref=f7e1767]
+              - listitem [ref=f7e1770]
+          - generic [ref=f7e1792]:
+            - generic [ref=f7e1794]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/323374339/?context=4.QHTaq2eMO90.kyiJVsA7agYYDsjgrKAQOnBT-r5SARosqSB0nZFnVKnkrN268ZgOoGD5gjGmfncXGgOKegEczCSJwg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-ком 52 м². Ключи сразу 2-комн. апартаменты, 52 м², 19/22 этаж" [ref=f7e1797]:
+                - /url: https://www.cian.ru/sale/flat/323374339/?context=4.QHTaq2eMO90.kyiJVsA7agYYDsjgrKAQOnBT-r5SARosqSB0nZFnVKnkrN268ZgOoGD5gjGmfncXGgOKegEczCSJwg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1798]: 2-ком 52 м². Ключи сразу
+                - generic [ref=f7e1799]: 2-комн. апартаменты, 52 м², 19/22 этаж
+              - generic [ref=f7e1801]:
+                - link "ЖК «Апарт-комплекс Движение.Тушино»" [ref=f7e1803]:
+                  - /url: https://zhk-apart-otel-dvizhenietushino-i.cian.ru/
+                - generic [ref=f7e1804]:
+                  - link "Спартак" [ref=f7e1805]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=275&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e1811]: ・6 минут пешком
+                - generic [ref=f7e1812]:
+                  - link "Москва" [ref=f7e1813]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СЗАО" [ref=f7e1814]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=1&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Покровское-Стрешнево" [ref=f7e1815]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=127&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Спартак" [ref=f7e1816]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=275&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Волоколамское шоссе" [ref=f7e1817]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=821
+                  - text: ","
+                  - link "71/22к1" [ref=f7e1818]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=10568270&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e1821]:
+                - generic [ref=f7e1822]: 17 180 738 ₽
+                - generic [ref=f7e1824]: 330 399 ₽/м²
+              - generic [ref=f7e1826]: "Квартал готовых апартаментов в зеленом районе Покровское-Стрешнево. Лот в статусе Новостройка. Всего 5 минут пешком до м. Спартак и Тушинская, 15-20 минут до центра. Апартаменты 52 м² на 19-ом этаже. Функциональная планировка: две комнаты, два санузла, вид на улицу. Без отделки. Окружение и инфраструктура: Комплекс расположен среди четырёх парков и рядом с набережной Москвы-реки - прогулочные зоны, пляж, экопарк 14 га. Рядом - крупнейший спортивный кластер Москвы: Лукойл Арена, теннисный центр, Чкалов Арена, скоро откроется дворец спорта с бассейном и секциями. Поблизости - 8 детских садов и 5 школ, включая профильные. На первых этажах уже работают кафе, ВкусВилл, супермаркет, аптека, маркетпойнты OZON/WB и детский центр Мама, я плыву!. Комфорт и безопасность: Закрытый двор без машин, зоны отдыха, детские и спортивные площадки, видеонаблюдение и контроль доступа. Стильные входные группы с консьерж-сервисом 24/7 и комьюнити-пространством. Бесшумные лифты из паркинга, кладовые для хранения вещей. Условия покупки: - Показ в день обращения - Ключи - в день сделки - Помощь с документами и одобрением"
+            - generic [ref=f7e1829]:
+              - generic [ref=f7e1830]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/323374339/?context=4.QHTaq2eMO90.kyiJVsA7agYYDsjgrKAQOnBT-r5SARosqSB0nZFnVKnkrN268ZgOoGD5gjGmfncXGgOKegEczCSJwg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e1834]:
+                  - generic [ref=f7e1838]:
+                    - generic [ref=f7e1840]:
+                      - generic [ref=f7e1841]: Риелтор
+                      - generic [ref=f7e1842]: ID 136397856
+                    - generic [ref=f7e1844]: Документы проверены
+                  - generic [ref=f7e1851]:
+                    - link "Посмотреть все объекты" [ref=f7e1852]:
+                      - /url: /cat.php?id_user=136397856&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 985 391-38-..." [ref=f7e1854]
+                    - button "Написать" [ref=f7e1858]
+                - generic [ref=f7e1862]:
+                  - button [ref=f7e1867]
+                  - button [ref=f7e1872]
+              - generic [ref=f7e1881]:
+                - generic [ref=f7e1882]:
+                  - generic [ref=f7e1883]: час назад
+                  - generic [ref=f7e1885]: сегодня, 11:39
+                - generic [ref=f7e1887]: Как опередить это объявление?
+      - article [ref=f7e1891]:
+        - generic [ref=f7e1892] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e1893]:
+            - /url: https://www.cian.ru/sale/flat/335549192/?context=4.v4FLrytfK2k.5qZ8vd_zLxXfl4ITIwvxm67jZMy5YFItv8aKTGC-6CmnevBaUNHibsdNaNjcZBQyCnh7Bpru-Wjp3Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e1896]:
+              - listitem [ref=f7e1897]
+              - listitem [ref=f7e1900]
+              - listitem [ref=f7e1903]
+              - listitem [ref=f7e1906]
+              - listitem [ref=f7e1909]
+              - listitem [ref=f7e1912]
+              - listitem [ref=f7e1915]
+              - listitem [ref=f7e1918]
+              - listitem [ref=f7e1921]
+              - listitem [ref=f7e1924]
+              - listitem [ref=f7e1927]
+              - listitem [ref=f7e1930]
+              - listitem [ref=f7e1933]
+              - listitem [ref=f7e1936]
+              - listitem [ref=f7e1939]
+              - listitem [ref=f7e1942]
+              - listitem [ref=f7e1945]
+              - listitem [ref=f7e1948]
+              - listitem [ref=f7e1951]
+          - generic [ref=f7e1969]:
+            - generic [ref=f7e1971]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/335549192/?context=4.v4FLrytfK2k.5qZ8vd_zLxXfl4ITIwvxm67jZMy5YFItv8aKTGC-6CmnevBaUNHibsdNaNjcZBQyCnh7Bpru-Wjp3Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 42,3 м², 3/34 этаж" [ref=f7e1974]:
+                - /url: https://www.cian.ru/sale/flat/335549192/?context=4.v4FLrytfK2k.5qZ8vd_zLxXfl4ITIwvxm67jZMy5YFItv8aKTGC-6CmnevBaUNHibsdNaNjcZBQyCnh7Bpru-Wjp3Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e1976]: Хорошая цена
+              - generic [ref=f7e1982]:
+                - link "ЖК «Твелв»" [ref=f7e1984]:
+                  - /url: https://zhk-twelve-i.cian.ru/
+                - generic [ref=f7e1985]:
+                  - link "Нагорная" [ref=f7e1986]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=74&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e1992]: ・8 минут пешком
+                - generic [ref=f7e1993]:
+                  - link "Москва" [ref=f7e1994]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮАО" [ref=f7e1995]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=9&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Нагорный" [ref=f7e1996]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=93&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Нагорная" [ref=f7e1997]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=74&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Электролитный проезд" [ref=f7e1998]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=2480
+                  - text: ","
+                  - link "6" [ref=f7e1999]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=2077918&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e2002]:
+                - generic [ref=f7e2003]: 21 500 000 ₽
+                - generic [ref=f7e2005]: 508 274 ₽/м²
+              - generic [ref=f7e2007]: "Арт. 146982419 евро-2 комнатная квартира с отдельной ГАРДЕРОБНОЙ в ЖК Бизнес класса , корпус 1 Подземный паркинг с закрытой тер-рией. Вид из окон в тихий двор СОЛНЕЧНАЯ сторона Заезд строго через охрану в подземный паркинг ! Консьерж в лобби ,видеонаблюдение по всей тер-рии. Общая площадь 42.5 кв.м. + лоджия с полупанорамным остеклением : комната 1 -14.2 кв.м. , кухня - гостиная 16.7 кв.м. Окна выходят во двор 3/34 этаж. ПОКУПАТЕЛЮ НА ДАННУЮ КВАРТИРУ СТАВКА 12.4 % ПО ИПОТЕКЕ на весь срок! ТРАНСПОРТНАЯ ДОСТУПНОСТЬ: -пешком метро \"Нагорная \" - 5 минут пешком, -удобный выезд на Варшавское и ТТК ИНФРАСТРУКТУРА: В ЖК собственный дет.сад , в пешей доступности школа 1454(с углубленным изучением отдельных предметов), 1161, 1526, детские сады. ТЦ \"РИО\", \"ГУДЗОН\", Горнолыжный склон \"КАНТА\", Фитнес-клуб с бассейном Сетевые магазины: Вкусвилл, Дикси, Пятерочка, К&Б , пункты WB, OZON , кафе , различные кружки для детей ЛЕГКО КУПИТЬ: -один собственник ; -никто не прописан; -подходит под ипотеку; - быстрый выход на сделку ; - помощь в одобрении кредита; - полное юридическое сопровождение сделки; Звоните! Рада буду ответить на все ваши вопросы с 10:00-21:00."
+            - generic [ref=f7e2010]:
+              - generic [ref=f7e2011]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/335549192/?context=4.v4FLrytfK2k.5qZ8vd_zLxXfl4ITIwvxm67jZMy5YFItv8aKTGC-6CmnevBaUNHibsdNaNjcZBQyCnh7Bpru-Wjp3Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e2015]:
+                  - generic [ref=f7e2019]:
+                    - generic [ref=f7e2021]:
+                      - generic [ref=f7e2022]: Агентство недвижимости
+                      - link "Самолет Плюс Москва ЮГ" [ref=f7e2024]:
+                        - /url: https://cian.ru/company/12323908/
+                    - generic [ref=f7e2026]: Документы проверены
+                  - generic [ref=f7e2033]:
+                    - link "Посмотреть все объекты" [ref=f7e2034]:
+                      - /url: /cat.php?id_user=12323908&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 923 072-54-..." [ref=f7e2036]
+                    - button "Написать" [ref=f7e2040]
+                - generic [ref=f7e2044]:
+                  - button [ref=f7e2049]
+                  - button [ref=f7e2054]
+              - generic [ref=f7e2063]:
+                - generic [ref=f7e2064]:
+                  - generic [ref=f7e2065]: час назад
+                  - generic [ref=f7e2067]: сегодня, 11:50
+                - generic [ref=f7e2069]: Как опередить это объявление?
+      - article [ref=f7e2072]:
+        - generic [ref=f7e2073] [cursor=pointer]:
+          - link [ref=f7e2074]:
+            - /url: https://www.cian.ru/sale/flat/333182441/?context=4.Mq14Vkh85kU.-tlAao5XSyMfQ28Ebu5QgYaq_X1VekYIqKW2NHr6oBSnrDWpzW279qbGMBIOPWkO0M3jCL8mdDVyBw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e2077]:
+              - listitem [ref=f7e2078]
+              - listitem [ref=f7e2081]
+              - listitem [ref=f7e2084]
+              - listitem [ref=f7e2087]
+              - listitem [ref=f7e2090]
+              - listitem [ref=f7e2093]
+              - listitem [ref=f7e2096]
+              - listitem [ref=f7e2099]
+              - listitem [ref=f7e2102]
+              - listitem [ref=f7e2105]
+              - listitem [ref=f7e2108]
+              - listitem [ref=f7e2111]
+              - listitem [ref=f7e2114]
+              - listitem [ref=f7e2117]
+              - listitem [ref=f7e2120]
+              - listitem [ref=f7e2123]
+              - listitem [ref=f7e2126]
+              - listitem [ref=f7e2129]
+              - listitem [ref=f7e2132]
+              - listitem [ref=f7e2135]
+              - listitem [ref=f7e2138]
+              - listitem [ref=f7e2141]
+              - listitem [ref=f7e2144]
+              - listitem [ref=f7e2147]
+              - listitem [ref=f7e2150]
+              - listitem [ref=f7e2153]
+              - listitem [ref=f7e2156]
+              - listitem [ref=f7e2159]
+              - listitem [ref=f7e2162]
+              - listitem [ref=f7e2165]
+              - listitem [ref=f7e2168]
+              - listitem [ref=f7e2171]
+              - listitem [ref=f7e2174]
+              - listitem [ref=f7e2177]
+              - listitem [ref=f7e2180]
+              - listitem [ref=f7e2183]
+          - generic [ref=f7e2186]:
+            - generic [ref=f7e2188]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333182441/?context=4.Mq14Vkh85kU.-tlAao5XSyMfQ28Ebu5QgYaq_X1VekYIqKW2NHr6oBSnrDWpzW279qbGMBIOPWkO0M3jCL8mdDVyBw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "3-комн. квартира, 75,6 м², 4/17 этаж" [ref=f7e2191]:
+                - /url: https://www.cian.ru/sale/flat/333182441/?context=4.Mq14Vkh85kU.-tlAao5XSyMfQ28Ebu5QgYaq_X1VekYIqKW2NHr6oBSnrDWpzW279qbGMBIOPWkO0M3jCL8mdDVyBw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e2193]: Только на Циан
+              - generic [ref=f7e2202]:
+                - generic [ref=f7e2203]:
+                  - link "Молодёжная" [ref=f7e2204]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=72&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e2210]: ・17 минут пешком
+                - generic [ref=f7e2211]:
+                  - link "Москва" [ref=f7e2212]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЗАО" [ref=f7e2213]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=11&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Кунцево" [ref=f7e2214]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=115&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Рабочий посёлок" [ref=f7e2215]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=401&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Кунцевская улица" [ref=f7e2216]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1318
+                  - text: ","
+                  - link "4К1" [ref=f7e2217]:
+                    - /url: https://www.cian.ru/dom/moskva-kuncevskaya-ulica-dom-4k1-25315/
+              - generic [ref=f7e2220]:
+                - generic [ref=f7e2221]: 22 750 000 ₽
+                - generic [ref=f7e2223]: 300 926 ₽/м²
+              - generic [ref=f7e2225]: "Продается 3-комнатная квартира общей площадью 75.6 кв.м. (включая лоджию) на 4/17 этаже панельного дома. Комнаты (11, 14 и 17) кв.м. кухня 10.1 кв.м. раздельный санузел, просторный коридор и лоджия 3.8 кв.м. Инфраструктура: Ближайшее метро и транспорт Молодёжная - около 1,5 км, ориентировочно 1620 минут пешком или несколько остановок на автобусе. Кунцевская - около 2 км, примерно 22 минуты пешком; также можно доехать наземным транспортом. МЦД Рабочий Посёлок - около 600-700 м, примерно 7-10 минут пешком. Это ближайшая железнодорожная станция. Автобусы, в частности 73 и 757, связывают Кунцево с Молодёжной, Кунцевской, Филёвским парком и станцией Рабочий Посёлок. В районе Кунцево в пешей и короткой транспортной доступности находятся общеобразовательные школы и дошкольные отделения. Магазины и торговые центры В самом доме и ближайших зданиях есть коммерческие помещения, включая магазины, сервисы, аптеки и бытовые организации. Рядом расположены супермаркеты и магазины повседневного спроса; в районе представлены сетевые магазины Магнит, Перекрёсток, ВкусВилл и другие торговые точки. Крупный объект торговли - ТЦ Кунцево Плаза у станции Молодёжная. Там работают магазины, супермаркет, кафе, рестораны, сервисные и спортивные организации. Клиники и аптеки В районе есть взрослые и детские поликлиники, стоматологии и частные медицинские центры. В качестве крупных медицинских учреждений западной части района можно рассматривать Клинико-диагностический центр 4 и медицинские организации в районе Крылатских Холмов. Аптеки находятся в ближайших жилых домах, на первых этажах коммерческих зданий и в районе Кунцево Плазы. Парки, прогулочные зоны и достопримечательности Суворовский парк - одна из ближайших прогулочных зон района; ориентировочно около 800м. В парке есть прогулочные маршруты, зелёные зоны, детские и спортивные площадки. Филёвский парк - крупная природно-рекреационная территория вдоль Москвы-реки. Подходит для прогулок, занятий спортом, велосипедных поездок и отдыха у воды. Москворецкий природно-исторический парк - большая природная территория на западе Москвы с лесными участками, водоёмами и маршрутами для прогулок. В окрестностях есть небольшие скверы и озеленённые дворовые пространства. Придомовая территория и безопасность Дом имеет 10 подъездов, по одному пассажирскому и грузовому лифту на подъезд, установлен мусоропровод. Во дворе есть детская и спортивная площадки. Документы основания: Наследство по закону 2026, 1 взрослый собственник, без долгов и обременений, свободная продажа, полная стоимость в договоре."
+            - generic [ref=f7e2228]:
+              - generic [ref=f7e2229]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333182441/?context=4.Mq14Vkh85kU.-tlAao5XSyMfQ28Ebu5QgYaq_X1VekYIqKW2NHr6oBSnrDWpzW279qbGMBIOPWkO0M3jCL8mdDVyBw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e2233]:
+                  - generic [ref=f7e2240]:
+                    - generic [ref=f7e2242]:
+                      - generic [ref=f7e2243]: Риелтор
+                      - link "Арсений Демченко" [ref=f7e2245]:
+                        - /url: https://cian.ru/agents/96031107/
+                    - generic [ref=f7e2247]: Суперагент
+                  - generic [ref=f7e2256]:
+                    - button "+7 923 077-20-..." [ref=f7e2258]
+                    - button "Написать" [ref=f7e2262]
+                - generic [ref=f7e2266]:
+                  - button [ref=f7e2271]
+                  - button [ref=f7e2276]
+              - generic [ref=f7e2286]:
+                - generic [ref=f7e2287]: два дня назад
+                - generic [ref=f7e2289]: 31 окт, 13:30
+      - article [ref=f7e2292]:
+        - generic [ref=f7e2293] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e2294]:
+            - /url: https://www.cian.ru/sale/flat/335351753/?context=4.eDKYR8SxHUA.am5J4OxFoj9iVy7dIKSrodhfBM-KsIEHwUQbfOgfH-oJHmN3gpKuyDhZrpJ5yFFF-FYTtm4BsqJsCQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e2297]:
+              - listitem [ref=f7e2298]
+              - listitem [ref=f7e2301]
+              - listitem [ref=f7e2304]
+              - listitem [ref=f7e2307]
+              - listitem [ref=f7e2310]
+              - listitem [ref=f7e2313]
+              - listitem [ref=f7e2316]
+              - listitem [ref=f7e2319]
+              - listitem [ref=f7e2322]
+              - listitem [ref=f7e2325]
+              - listitem [ref=f7e2328]
+              - listitem [ref=f7e2331]
+              - listitem [ref=f7e2334]
+              - listitem [ref=f7e2337]
+          - generic [ref=f7e2359]:
+            - generic [ref=f7e2361]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/335351753/?context=4.eDKYR8SxHUA.am5J4OxFoj9iVy7dIKSrodhfBM-KsIEHwUQbfOgfH-oJHmN3gpKuyDhZrpJ5yFFF-FYTtm4BsqJsCQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "1-комн. апартаменты, 34,7 м², 7/22 этаж" [ref=f7e2364]:
+                - /url: https://www.cian.ru/sale/flat/335351753/?context=4.eDKYR8SxHUA.am5J4OxFoj9iVy7dIKSrodhfBM-KsIEHwUQbfOgfH-oJHmN3gpKuyDhZrpJ5yFFF-FYTtm4BsqJsCQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e2366]:
+                - link "ЖК «Апарт-комплекс Движение.Тушино»" [ref=f7e2368]:
+                  - /url: https://zhk-apart-otel-dvizhenietushino-i.cian.ru/
+                - generic [ref=f7e2369]:
+                  - link "Спартак" [ref=f7e2370]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=275&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e2376]: ・6 минут пешком
+                - generic [ref=f7e2377]:
+                  - link "Москва" [ref=f7e2378]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СЗАО" [ref=f7e2379]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=1&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Покровское-Стрешнево" [ref=f7e2380]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=127&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Спартак" [ref=f7e2381]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=275&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Волоколамское шоссе" [ref=f7e2382]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=821
+                  - text: ","
+                  - link "71/22к1" [ref=f7e2383]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=10568270&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e2386]:
+                - generic [ref=f7e2387]: 12 692 913 ₽
+                - generic [ref=f7e2389]: 365 790 ₽/м²
+              - generic [ref=f7e2391]: "Номер объекта: 1049. Движение. Тушино — квартал готовых апартаментов с яркой архитектурой и благоустроенной средой в экологически чистом районе Покровское-Стрешнево. Метро Спартак и метро Тушинская в 5 минутах пешком. До центра можно добраться за 15-20 минут. Предлагаем апартаменты площадью 34,7 м² расположенные на 7-ом этаже. Планировка включает в себя одну комнату и один совмещенный санузел. Вид на парки \"Долина реки Химки\" и \"Покровское-Стрешнево\". Апартаменты без отделки. Проект расположен в окружении четырёх парков. В шаговой доступности обустроенная набережная Москвы-реки с пляжем, зонами отдыха и экопарком, площадью 14 гектаров, оборудованным детскими и спортивными площадками и сетью прогулочных дорожек. Любители активного отдыха по достоинству оценят крупный спортивный кластер столицы: стадион Лукойл Арена, теннисный центр, Чкалов арена. А Дворец спорта с бассейном и секциями по хоккею, танцам и фигурному катанию будет построен в ближайшее время. Дополняет инфраструктуру центр спортивной медицины, где можно восстановить силы и поддерживать здоровье. В общеобразовательную инфраструктуру включены 8 детских садов и 5 школ с разными специализациями. На первых этажах апарт-комплекса уже работает ритейл: кафе MaxBakery, ВкусВилл и супермаркет Дикси. Жителям доступны пункты выдачи OZON, WB и Яндекс.Маркет, аптека Горздрав, мебельные и интерьерные магазины, а также салоны красоты. Для семей с малышами работает центр развития Мама, я плыву!. Комплекс из четырех корпусов объединяет просторный двор без автомобилей с детскими и спортивными площадками, уютными зонами отдыха и прогулочными аллеями. За безопасность отвечают система видеонаблюдения и контроль доступа. Входные группы выполнены в стильной концепции с консьерж-сервисом 24/7 и уютным комьюнити-пространством для встреч ваших гостей. Бесшумные скоростные лифты с прямым доступом из подземного паркинга обеспечивают комфорт и удобство в любое время года. Для хранения колясок, спортивного инвентаря и сезонных вещей предусмотрены кладовые помещения на -1 этаже. Условия покупки: - Показ в день обращения - Ключи в день сделки - Быстрый выход на сделку: поможем со сбором документов и согласованием ипотеки (при необходимости)"
+            - generic [ref=f7e2394]:
+              - generic [ref=f7e2395]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/335351753/?context=4.eDKYR8SxHUA.am5J4OxFoj9iVy7dIKSrodhfBM-KsIEHwUQbfOgfH-oJHmN3gpKuyDhZrpJ5yFFF-FYTtm4BsqJsCQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e2399]:
+                  - generic [ref=f7e2403]:
+                    - generic [ref=f7e2405]:
+                      - generic [ref=f7e2406]: Риелтор
+                      - generic [ref=f7e2407]: ID 136397856
+                    - generic [ref=f7e2409]: Документы проверены
+                  - generic [ref=f7e2416]:
+                    - link "Посмотреть все объекты" [ref=f7e2417]:
+                      - /url: /cat.php?id_user=136397856&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 985 391-38-..." [ref=f7e2419]
+                    - button "Написать" [ref=f7e2423]
+                - generic [ref=f7e2427]:
+                  - button [ref=f7e2432]
+                  - button [ref=f7e2437]
+              - generic [ref=f7e2446]:
+                - generic [ref=f7e2447]:
+                  - generic [ref=f7e2448]: час назад
+                  - generic [ref=f7e2450]: сегодня, 11:49
+                - generic [ref=f7e2452]: Как опередить это объявление?
+      - article [ref=f7e2454]:
+        - generic [ref=f7e2455] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e2456]:
+            - /url: https://www.cian.ru/sale/flat/333813915/?context=4.sce2tbtRESA.7i6_o8AU2vNk9xB_GVUIPBMK6E3NlBk_KV0SWa-ejUu8bllmbWmvpZPix9I3zYL4V3ZQUt8gp9D-CQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e2459]:
+              - listitem [ref=f7e2460]
+              - listitem [ref=f7e2463]
+              - listitem [ref=f7e2466]
+              - listitem [ref=f7e2469]
+              - listitem [ref=f7e2472]
+              - listitem [ref=f7e2475]
+              - listitem [ref=f7e2478]
+              - listitem [ref=f7e2481]
+              - listitem [ref=f7e2484]
+              - listitem [ref=f7e2487]
+              - listitem [ref=f7e2490]
+              - listitem [ref=f7e2493]
+              - listitem [ref=f7e2496]
+              - listitem [ref=f7e2499]
+          - generic [ref=f7e2517]:
+            - generic [ref=f7e2519]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333813915/?context=4.sce2tbtRESA.7i6_o8AU2vNk9xB_GVUIPBMK6E3NlBk_KV0SWa-ejUu8bllmbWmvpZPix9I3zYL4V3ZQUt8gp9D-CQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 48,1 м², 7/17 этаж" [ref=f7e2522]:
+                - /url: https://www.cian.ru/sale/flat/333813915/?context=4.sce2tbtRESA.7i6_o8AU2vNk9xB_GVUIPBMK6E3NlBk_KV0SWa-ejUu8bllmbWmvpZPix9I3zYL4V3ZQUt8gp9D-CQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e2524]:
+                - link "ЖК «Скандинавия»" [ref=f7e2526]:
+                  - /url: https://zhk-skandinaviya-i.cian.ru/
+                - generic [ref=f7e2527]:
+                  - link "Потапово" [ref=f7e2528]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=538&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e2534]: ・4 минуты пешком
+                - generic [ref=f7e2535]:
+                  - link "Москва" [ref=f7e2536]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "НАО (Новомосковский)" [ref=f7e2537]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=325&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Потапово" [ref=f7e2538]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=538&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Сосенское поселение" [ref=f7e2539]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&location%5B0%5D=203233&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "проспект Куприна" [ref=f7e2540]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1233507
+                  - text: ","
+                  - link "3к4" [ref=f7e2541]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=13880717&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e2544]:
+                - generic [ref=f7e2545]: 18 600 000 ₽
+                - generic [ref=f7e2547]: 386 694 ₽/м²
+              - generic [ref=f7e2549]: "Арт. 143028760 Продается 2-комнатная квартира 48,1 м² на 7 этаже с остеклённой лоджией в ЖК \"Скандинавия\" (А101). Квартира с ключами!!! Черновая отделка Площадь: 48.1 м² общая, комнаты изолированные. Этаж: 7 (из 12) — тишина, чистый воздух, панорамный вид на зелёные дворы без машин. Лоджия: уже остеклена (профиль/стеклопакет по проекту) — готовое дополнительное пространство для кабинета, зоны отдыха или хранения. Не нужно тратиться на остекление! Состояние: черновая отделка от застройщика — выполнена стяжка, штукатурка, разведены трубы и электрика. Идеальный старт для ремонта по вашему проекту без переплат за чужой дизайн. Почему эта квартира — лучший выбор: 7-й этаж — не первый (нет сырости и шума), не последний (зимой теплее, летом комфортно). Отличная инсоляция, солнце весь день. Остеклённая лоджия — это уже вложенные деньги, вы получаете готовый бонусный метраж без лишних хлопот. Свободная планировка — несущих стен минимум, можно объединить кухню с гостиной или сделать гардеробную. Надёжный застройщик — А101, дом сдан ( Введен в эксплуатацию), все документы по ДДУ готовы к сделке (электронная регистрация, юрчистота). Инфраструктура ЖК: Закрытые дворы без авто (концепция \"двор без машин\"). Школа, детский сад, магазины и парк в шаговой доступности. Подземный паркинг (места в продаже). Удобный выезд на Киевское и Калужское шоссе. Почему черновая отделка — это плюс: Вы сами выбираете розетки, плитку, сантехнику и финишные материалы. Экономия по сравнению с готовыми \"дизайнерскими\" вариантами — до 12 млн рублей. Сделка: свободная продажа, 1 взрослый собственник Вишенка на торте: до станции метро Потопово - 4 минуты пешком. Звоните или пишите в чат — обо всем договоримся"
+            - generic [ref=f7e2552]:
+              - generic [ref=f7e2553]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333813915/?context=4.sce2tbtRESA.7i6_o8AU2vNk9xB_GVUIPBMK6E3NlBk_KV0SWa-ejUu8bllmbWmvpZPix9I3zYL4V3ZQUt8gp9D-CQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e2557]:
+                  - generic [ref=f7e2561]:
+                    - generic [ref=f7e2563]:
+                      - generic [ref=f7e2564]: Агентство недвижимости
+                      - link "Самолет Плюс Москва ЮГ" [ref=f7e2566]:
+                        - /url: https://cian.ru/company/12323908/
+                    - generic [ref=f7e2568]: Документы проверены
+                  - generic [ref=f7e2575]:
+                    - link "Посмотреть все объекты" [ref=f7e2576]:
+                      - /url: /cat.php?id_user=12323908&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 923 072-54-..." [ref=f7e2578]
+                    - button "Написать" [ref=f7e2582]
+                - generic [ref=f7e2586]:
+                  - button [ref=f7e2591]
+                  - button [ref=f7e2596]
+              - generic [ref=f7e2605]:
+                - generic [ref=f7e2606]:
+                  - generic [ref=f7e2607]: час назад
+                  - generic [ref=f7e2609]: сегодня, 11:50
+                - generic [ref=f7e2611]: Как опередить это объявление?
+      - article [ref=f7e2613]:
+        - generic [ref=f7e2614] [cursor=pointer]:
+          - link [ref=f7e2615]:
+            - /url: https://www.cian.ru/sale/flat/334594118/?context=4.y6K5CYMTKAE._4pMuiHHR5Finrxp7za5dJARuTMZC11psCnnq-3Q_GkmyjvaFMTbfvk_8U98345vjoNrlO5KuLfsJw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e2618]:
+              - listitem [ref=f7e2619]
+              - listitem [ref=f7e2622]
+              - listitem [ref=f7e2625]
+              - listitem [ref=f7e2628]
+              - listitem [ref=f7e2631]
+              - listitem [ref=f7e2634]
+              - listitem [ref=f7e2637]
+              - listitem [ref=f7e2640]
+              - listitem [ref=f7e2643]
+              - listitem [ref=f7e2646]
+              - listitem [ref=f7e2649]
+              - listitem [ref=f7e2652]
+              - listitem [ref=f7e2655]
+              - listitem [ref=f7e2658]
+              - listitem [ref=f7e2661]
+              - listitem [ref=f7e2664]
+              - listitem [ref=f7e2667]
+              - listitem [ref=f7e2670]
+              - listitem [ref=f7e2673]
+              - listitem [ref=f7e2676]
+              - listitem [ref=f7e2679]
+              - listitem [ref=f7e2682]
+              - listitem [ref=f7e2685]
+              - listitem [ref=f7e2688]
+          - generic [ref=f7e2691]:
+            - generic [ref=f7e2693]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334594118/?context=4.y6K5CYMTKAE._4pMuiHHR5Finrxp7za5dJARuTMZC11psCnnq-3Q_GkmyjvaFMTbfvk_8U98345vjoNrlO5KuLfsJw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "3-комн. квартира, 71,1 м², 7/16 этаж" [ref=f7e2696]:
+                - /url: https://www.cian.ru/sale/flat/334594118/?context=4.y6K5CYMTKAE._4pMuiHHR5Finrxp7za5dJARuTMZC11psCnnq-3Q_GkmyjvaFMTbfvk_8U98345vjoNrlO5KuLfsJw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e2698]:
+                - generic [ref=f7e2699]:
+                  - link "Бабушкинская" [ref=f7e2700]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=10&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e2706]: ・8 минут пешком
+                - generic [ref=f7e2707]:
+                  - link "Москва" [ref=f7e2708]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СВАО" [ref=f7e2709]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=6&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Бабушкинский" [ref=f7e2710]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=41&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Бабушкинская" [ref=f7e2711]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=10&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Ленская улица" [ref=f7e2712]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1352
+                  - text: ","
+                  - link "23" [ref=f7e2713]:
+                    - /url: https://www.cian.ru/dom/moskva-lenskaya-ulica-dom-23-1710803/
+              - generic [ref=f7e2716]:
+                - generic [ref=f7e2717]: 23 800 000 ₽
+                - generic [ref=f7e2719]: 334 740 ₽/м²
+              - generic [ref=f7e2721]: Продается просторная трехкомнатная квартира общей площадью 71.1 кв.м в панельном доме 1983 года постройки. Квартира располагается на 7 этаже 16-этажного здания. Жилая площадь составляет 45 кв.м, а кухня — 10 кв.м, что отлично подойдет для большой семьи. Высота потолков — 2.64 метра. Окна выходят во двор, поэтому в квартире всегда будет тихо и уютно. Квартира продается без ремонта, что дает вам возможность воплотить в жизнь любые дизайнерские идеи и создать свой уникальный интерьер. Планировка включает одну лоджию и отдельный санузел. В доме установлены два пассажирских и один грузовой лифт, а также есть мусоропровод, поэтому можно не беспокоиться о комфорте и удобстве. Дом расположен в районе с развитой инфраструктурой. В шаговой доступности находятся школы, детские сады и клиники, поэтому все необходимое для семьи будет под рукой. Вблизи есть разнообразные магазины для удобного шопинга. До метро Бабушкинская всего 6 минут пешком, что значительно облегчает поездки по городу. Приглашаем вас на просмотр квартиры, чтобы оценить все ее преимущества лично. Звоните и записывайтесь на удобное для вас время!
+            - generic [ref=f7e2724]:
+              - generic [ref=f7e2725]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334594118/?context=4.y6K5CYMTKAE._4pMuiHHR5Finrxp7za5dJARuTMZC11psCnnq-3Q_GkmyjvaFMTbfvk_8U98345vjoNrlO5KuLfsJw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e2729]:
+                  - generic [ref=f7e2736]:
+                    - generic [ref=f7e2738]:
+                      - generic [ref=f7e2739]: Риелтор
+                      - link "Ольга Фраткина" [ref=f7e2741]:
+                        - /url: https://cian.ru/agents/29802/
+                    - generic [ref=f7e2743]: Суперагент
+                  - generic [ref=f7e2752]:
+                    - button "+7 939 513-99-..." [ref=f7e2754]
+                    - button "Написать" [ref=f7e2758]
+                - generic [ref=f7e2762]:
+                  - button [ref=f7e2767]
+                  - button [ref=f7e2772]
+              - generic [ref=f7e2782]:
+                - generic [ref=f7e2783]: вчера
+                - generic [ref=f7e2785]: вчера, 19:26
+      - article [ref=f7e2791]:
+        - generic [ref=f7e2792] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e2793]:
+            - /url: https://www.cian.ru/sale/flat/334577330/?context=4.E_AYghL8uRo.vHf5u1ZwnUvZOd6Jfvtt0jnXqn5mjf-a0v4j2uwS3PIcG_SREZVvKjhlO080pVDbJAJbrkGqoVTmOg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e2796]:
+              - listitem [ref=f7e2797]
+              - listitem [ref=f7e2800]
+              - listitem [ref=f7e2803]
+              - listitem [ref=f7e2806]
+              - listitem [ref=f7e2809]
+              - listitem [ref=f7e2812]
+              - listitem [ref=f7e2815]
+              - listitem [ref=f7e2818]
+              - listitem [ref=f7e2821]
+              - listitem [ref=f7e2824]
+              - listitem [ref=f7e2827]
+              - listitem [ref=f7e2830]
+              - listitem [ref=f7e2833]
+              - listitem [ref=f7e2836]
+              - listitem [ref=f7e2839]
+              - listitem [ref=f7e2842]
+          - generic [ref=f7e2860]:
+            - generic [ref=f7e2862]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334577330/?context=4.E_AYghL8uRo.vHf5u1ZwnUvZOd6Jfvtt0jnXqn5mjf-a0v4j2uwS3PIcG_SREZVvKjhlO080pVDbJAJbrkGqoVTmOg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 46 м², 3/10 этаж" [ref=f7e2865]:
+                - /url: https://www.cian.ru/sale/flat/334577330/?context=4.E_AYghL8uRo.vHf5u1ZwnUvZOd6Jfvtt0jnXqn5mjf-a0v4j2uwS3PIcG_SREZVvKjhlO080pVDbJAJbrkGqoVTmOg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e2867]:
+                - generic [ref=f7e2868]:
+                  - link "Октябрьское поле" [ref=f7e2869]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=81&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e2875]: ・20 минут пешком
+                - generic [ref=f7e2876]:
+                  - link "Москва" [ref=f7e2877]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "САО" [ref=f7e2878]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=5&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Сокол" [ref=f7e2879]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=35&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Сокол" [ref=f7e2880]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=116&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Малый Песчаный переулок" [ref=f7e2881]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1807
+                  - text: ","
+                  - link "8" [ref=f7e2882]:
+                    - /url: https://www.cian.ru/dom/moskva-malyy-peschanyy-pereulok-dom-8-1724198/
+              - generic [ref=f7e2885]:
+                - generic [ref=f7e2886]: 23 700 000 ₽
+                - generic [ref=f7e2888]: 515 217 ₽/м²
+              - generic [ref=f7e2890]: "Уникальное предложение в одном из лучших районов Москвы!!! В доме был произведен капремонт в 2020г!!!! Строительством и проектированием дома занимался Минмонтажспецстрой!!! Квартира в очень очень зеленом районе, в 7-ми минутах от метро Сокол. Один собственник, полная стоимость в договоре. Рядом много прекрасных мест для прогулок, Сиреневый сад Л. А. Колесникова. Это не просто парк, а результат труда селекционера Леонида Колесникова: он вывел множество сортов сирени, и сейчас здесь можно в полной мере насладиться цветением. Посёлок художников. В 1920-х годах здесь появился кооперативный посёлок — воплощение идеи \"города-сада\" социолога Эбенезера Говарда. Улицы назвали в честь художников (Сурикова, Врубеля, Поленова), и сам район стали называть посёлком художников. Здесь можно увидеть оригинальную планировку улиц с изгибами и переменной шириной, дома по индивидуальным проектам (например, работы братьев Весниных, вдохновлённых вологодскими избами и сибирскими сторожевыми башнями). На территории работает музей посёлка Сокол. В районе развита транспортная инфраструктура, есть выезд на Ленинградский проспект, Ленинградское шоссе, Волоколамское шоссе и Третье транспортное кольцо. Поблизости расположены медицинские учреждения, включая ГКБ им. С. П. Боткина. Перепланировок не было, высота потолков 2.6м, стандартные дверные проемы, квартира без мебели."
+            - generic [ref=f7e2893]:
+              - generic [ref=f7e2894]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334577330/?context=4.E_AYghL8uRo.vHf5u1ZwnUvZOd6Jfvtt0jnXqn5mjf-a0v4j2uwS3PIcG_SREZVvKjhlO080pVDbJAJbrkGqoVTmOg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e2898]:
+                  - generic [ref=f7e2902]:
+                    - generic [ref=f7e2904]:
+                      - generic [ref=f7e2905]: Агентство недвижимости
+                      - link "Акрополь" [ref=f7e2907]:
+                        - /url: https://cian.ru/company/17817/
+                    - generic [ref=f7e2909]: Суперагент
+                  - generic [ref=f7e2918]:
+                    - link "Посмотреть все объекты" [ref=f7e2919]:
+                      - /url: /cat.php?id_user=17817&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 923 079-15-..." [ref=f7e2921]
+                    - button "Написать" [ref=f7e2925]
+                - generic [ref=f7e2929]:
+                  - button [ref=f7e2934]
+                  - button [ref=f7e2939]
+              - generic [ref=f7e2949]:
+                - generic [ref=f7e2950]: вчера
+                - generic [ref=f7e2952]: вчера, 13:37
+      - article [ref=f7e2955]:
+        - generic [ref=f7e2956] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e2957]:
+            - /url: https://www.cian.ru/sale/flat/334377990/?context=4.Ph99Z6-wB14.sZ0ZLEZhEqxeAMAStO4Zz30DBONl-sCIfe0R7ZUoStTM1roexIP2R2S6v65A9WbPMu5pXVWH0bfUKw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e2960]:
+              - listitem [ref=f7e2961]
+              - listitem [ref=f7e2964]
+              - listitem [ref=f7e2967]
+              - listitem [ref=f7e2970]
+              - listitem [ref=f7e2973]
+              - listitem [ref=f7e2976]
+              - listitem [ref=f7e2979]
+              - listitem [ref=f7e2982]
+              - listitem [ref=f7e2985]
+              - listitem [ref=f7e2988]
+              - listitem [ref=f7e2991]
+              - listitem [ref=f7e2994]
+              - listitem [ref=f7e2997]
+              - listitem [ref=f7e3000]
+              - listitem [ref=f7e3003]
+              - listitem [ref=f7e3006]
+              - listitem [ref=f7e3009]
+              - listitem [ref=f7e3012]
+          - generic [ref=f7e3030]:
+            - generic [ref=f7e3032]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334377990/?context=4.Ph99Z6-wB14.sZ0ZLEZhEqxeAMAStO4Zz30DBONl-sCIfe0R7ZUoStTM1roexIP2R2S6v65A9WbPMu5pXVWH0bfUKw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 42,7 м², 15/17 этаж" [ref=f7e3035]:
+                - /url: https://www.cian.ru/sale/flat/334377990/?context=4.Ph99Z6-wB14.sZ0ZLEZhEqxeAMAStO4Zz30DBONl-sCIfe0R7ZUoStTM1roexIP2R2S6v65A9WbPMu5pXVWH0bfUKw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e3037]: Сделка на Циане
+              - generic [ref=f7e3046]:
+                - generic [ref=f7e3047]:
+                  - link "Ватутинки" [ref=f7e3048]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=551&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e3054]: ・13 минут пешком
+                - generic [ref=f7e3055]:
+                  - link "Москва" [ref=f7e3056]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "НАО (Новомосковский)" [ref=f7e3057]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=325&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Ватутинки" [ref=f7e3058]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=551&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Генерала Пилипенко" [ref=f7e3059]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=3240481
+                  - text: ","
+                  - link "1к3" [ref=f7e3060]:
+                    - /url: https://www.cian.ru/dom/moskva-ulica-generala-pilipenko-dom-1k3-13248761/
+              - generic [ref=f7e3063]:
+                - generic [ref=f7e3064]: 12 000 000 ₽
+                - generic [ref=f7e3066]: 281 030 ₽/м²
+              - generic [ref=f7e3068]: "Продаётся 2-комнатная квартира с панорамным видом на лес и Московской пропиской в ЖК \"Кленовые Аллеи\". ПРЕИМУЩЕСТВА КВАРТИРЫ: Этаж и вид: — 15-й этаж — много естественного света в течение всего дня; — окна выходят на восток и юг; — живописная панорама на лесной массив на несколько километров; — вид на просторный внутренний двор с детской площадкой и подземным паркингом. Площадь и состояние: — общая площадь 42,7 кв. м + лоджия 4 кв. м; — текущее состояние — \"без отделки\". Функциональная планировка — комфортно как паре, так и семье с ребёнком: — просторная кухня-гостиная 20 кв. м с возможностью зонирования — поместится большая современная кухня с максимальным набором техники и полноценная гостевая зона; — спальня 12 кв. м с выходом на остеклённую лоджию 4 кв. м — можно организовать дополнительное пространство для работы, отдыха и хранения; — вместительная гардеробная; — просторный санузел 4 кв. м. Здесь вы реализуете все свои идеи и сделаете ремонт для себя. ПРЕИМУЩЕСТВА КОМПЛЕКСА: — ЖК \"Кленовые Аллеи\" расположен в экологически чистом районе Новой Москвы — Новые Ватутинки, рядом с Троицком; — на территории комплекса сформирована вся необходимая инфраструктура: современная школа, в соседнем дворе детский сад, магазины, аптеки, современные дворовые территории по концепции \"двор без машин\"; — в шаговой доступности: поликлиника, ТЦ \"Лайнер\", фитнес-клубы, сетевые магазины и точки питания, салоны красоты, кафе и рестораны, парки \"Природный\" и \"Спортивный\", где предусмотрено всё для комфортного отдыха (велодорожки, спортивные площадки, тренажёры, мангальные зоны и барбекю). ТРАНСПОРТНАЯ ДОСТУПНОСТЬ: — на автомобиле удобный выезд на Калужское шоссе, до МКАД — 20 минут; — от ЖК \"Кленовые Аллеи\" легко добраться до четырёх станций метро, прямо у комплекса — остановка \"Кленовые Аллеи\" на Калужском шоссе; — метро \"Тёплый Стан\" (Калужско-Рижская линия) — 30 минут: идут 5 экспресс-маршрутов (Е141, Е142, Е143, Е144, Е148) с интервалом 8 минут, а также автобусы 521 и 101; — метро \"Ольховая\" (Сокольническая линия) — 25 минут на автобусе 513 или 515; — метро \"Коммунарка\" (Троицкая линия) — 30 минут на автобусе 515; — метро \"Корниловская\" (Троицкая линия) — 28 минут на автобусе 101; — в 2029 году в 10 минутах пешком откроется новая станция метро Троицкой линии \"Кедровая\" — дорога станет ещё комфортнее. О ДОКУМЕНТАХ: — один собственник, без обременений; — никто не зарегистрирован; — полная стоимость в договоре купли-продажи; — готовы к оперативному выходу на сделку; — Московская прописка. Выбирая сейчас, вы приобретаете комфортную для проживания квартиру с высоким инвестиционным потенциалом. Приглашаем на просмотр! Предоставляем услуги по одобрению ипотеки."
+            - generic [ref=f7e3071]:
+              - generic [ref=f7e3072]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334377990/?context=4.Ph99Z6-wB14.sZ0ZLEZhEqxeAMAStO4Zz30DBONl-sCIfe0R7ZUoStTM1roexIP2R2S6v65A9WbPMu5pXVWH0bfUKw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3076]:
+                  - generic [ref=f7e3080]:
+                    - generic [ref=f7e3082]:
+                      - generic [ref=f7e3083]: Агентство недвижимости
+                      - link "Парадайс" [ref=f7e3085]:
+                        - /url: https://cian.ru/company/9679252/
+                    - generic [ref=f7e3087]: Суперагент
+                  - generic [ref=f7e3096]:
+                    - link "Посмотреть все объекты" [ref=f7e3097]:
+                      - /url: /cat.php?id_user=9679252&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 915 417-53-..." [ref=f7e3099]
+                    - button "Написать" [ref=f7e3103]
+                - generic [ref=f7e3107]:
+                  - button [ref=f7e3112]
+                  - button [ref=f7e3117]
+              - generic [ref=f7e3127]:
+                - generic [ref=f7e3128]: вчера
+                - generic [ref=f7e3130]: вчера, 13:55
+      - article [ref=f7e3133]:
+        - generic [ref=f7e3134] [cursor=pointer]:
+          - link [ref=f7e3135]:
+            - /url: https://www.cian.ru/sale/flat/333922075/?context=4.7Pm4Dv7wudk.26-t2ElXvq5CzKE6itpErcR1ouV88HeUAvXO-ag_aTwQp4Ugi-ikKapVSsBohj8bVBBcyUtmJzTcyw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e3138]:
+              - listitem [ref=f7e3139]
+              - listitem [ref=f7e3142]
+              - listitem [ref=f7e3145]
+              - listitem [ref=f7e3148]
+              - listitem [ref=f7e3151]
+              - listitem [ref=f7e3154]
+              - listitem [ref=f7e3157]
+              - listitem [ref=f7e3160]
+              - listitem [ref=f7e3163]
+              - listitem [ref=f7e3166]
+              - listitem [ref=f7e3169]
+              - listitem [ref=f7e3172]
+              - listitem [ref=f7e3175]
+              - listitem [ref=f7e3178]
+              - listitem [ref=f7e3181]
+              - listitem [ref=f7e3184]
+              - listitem [ref=f7e3187]
+              - listitem [ref=f7e3190]
+              - listitem [ref=f7e3193]
+              - listitem [ref=f7e3196]
+              - listitem [ref=f7e3199]
+              - listitem [ref=f7e3202]
+              - listitem [ref=f7e3205]
+          - generic [ref=f7e3208]:
+            - generic [ref=f7e3210]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333922075/?context=4.7Pm4Dv7wudk.26-t2ElXvq5CzKE6itpErcR1ouV88HeUAvXO-ag_aTwQp4Ugi-ikKapVSsBohj8bVBBcyUtmJzTcyw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 54,1 м², 9/14 этаж" [ref=f7e3213]:
+                - /url: https://www.cian.ru/sale/flat/333922075/?context=4.7Pm4Dv7wudk.26-t2ElXvq5CzKE6itpErcR1ouV88HeUAvXO-ag_aTwQp4Ugi-ikKapVSsBohj8bVBBcyUtmJzTcyw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e3215]:
+                - generic [ref=f7e3216]:
+                  - link "Алексеевская" [ref=f7e3217]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=5&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e3223]: ・4 минуты пешком
+                - generic [ref=f7e3224]:
+                  - link "Москва" [ref=f7e3225]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СВАО" [ref=f7e3226]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=6&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Останкинский" [ref=f7e3227]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=48&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Алексеевская" [ref=f7e3228]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=5&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "проспект Мира" [ref=f7e3229]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1488
+                  - text: ","
+                  - link "91К1" [ref=f7e3230]:
+                    - /url: https://www.cian.ru/dom/moskva-prospekt-mira-dom-91k1-47899/
+              - generic [ref=f7e3233]:
+                - generic [ref=f7e3234]: 22 490 000 ₽
+                - generic [ref=f7e3236]: 415 712 ₽/м²
+              - generic [ref=f7e3238]: "2-комнатная квартира 54,1 м² у метро Алексеевская с панорамным видом Главное преимущество квартиры — сочетание локации, высокого этажа, света и красивого вида. Из окон открывается панорамный вид на Москву: видны современные высотки, а в ясную погоду — Москва-Сити. Южная сторона обеспечивает много естественного света, а вечером можно любоваться красивыми закатами При этом окна ориентированы во двор, поэтому квартира находится в стороне от непосредственного потока проспекта Мира. Перед окнами — зелёная территория и сложившаяся городская застройка. О квартире • 54,1 м² • 2 комнаты • 9 этаж из 14 • угловая квартира • большая лоджия • раздельный санузел • полноценная ванная комната • высокие потолки — 2,7 м • окна во двор • солнечная южная сторона • пассажирский и грузовой лифты • собственность - наследство по закону Квартира под ремонт, что позволяет полностью создать пространство под себя — без необходимости переплачивать за чужой ремонт и переделывать готовый интерьер. О доме Добротный кирпичный дом в исторически сложившемся и полностью обжитом районе Москвы. На первом этаже дома расположена коммерческая инфраструктура: магазины, банки, кафе и другие сервисы — всё необходимое находится буквально рядом с домом. В настоящее время проводится замена лифтов — новое оборудование уже завезено. Локация Одно из главных достоинств объекта — расположение. Метро Алексеевская — в пешей доступности. Рядом ВДНХ и парк. Вокруг — магазины, торговые центры, кафе, рестораны, банки и вся необходимая инфраструктура. Удобная транспортная развязка, быстрый выезд на проспект Мира и близость к Третьему транспортному кольцу. Район активно развивается: рядом появляются современные жилые комплексы, поэтому здесь интересно сочетаются атмосфера исторической Москвы и современная городская среда. В итоге Это вариант для тех, кто хочет купить не просто 54 м², а квартиру в сильной московской локации: метро + ВДНХ + кирпичный дом + 9 этаж + южная сторона + большая лоджия + окна во двор + панорамный вид на Москву. Сделайте ремонт полностью под себя — и получите современное городское пространство с красивым видом и отличной транспортной доступностью."
+            - generic [ref=f7e3241]:
+              - generic [ref=f7e3242]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333922075/?context=4.7Pm4Dv7wudk.26-t2ElXvq5CzKE6itpErcR1ouV88HeUAvXO-ag_aTwQp4Ugi-ikKapVSsBohj8bVBBcyUtmJzTcyw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3246]:
+                  - generic [ref=f7e3253]:
+                    - generic [ref=f7e3255]:
+                      - generic [ref=f7e3256]: Риелтор
+                      - generic [ref=f7e3257]: ID 111062899
+                    - generic [ref=f7e3259]: Документы проверены
+                  - generic [ref=f7e3266]:
+                    - button "+7 980 650-99-..." [ref=f7e3268]
+                    - button "Написать" [ref=f7e3272]
+                - generic [ref=f7e3276]:
+                  - button [ref=f7e3281]
+                  - button [ref=f7e3286]
+              - generic [ref=f7e3296]:
+                - generic [ref=f7e3297]: два дня назад
+                - generic [ref=f7e3299]: 31 окт, 17:27
+      - article [ref=f7e3302]:
+        - generic [ref=f7e3303] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e3304]:
+            - /url: https://www.cian.ru/sale/flat/333215194/?context=4.1zlpQ3qJdyI.HzxLEUglY3slv3KndVgr6sdwfj3rCgspQH9LE_4IPRJmvp-QVzGgvg8QOBvnr_KlXj-E08lCy_QXww&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e3307]:
+              - listitem [ref=f7e3308]
+              - listitem [ref=f7e3311]
+              - listitem [ref=f7e3314]
+              - listitem [ref=f7e3317]
+              - listitem [ref=f7e3320]
+              - listitem [ref=f7e3323]
+              - listitem [ref=f7e3326]
+              - listitem [ref=f7e3329]
+              - listitem [ref=f7e3332]
+              - listitem [ref=f7e3335]
+              - listitem [ref=f7e3338]
+              - listitem [ref=f7e3341]
+          - generic [ref=f7e3363]:
+            - generic [ref=f7e3365]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333215194/?context=4.1zlpQ3qJdyI.HzxLEUglY3slv3KndVgr6sdwfj3rCgspQH9LE_4IPRJmvp-QVzGgvg8QOBvnr_KlXj-E08lCy_QXww&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "3к у метро, под Ваш ремонт 3-комн. квартира, 58,5 м², 7/9 этаж" [ref=f7e3368]:
+                - /url: https://www.cian.ru/sale/flat/333215194/?context=4.1zlpQ3qJdyI.HzxLEUglY3slv3KndVgr6sdwfj3rCgspQH9LE_4IPRJmvp-QVzGgvg8QOBvnr_KlXj-E08lCy_QXww&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3369]: 3к у метро, под Ваш ремонт
+                - generic [ref=f7e3370]: 3-комн. квартира, 58,5 м², 7/9 этаж
+              - generic [ref=f7e3372]:
+                - generic [ref=f7e3373]:
+                  - link "Печатники" [ref=f7e3374]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=92&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e3380]: ・3 минуты пешком
+                - generic [ref=f7e3381]:
+                  - link "Москва" [ref=f7e3382]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮВАО" [ref=f7e3383]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=8&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Печатники" [ref=f7e3384]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=80&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Печатники" [ref=f7e3385]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=92&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Шоссейная улица" [ref=f7e3386]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=147
+                  - text: ","
+                  - link "2к2" [ref=f7e3387]:
+                    - /url: https://www.cian.ru/dom/moskva-shosseynaya-ulica-dom-2k2-1738689/
+              - generic [ref=f7e3390]:
+                - generic [ref=f7e3391]: 22 000 000 ₽
+                - generic [ref=f7e3393]: 376 068 ₽/м²
+              - generic [ref=f7e3395]: "Номер лота: 106042. Продается трехкомнатная квартира (58,5 кв. м) в одной минуте ходьбы от станции метро \"Печатники\". О квартире: - планировка с залом и двумя изолированными спальнями, с окнами на разные стороны света; - квартира под ремонт — это идеальный \"чистый холст\" для тех, кто не готов переплачивать за чужие дизайнерские решения; - здесь Вы сами определяете границы: превратить зал в просторную зону для семейных ужинов или разделить пространство. Ключевые характеристики: - седьмой этаж обеспечивает оптимальный уровень естественного света и избавляет от дорожной пыли; - лоджия — идеальное место для утреннего кофе или домашнего мини-сада; - отсутствие отделки позволяет заложить в бюджет только те материалы, которые прослужат десятилетия, создав жилье с высокой добавленной стоимостью. - окна в квартире уже заменены на качественные немецкие ПВХ, что позволяет сократить расходы на установку новых. Удобства и состояние дома: - выполнен капитальный ремонт дома; - в подъезде чисто и опрятно; - новая дверь и домофон в подъезде; - рабочий мусоропровод; - лифты заменены на современные; - есть пандус для колясок; Инфраструктура: Станция метро \"Печатники\" — через дорогу, что превращает любую поездку по Москве в предсказуемый и короткий маршрут. Станция D2 \"Печатники\" — в пешей доступности. Удобный выезд на МСД. В пяти минутах ходьбы находится парк \"Печатники\" с благоустроенной набережной Москвы-реки, это готовые пешеходные маршруты для вечерних прогулок с семьей или пробежек по утрам. В шаговой доступности находятся две школы и несколько детских садов. Магазины, банки, аптеки — в шаговой доступности. Локация объекта работает на ваш комфорт и капитализацию жилья. Документы: Объект готов к оперативной сделке. Продажа прямая. Возможен как быстрый расчет наличными, так и использование ипотечных средств. Звоните прямо сейчас, чтобы записаться на просмотр!"
+            - generic [ref=f7e3398]:
+              - generic [ref=f7e3399]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333215194/?context=4.1zlpQ3qJdyI.HzxLEUglY3slv3KndVgr6sdwfj3rCgspQH9LE_4IPRJmvp-QVzGgvg8QOBvnr_KlXj-E08lCy_QXww&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3403]:
+                  - generic [ref=f7e3407]:
+                    - generic [ref=f7e3409]:
+                      - generic [ref=f7e3410]: Агентство недвижимости
+                      - link "Homeapp" [ref=f7e3412]:
+                        - /url: https://cian.ru/company/11048289/
+                    - generic [ref=f7e3414]: Суперагент
+                  - generic [ref=f7e3423]:
+                    - link "Посмотреть все объекты" [ref=f7e3424]:
+                      - /url: /cat.php?id_user=11048289&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 985 870-50-..." [ref=f7e3426]
+                    - button "Написать" [ref=f7e3430]
+                - generic [ref=f7e3434]:
+                  - button [ref=f7e3439]
+                  - button [ref=f7e3444]
+              - generic [ref=f7e3454]:
+                - generic [ref=f7e3455]: 12 часов назад
+                - generic [ref=f7e3457]: сегодня, 00:55
+      - article [ref=f7e3461]:
+        - generic [ref=f7e3462] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e3463]:
+            - /url: https://www.cian.ru/sale/flat/334710451/?context=4.q3JeDbVcLZg.vJ2Oi4dpcfq9n7PTumEDa-wuO8H1h1nmWuVjFRGajJKQtY3YP1YGw2Sf-ddzaibyNp4yRAqJ0Tx1aQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e3466]:
+              - listitem [ref=f7e3467]
+              - listitem [ref=f7e3470]
+              - listitem [ref=f7e3473]
+              - listitem [ref=f7e3476]
+              - listitem [ref=f7e3479]
+              - listitem [ref=f7e3482]
+              - listitem [ref=f7e3485]
+              - listitem [ref=f7e3488]
+              - listitem [ref=f7e3491]
+              - listitem [ref=f7e3494]
+              - listitem [ref=f7e3497]
+              - listitem [ref=f7e3500]
+              - listitem [ref=f7e3503]
+              - listitem [ref=f7e3506]
+              - listitem [ref=f7e3509]
+              - listitem [ref=f7e3512]
+              - listitem [ref=f7e3515]
+              - listitem [ref=f7e3518]
+              - listitem [ref=f7e3521]
+              - listitem [ref=f7e3524]
+              - listitem [ref=f7e3527]
+              - listitem [ref=f7e3530]
+              - listitem [ref=f7e3533]
+              - listitem [ref=f7e3536]
+              - listitem [ref=f7e3539]
+              - listitem [ref=f7e3542]
+              - listitem [ref=f7e3545]
+              - listitem [ref=f7e3548]
+              - listitem [ref=f7e3551]
+              - listitem [ref=f7e3554]
+              - listitem [ref=f7e3557]
+              - listitem [ref=f7e3560]
+          - generic [ref=f7e3582]:
+            - generic [ref=f7e3584]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334710451/?context=4.q3JeDbVcLZg.vJ2Oi4dpcfq9n7PTumEDa-wuO8H1h1nmWuVjFRGajJKQtY3YP1YGw2Sf-ddzaibyNp4yRAqJ0Tx1aQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 41 м², 17/28 этаж" [ref=f7e3587]:
+                - /url: https://www.cian.ru/sale/flat/334710451/?context=4.q3JeDbVcLZg.vJ2Oi4dpcfq9n7PTumEDa-wuO8H1h1nmWuVjFRGajJKQtY3YP1YGw2Sf-ddzaibyNp4yRAqJ0Tx1aQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e3589]: Сделка на Циане
+              - generic [ref=f7e3598]:
+                - link "ЖК «Твелв»" [ref=f7e3600]:
+                  - /url: https://zhk-twelve-i.cian.ru/
+                - generic [ref=f7e3601]:
+                  - link "Нагорная" [ref=f7e3602]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=74&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e3608]: ・8 минут пешком
+                - generic [ref=f7e3609]:
+                  - link "Москва" [ref=f7e3610]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮАО" [ref=f7e3611]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=9&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Нагорный" [ref=f7e3612]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=93&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Нагорная" [ref=f7e3613]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=74&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Электролитный проезд" [ref=f7e3614]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=2480
+                  - text: ","
+                  - link "6" [ref=f7e3615]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=2077918&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e3618]:
+                - generic [ref=f7e3619]: 24 990 000 ₽
+                - generic [ref=f7e3621]: 609 512 ₽/м²
+              - generic [ref=f7e3623]: "BAШЕМУ BНИMАНИЮ ПРЕДЛАГАЕТСЯ ЭКСКЛЮЗИВ: Отличная 2-Евро KВAРТИРА нa 17-м этаже, корпус 3, в НОВОМ ЖК \"Твелв\" (застройщик ТЕКТА ГРУПП). Проект сдан в 2026 гoду. KBAPTИРА общей площaдью 41 м2 ( кухня-гостиная 16.5 м2, спальня 14.4 м2) идeaльнo пoдoйдeт для вашeй спoкойной и кoмфoртной жизни! Два oкна нa тиxую cтoрoну во двоp и с видом на западную закатную часть Москвы. Отделка квaртиpы - без стен в бетоне (от застройщика). Высота потолка - 3 м. Окна - Rehau. ВЕЛИКОЛЕПНАЯ и УЮТНАЯ зеленая территория комплекса. Двор облагорожен тротуарной плиткой, обустроен разными зонами отдыха и игровыми площадками для детей! ПАРКОВКА в подземном паркинге или в крытом наземном паркинге в 4 минутах от дома. ЭТОТ объект будет служить ОТЛИЧНЫМ местом как для жизни, так и для увеличения КАПИТАЛА в качестве инвестиции или арендного актива! КОМФОРТНАЯ и РАЗВИТАЯ локация со станцией метро Нагорная (6 мин. пешком), быстрый выезд на Варшавское шоссе и Севастопольский просп.! До Кремля 15 мин. на авто! Пешком можно прогуляться до Коробковского сада! ДОКУМЕНТЫ: - 1 Собственник - Основание ДДУ - от 2024 года - Быстрый выход на сделку и полная стоимость в ДКП - ЗВОНИТЕ, приходите на ПРОСМОТР данного предложения! С уважением, Агент Александр!"
+            - generic [ref=f7e3626]:
+              - generic [ref=f7e3627]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334710451/?context=4.q3JeDbVcLZg.vJ2Oi4dpcfq9n7PTumEDa-wuO8H1h1nmWuVjFRGajJKQtY3YP1YGw2Sf-ddzaibyNp4yRAqJ0Tx1aQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3631]:
+                  - generic [ref=f7e3635]:
+                    - generic [ref=f7e3637]:
+                      - generic [ref=f7e3638]: Агентство недвижимости
+                      - link "безФильтров" [ref=f7e3640]:
+                        - /url: https://cian.ru/company/78275286/
+                    - generic [ref=f7e3642]: Суперагент
+                  - generic [ref=f7e3651]:
+                    - link "Посмотреть все объекты" [ref=f7e3652]:
+                      - /url: /cat.php?id_user=78275286&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 985 731-23-..." [ref=f7e3654]
+                    - button "Написать" [ref=f7e3658]
+                - generic [ref=f7e3662]:
+                  - button [ref=f7e3667]
+                  - button [ref=f7e3672]
+              - generic [ref=f7e3682]:
+                - generic [ref=f7e3683]: 10 часов назад
+                - generic [ref=f7e3685]: сегодня, 03:02
+      - article [ref=f7e3690]:
+        - generic [ref=f7e3691] [cursor=pointer]:
+          - link [ref=f7e3692]:
+            - /url: https://www.cian.ru/sale/flat/335345419/?context=4.tHpBxxERNm4.NVo6bCGw7QKO6LTAFDyJT4AigWGBc2vHmYAd8LM1VRwv9KCEjBFl-HsmAke-Fl-mDJluV5Ljcel79g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e3695]:
+              - listitem [ref=f7e3696]
+              - listitem [ref=f7e3699]
+              - listitem [ref=f7e3702]
+              - listitem [ref=f7e3705]
+              - listitem [ref=f7e3708]
+              - listitem [ref=f7e3711]
+              - listitem [ref=f7e3714]
+              - listitem [ref=f7e3717]
+              - listitem [ref=f7e3720]
+              - listitem [ref=f7e3723]
+              - listitem [ref=f7e3726]
+              - listitem [ref=f7e3729]
+              - listitem [ref=f7e3732]
+              - listitem [ref=f7e3735]
+              - listitem [ref=f7e3738]
+              - listitem [ref=f7e3741]
+          - generic [ref=f7e3744]:
+            - generic [ref=f7e3746]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/335345419/?context=4.tHpBxxERNm4.NVo6bCGw7QKO6LTAFDyJT4AigWGBc2vHmYAd8LM1VRwv9KCEjBFl-HsmAke-Fl-mDJluV5Ljcel79g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. квартира, 55,1 м², 8/9 этаж" [ref=f7e3749]:
+                - /url: https://www.cian.ru/sale/flat/335345419/?context=4.tHpBxxERNm4.NVo6bCGw7QKO6LTAFDyJT4AigWGBc2vHmYAd8LM1VRwv9KCEjBFl-HsmAke-Fl-mDJluV5Ljcel79g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e3751]: С мебелью
+              - generic [ref=f7e3762]:
+                - generic [ref=f7e3763]:
+                  - link "Алексеевская" [ref=f7e3764]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=5&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e3770]: ・2 минуты пешком
+                - generic [ref=f7e3771]:
+                  - link "Москва" [ref=f7e3772]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СВАО" [ref=f7e3773]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=6&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Алексеевский" [ref=f7e3774]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=39&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Алексеевская" [ref=f7e3775]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=5&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "проспект Мира" [ref=f7e3776]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1488
+                  - text: ","
+                  - link "112" [ref=f7e3777]:
+                    - /url: https://www.cian.ru/dom/moskva-prospekt-mira-dom-112-47965/
+              - generic [ref=f7e3780]:
+                - generic [ref=f7e3781]: 24 245 000 ₽
+                - generic [ref=f7e3783]: 440 018 ₽/м²
+              - generic [ref=f7e3785]: Вашему вниманию квартира с высокими потолками и хрустальными люстрами в пешей доступности до метро Алексеевская. 1 собственник, полная стоимость в договоре. Квартира под ремонт с большими светлыми комнатами в настоящей Сталинке 1960 года постройки. Железобетонные перекрытия обеспечивают дому долговечность. Кирпичные стены - защиту от звукоизоляции, холода зимой, а летом обеспечат прохладу. 1 минута до метро - экономия вашего времени на дорогу. Родная лепнина на потолке, настоящий паркет и высокие потолки - это пространство для творчества, воплощения идей в фасадном доме на исторической трассе проспекта Мира (который до 1957 года носил название 1-й Мещанской улицы, Большой Алексеевской и части Ярославского шоссе) В доме работают различные магазины, в том числе Азбука вкуса, гастроном, магазин Kuchenland. В пешей доступности аптеки, кафе и рестораны. Звоните и записывайтесь на просмотр!
+            - generic [ref=f7e3788]:
+              - generic [ref=f7e3789]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/335345419/?context=4.tHpBxxERNm4.NVo6bCGw7QKO6LTAFDyJT4AigWGBc2vHmYAd8LM1VRwv9KCEjBFl-HsmAke-Fl-mDJluV5Ljcel79g&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3793]:
+                  - generic [ref=f7e3798]:
+                    - generic [ref=f7e3800]:
+                      - generic [ref=f7e3801]: Агентство недвижимости
+                      - link "ESTORY" [ref=f7e3803]:
+                        - /url: https://cian.ru/company/60427531/
+                    - generic [ref=f7e3805]: Суперагент
+                  - generic [ref=f7e3814]:
+                    - button "+7 932 214-81-..." [ref=f7e3816]
+                    - button "Написать" [ref=f7e3820]
+                - generic [ref=f7e3824]:
+                  - button [ref=f7e3829]
+                  - button [ref=f7e3834]
+              - generic [ref=f7e3844]:
+                - generic [ref=f7e3845]: шесть дней назад
+                - generic [ref=f7e3847]: 27 окт, 21:29
+      - article [ref=f7e3850]:
+        - generic [ref=f7e3851] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e3852]:
+            - /url: https://www.cian.ru/sale/flat/334674438/?context=4.pydd8FFpbj8.HADIKfNXJZKuK_iy0gojGVXX2YF-O-xMwgcbuFq1Mu0Uv3WWDFrm6_MF3qwRAeHCittEpVhvUYy8Gw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e3855]:
+              - listitem [ref=f7e3856]
+              - listitem [ref=f7e3859]
+              - listitem [ref=f7e3862]
+              - listitem [ref=f7e3865]
+              - listitem [ref=f7e3868]
+              - listitem [ref=f7e3871]
+              - listitem [ref=f7e3874]
+              - listitem [ref=f7e3877]
+              - listitem [ref=f7e3880]
+              - listitem [ref=f7e3883]
+              - listitem [ref=f7e3886]
+              - listitem [ref=f7e3889]
+              - listitem [ref=f7e3892]
+              - listitem [ref=f7e3895]
+              - listitem [ref=f7e3898]
+              - listitem [ref=f7e3901]
+              - listitem [ref=f7e3904]
+              - listitem [ref=f7e3907]
+              - listitem [ref=f7e3910]
+              - listitem [ref=f7e3913]
+          - generic [ref=f7e3931]:
+            - generic [ref=f7e3933]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334674438/?context=4.pydd8FFpbj8.HADIKfNXJZKuK_iy0gojGVXX2YF-O-xMwgcbuFq1Mu0Uv3WWDFrm6_MF3qwRAeHCittEpVhvUYy8Gw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Квартира в зеленом районе 1-комн. квартира, 38 м², 1/17 этаж" [ref=f7e3936]:
+                - /url: https://www.cian.ru/sale/flat/334674438/?context=4.pydd8FFpbj8.HADIKfNXJZKuK_iy0gojGVXX2YF-O-xMwgcbuFq1Mu0Uv3WWDFrm6_MF3qwRAeHCittEpVhvUYy8Gw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3937]: Квартира в зеленом районе
+                - generic [ref=f7e3938]: 1-комн. квартира, 38 м², 1/17 этаж
+              - generic [ref=f7e3942]:
+                - generic [ref=f7e3943]: Сделка на Циане
+                - generic [ref=f7e3949]: Хорошая цена
+              - generic [ref=f7e3952]:
+                - generic [ref=f7e3953]:
+                  - link "Улица Горчакова" [ref=f7e3954]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=136&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e3960]: ・18 минут пешком
+                - generic [ref=f7e3961]:
+                  - link "Москва" [ref=f7e3962]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮЗАО" [ref=f7e3963]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=10&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Южное Бутово" [ref=f7e3964]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=110&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Улица Скобелевская" [ref=f7e3965]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=138&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Веневская улица" [ref=f7e3966]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=2912
+                  - text: ","
+                  - link "19" [ref=f7e3967]:
+                    - /url: https://www.cian.ru/dom/moskva-venevskaya-ulica-dom-19-1693334/
+              - generic [ref=f7e3970]:
+                - generic [ref=f7e3971]: 12 500 000 ₽
+                - generic [ref=f7e3973]: 328 947 ₽/м²
+              - generic [ref=f7e3975]: "Предлагается к продаже светлая, теплая однокомнатная квартира на 1-м этаже 17-этажного дома. О квартире: Общая площадь: 38кв. м. Жилая: 18,9 кв. м. Кухня: 9,2 кв. м. Санузел: совмещенный. Состояние: требуется ремонт. Окна выходят в тихий зеленый двор. О районе и инфраструктуре: Южное Бутово (ЮЗАО) — один из самых зеленых и экологически чистых районов столицы. Транспорт: всего 10 минут пешком до четырех станций метро: \"Бульвар Адмирала Ушакова\", \"Улица Скобелевская\", \"Улица Горчакова\" и \"Бунинская аллея\". До МКАД — 5 минут на автомобиле. Для жизни: в 1015 минутах пешком — 9 школ, 11 детских садов, взрослая и детская поликлиники, супермаркеты \"Пятерочка\", \"Магнит\", \"ВкусВилл\" и крупный ТЦ. Рядом благоустроенный парк и Черневский пруд. Условия сделки: 2 взрослых собственника. Свободная продажа, никто не прописан. Быстрый выход на сделку, подходит под ипотеку любого банка. Полная стоимость в договоре."
+            - generic [ref=f7e3978]:
+              - generic [ref=f7e3979]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334674438/?context=4.pydd8FFpbj8.HADIKfNXJZKuK_iy0gojGVXX2YF-O-xMwgcbuFq1Mu0Uv3WWDFrm6_MF3qwRAeHCittEpVhvUYy8Gw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e3983]:
+                  - generic [ref=f7e3987]:
+                    - generic [ref=f7e3989]:
+                      - generic [ref=f7e3990]: Агентство недвижимости
+                      - link "Кремлёвские Ключи" [ref=f7e3992]:
+                        - /url: https://cian.ru/company/32261/
+                    - generic [ref=f7e3994]: Суперагент
+                  - generic [ref=f7e4003]:
+                    - link "Посмотреть все объекты" [ref=f7e4004]:
+                      - /url: /cat.php?id_user=32261&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 968 483-42-..." [ref=f7e4006]
+                    - button "Написать" [ref=f7e4010]
+                - generic [ref=f7e4014]:
+                  - button [ref=f7e4019]
+                  - button [ref=f7e4024]
+              - generic [ref=f7e4034]:
+                - generic [ref=f7e4035]: вчера
+                - generic [ref=f7e4037]: вчера, 15:25
+      - article [ref=f7e4040]:
+        - generic [ref=f7e4041] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e4042]:
+            - /url: https://www.cian.ru/sale/flat/334292873/?context=4.Bc0MhpjPk4Q.qnumlfWTCNb12ceVJ1gv4UUq-XcxVG_OTrk2KwR26T9bP2mMG3cTRvDf_Gplbwm1SM7uuNMxNWyaVA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e4045]:
+              - listitem [ref=f7e4046]
+              - listitem [ref=f7e4049]
+              - listitem [ref=f7e4052]
+              - listitem [ref=f7e4055]
+              - listitem [ref=f7e4058]
+              - listitem [ref=f7e4061]
+              - listitem [ref=f7e4064]
+              - listitem [ref=f7e4067]
+              - listitem [ref=f7e4070]
+              - listitem [ref=f7e4073]
+              - listitem [ref=f7e4076]
+              - listitem [ref=f7e4079]
+              - listitem [ref=f7e4082]
+              - listitem [ref=f7e4085]
+              - listitem [ref=f7e4088]
+              - listitem [ref=f7e4091]
+              - listitem [ref=f7e4094]
+              - listitem [ref=f7e4097]
+              - listitem [ref=f7e4100]
+          - generic [ref=f7e4118]:
+            - generic [ref=f7e4120]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334292873/?context=4.Bc0MhpjPk4Q.qnumlfWTCNb12ceVJ1gv4UUq-XcxVG_OTrk2KwR26T9bP2mMG3cTRvDf_Gplbwm1SM7uuNMxNWyaVA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "1-комн. квартира, 34,9 м², 2/12 этаж" [ref=f7e4123]:
+                - /url: https://www.cian.ru/sale/flat/334292873/?context=4.Bc0MhpjPk4Q.qnumlfWTCNb12ceVJ1gv4UUq-XcxVG_OTrk2KwR26T9bP2mMG3cTRvDf_Gplbwm1SM7uuNMxNWyaVA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e4127]:
+                - generic [ref=f7e4128]: Сделка на Циане
+                - generic [ref=f7e4134]: Хорошая цена
+                - generic [ref=f7e4137]: С мебелью
+              - generic [ref=f7e4145]:
+                - generic [ref=f7e4146]:
+                  - link "Зюзино" [ref=f7e4147]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=389&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e4153]: ・5 минут пешком
+                - generic [ref=f7e4154]:
+                  - link "Москва" [ref=f7e4155]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮЗАО" [ref=f7e4156]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=10&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Зюзино" [ref=f7e4157]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=102&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Зюзино" [ref=f7e4158]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=389&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Перекопская улица" [ref=f7e4159]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1794
+                  - text: ","
+                  - link "11К1" [ref=f7e4160]:
+                    - /url: https://www.cian.ru/dom/moskva-perekopskaya-ulica-dom-11k1-61695/
+              - generic [ref=f7e4163]:
+                - generic [ref=f7e4164]: 14 300 000 ₽
+                - generic [ref=f7e4166]: 409 742 ₽/м²
+              - generic [ref=f7e4168]: "Один собственник, владеет с 2013 года, без обременений и долгов, полная стоимость в ДКП. Согласно плану в квартире: кухня 10 м2, комната 20 м2, прихожая и совмещенный санузел, без балкона. Рядом вся необходимая инфраструктура для жизни: школы, семейные клиники, детские сады, развивающие центры, фитнес, продуктовые сетевые магазины, рестораны, пункты выдачи Озон и ВБ. До метро Зюзино 6 минут."
+            - generic [ref=f7e4171]:
+              - generic [ref=f7e4172]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334292873/?context=4.Bc0MhpjPk4Q.qnumlfWTCNb12ceVJ1gv4UUq-XcxVG_OTrk2KwR26T9bP2mMG3cTRvDf_Gplbwm1SM7uuNMxNWyaVA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e4176]:
+                  - generic [ref=f7e4180]:
+                    - generic [ref=f7e4182]:
+                      - generic [ref=f7e4183]: Агентство недвижимости
+                      - link "ПЕЛЕ ГРУПП" [ref=f7e4185]:
+                        - /url: https://cian.ru/company/96035971/
+                    - generic [ref=f7e4187]: Суперагент
+                  - generic [ref=f7e4196]:
+                    - link "Посмотреть все объекты" [ref=f7e4197]:
+                      - /url: /cat.php?id_user=96035971&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 923 078-03-..." [ref=f7e4199]
+                    - button "Написать" [ref=f7e4203]
+                - generic [ref=f7e4207]:
+                  - button [ref=f7e4212]
+                  - button [ref=f7e4217]
+              - generic [ref=f7e4227]:
+                - generic [ref=f7e4228]: вчера
+                - generic [ref=f7e4230]: вчера, 16:42
+      - article [ref=f7e4234]:
+        - generic [ref=f7e4235] [cursor=pointer]:
+          - link [ref=f7e4236]:
+            - /url: https://www.cian.ru/sale/flat/334486825/?context=4.ZijnOFANkP4.z7-QShRhRwgORrbq8j1EtJCh_QDOMc_AYD4O2Wbfqma1prvlt4xZJ7pfNFdlGHZIkPBlXUZ35-s5Rg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e4239]:
+              - listitem [ref=f7e4240]
+              - listitem [ref=f7e4243]
+              - listitem [ref=f7e4246]
+              - listitem [ref=f7e4249]
+              - listitem [ref=f7e4252]
+              - listitem [ref=f7e4255]
+              - listitem [ref=f7e4258]
+              - listitem [ref=f7e4261]
+              - listitem [ref=f7e4264]
+          - generic [ref=f7e4267]:
+            - generic [ref=f7e4269]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/334486825/?context=4.ZijnOFANkP4.z7-QShRhRwgORrbq8j1EtJCh_QDOMc_AYD4O2Wbfqma1prvlt4xZJ7pfNFdlGHZIkPBlXUZ35-s5Rg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "3-комн. квартира, 58,4 м², 4/9 этаж" [ref=f7e4272]:
+                - /url: https://www.cian.ru/sale/flat/334486825/?context=4.ZijnOFANkP4.z7-QShRhRwgORrbq8j1EtJCh_QDOMc_AYD4O2Wbfqma1prvlt4xZJ7pfNFdlGHZIkPBlXUZ35-s5Rg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e4276]:
+                - generic [ref=f7e4277]: С мебелью
+                - generic [ref=f7e4285]: Только на Циан
+              - generic [ref=f7e4291]:
+                - generic [ref=f7e4292]:
+                  - link "Петровско-Разумовская" [ref=f7e4293]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=91&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e4299]: ・7 минут пешком
+                - generic [ref=f7e4300]:
+                  - link "Москва" [ref=f7e4301]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "САО" [ref=f7e4302]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=5&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Тимирязевский" [ref=f7e4303]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=36&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Петровско-Разумовская" [ref=f7e4304]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=91&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Дмитровское шоссе" [ref=f7e4305]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=228
+                  - text: ","
+                  - link "29К1" [ref=f7e4306]:
+                    - /url: https://www.cian.ru/dom/moskva-dmitrovskoe-shosse-dom-29k1-44293/
+              - generic [ref=f7e4309]:
+                - generic [ref=f7e4310]: 20 500 000 ₽
+                - generic [ref=f7e4312]: 351 027 ₽/м²
+              - generic [ref=f7e4314]: "Предлагается квартира в панельном доме, рядом с Тимирязевским парком и метро. Площадь квартиры: 58,4 м Комнаты:19,8-12,6-11,7 м. Окна квартиры выходят на две стороны. Имеется балкон. Квартира находилась только в одной семье, свободная продажа. Подъезд в хорошем, чистом состоянии. вся инфраструктура в пешей доступности. Показы по договоренности."
+            - generic [ref=f7e4317]:
+              - generic [ref=f7e4318]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/334486825/?context=4.ZijnOFANkP4.z7-QShRhRwgORrbq8j1EtJCh_QDOMc_AYD4O2Wbfqma1prvlt4xZJ7pfNFdlGHZIkPBlXUZ35-s5Rg&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e4322]:
+                  - generic [ref=f7e4326]:
+                    - generic [ref=f7e4328]:
+                      - generic [ref=f7e4329]: Агентство недвижимости
+                      - link "Immo" [ref=f7e4331]:
+                        - /url: https://cian.ru/company/74025/
+                    - generic [ref=f7e4333]: Суперагент
+                  - generic [ref=f7e4342]:
+                    - button "+7 986 314-34-..." [ref=f7e4344]
+                    - button "Написать" [ref=f7e4348]
+                - generic [ref=f7e4352]:
+                  - button [ref=f7e4357]
+                  - button [ref=f7e4362]
+              - generic [ref=f7e4372]:
+                - generic [ref=f7e4373]: 12 часов назад
+                - generic [ref=f7e4375]: сегодня, 00:32
+      - article [ref=f7e4378]:
+        - generic [ref=f7e4379] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e4380]:
+            - /url: https://www.cian.ru/sale/flat/333860519/?context=4.P7clfxa_GFI.9dXSE968QPex-F4igN_zI1mZAzyDBnc2pgtkZC6_9Upn97hSHZss1WF0kITUouXgbfGFZ4tTKowZ9w&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e4383]:
+              - listitem [ref=f7e4384]
+              - listitem [ref=f7e4387]
+              - listitem [ref=f7e4390]
+              - listitem [ref=f7e4393]
+              - listitem [ref=f7e4396]
+              - listitem [ref=f7e4399]
+              - listitem [ref=f7e4402]
+              - listitem [ref=f7e4405]
+              - listitem [ref=f7e4408]
+              - listitem [ref=f7e4411]
+              - listitem [ref=f7e4414]
+              - listitem [ref=f7e4417]
+              - listitem [ref=f7e4420]
+              - listitem [ref=f7e4423]
+              - listitem [ref=f7e4426]
+              - listitem [ref=f7e4429]
+              - listitem [ref=f7e4432]
+              - listitem [ref=f7e4435]
+              - listitem [ref=f7e4438]
+              - listitem [ref=f7e4441]
+              - listitem [ref=f7e4444]
+              - listitem [ref=f7e4447]
+              - listitem [ref=f7e4450]
+              - listitem [ref=f7e4453]
+              - listitem [ref=f7e4456]
+              - listitem [ref=f7e4459]
+              - listitem [ref=f7e4462]
+              - listitem [ref=f7e4465]
+              - listitem [ref=f7e4468]
+              - listitem [ref=f7e4471]
+              - listitem [ref=f7e4474]
+              - listitem [ref=f7e4477]
+              - listitem [ref=f7e4480]
+              - listitem [ref=f7e4483]
+              - listitem [ref=f7e4486]
+              - listitem [ref=f7e4489]
+              - listitem [ref=f7e4492]
+              - listitem [ref=f7e4495]
+              - listitem [ref=f7e4498]
+              - listitem [ref=f7e4501]
+              - listitem [ref=f7e4504]
+              - listitem [ref=f7e4507]
+              - listitem [ref=f7e4510]
+              - listitem [ref=f7e4513]
+              - listitem [ref=f7e4516]
+              - listitem [ref=f7e4519]
+              - listitem [ref=f7e4522]
+              - listitem [ref=f7e4525]
+              - listitem [ref=f7e4528]
+              - listitem [ref=f7e4531]
+          - generic [ref=f7e4549]:
+            - generic [ref=f7e4551]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333860519/?context=4.P7clfxa_GFI.9dXSE968QPex-F4igN_zI1mZAzyDBnc2pgtkZC6_9Upn97hSHZss1WF0kITUouXgbfGFZ4tTKowZ9w&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Студия, 29,6 м², 17/20 этаж" [ref=f7e4554]:
+                - /url: https://www.cian.ru/sale/flat/333860519/?context=4.P7clfxa_GFI.9dXSE968QPex-F4igN_zI1mZAzyDBnc2pgtkZC6_9Upn97hSHZss1WF0kITUouXgbfGFZ4tTKowZ9w&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e4558]:
+                - generic [ref=f7e4559]: Хорошая цена
+                - generic [ref=f7e4562]: Только на Циан
+                - generic [ref=f7e4568]: Проверено в Росреестре
+              - generic [ref=f7e4571]:
+                - link "ЖК «Остров»" [ref=f7e4573]:
+                  - /url: https://zhk-ostrov-i.cian.ru/
+                - generic [ref=f7e4574]:
+                  - link "Терехово" [ref=f7e4575]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=396&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e4581]: ・3 минуты пешком
+                - generic [ref=f7e4582]:
+                  - link "Москва" [ref=f7e4583]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "СЗАО" [ref=f7e4584]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=1&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Хорошево-Мневники" [ref=f7e4585]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=130&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Терехово" [ref=f7e4586]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=396&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Нижние Мневники" [ref=f7e4587]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=1594
+                  - text: ","
+                  - link "12" [ref=f7e4588]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=1814236&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e4591]:
+                - generic [ref=f7e4592]: 20 000 000 ₽
+                - generic [ref=f7e4594]: 675 676 ₽/м²
+              - generic [ref=f7e4596]: "Продается уютная студия с балконом в новом современном доме по адресу: Москва, улица Нижние Мнёвники, 12. Общая площадь квартиры составляет 29.6 кв. м, расположена она на 17 этаже монолитного здания, построенного в 2025 году. Высокие потолки 3 метра создают ощущение простора и света. До станции метро \"Терехово\" всего 3 минуты пешком, что делает местоположение очень удобным для городской жизни. Квартира представляет собой студию без ремонта, что позволяет вам воплотить все свои дизайнерские идеи и создать пространство, которое будет полностью соответствовать вашим предпочтениям. В квартире имеется лоджия, которая добавляет дополнительное пространство для отдыха или хранения. Дом оборудован современными лифтами: один пассажирский и два грузовых, а также пандусами, что обеспечивает комфорт и доступность для всех жителей. Подземная парковка избавит вас от проблем с поиском места для автомобиля. Район предлагает все необходимое для комфортной жизни: рядом есть детские сады, школы, магазины и торговые центры. В шаговой доступности парки и зоны для прогулок, что особенно ценно для семей с детьми и любителей активного отдыха. Сделка купли-продажи квартиры оформляется по договору. Возможна покупка в ипотеку, все документы на руках, поэтому процесс покупки пройдет быстро и без лишних хлопот. Приглашаем вас на просмотр этой замечательной студии в удобное для вас время. Позвоните нам, чтобы записаться и задать любые интересующие вас вопросы. Ждем вас на осмотре!"
+            - generic [ref=f7e4599]:
+              - generic [ref=f7e4600]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333860519/?context=4.P7clfxa_GFI.9dXSE968QPex-F4igN_zI1mZAzyDBnc2pgtkZC6_9Upn97hSHZss1WF0kITUouXgbfGFZ4tTKowZ9w&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e4604]:
+                  - generic [ref=f7e4608]:
+                    - generic [ref=f7e4610]:
+                      - generic [ref=f7e4611]: Риелтор
+                      - link "Тамара Николаевна Кодзоева" [ref=f7e4613]:
+                        - /url: https://cian.ru/agents/332112/
+                    - generic [ref=f7e4615]: Суперагент
+                  - generic [ref=f7e4624]:
+                    - link "Посмотреть все объекты" [ref=f7e4625]:
+                      - /url: /cat.php?id_user=332112&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 915 353-71-..." [ref=f7e4627]
+                    - button "Написать" [ref=f7e4631]
+                - generic [ref=f7e4635]:
+                  - button [ref=f7e4640]
+                  - button [ref=f7e4645]
+              - generic [ref=f7e4655]:
+                - generic [ref=f7e4656]: неделю назад
+                - generic [ref=f7e4658]: 25 окт, 12:21
+      - article [ref=f7e4663]:
+        - generic [ref=f7e4664] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e4665]:
+            - /url: https://www.cian.ru/sale/flat/333023427/?context=4.mep6ot8SyE4.GlskCtpWZlq3ZXRmuamD2Cd9dW38iNZtwwcVR5SzXcAVzGR0iF88bNlXjmbK_H74mTJfmMyJpjymmA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e4668]:
+              - listitem [ref=f7e4669]
+              - listitem [ref=f7e4672]
+              - listitem [ref=f7e4675]
+              - listitem [ref=f7e4678]
+              - listitem [ref=f7e4681]
+              - listitem [ref=f7e4684]
+              - listitem [ref=f7e4687]
+              - listitem [ref=f7e4690]
+              - listitem [ref=f7e4693]
+              - listitem [ref=f7e4696]
+              - listitem [ref=f7e4699]
+              - listitem [ref=f7e4702]
+              - listitem [ref=f7e4705]
+              - listitem [ref=f7e4708]
+              - listitem [ref=f7e4711]
+              - listitem [ref=f7e4714]
+              - listitem [ref=f7e4717]
+              - listitem [ref=f7e4720]
+              - listitem [ref=f7e4723]
+              - listitem [ref=f7e4726]
+              - listitem [ref=f7e4729]
+              - listitem [ref=f7e4732]
+              - listitem [ref=f7e4735]
+              - listitem [ref=f7e4738]
+              - listitem [ref=f7e4741]
+              - listitem [ref=f7e4744]
+              - listitem [ref=f7e4747]
+              - listitem [ref=f7e4750]
+              - listitem [ref=f7e4753]
+              - listitem [ref=f7e4756]
+              - listitem [ref=f7e4759]
+              - listitem [ref=f7e4762]
+          - generic [ref=f7e4780]:
+            - generic [ref=f7e4782]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333023427/?context=4.mep6ot8SyE4.GlskCtpWZlq3ZXRmuamD2Cd9dW38iNZtwwcVR5SzXcAVzGR0iF88bNlXjmbK_H74mTJfmMyJpjymmA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Евро3к! Вайтбокс! 2-комн. квартира, 71,6 м², 25/25 этаж" [ref=f7e4785]:
+                - /url: https://www.cian.ru/sale/flat/333023427/?context=4.mep6ot8SyE4.GlskCtpWZlq3ZXRmuamD2Cd9dW38iNZtwwcVR5SzXcAVzGR0iF88bNlXjmbK_H74mTJfmMyJpjymmA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e4786]: Евро3к! Вайтбокс!
+                - generic [ref=f7e4787]: 2-комн. квартира, 71,6 м², 25/25 этаж
+              - generic [ref=f7e4791]:
+                - generic [ref=f7e4792]: Хорошая цена
+                - generic [ref=f7e4795]: Проверено в Росреестре
+              - generic [ref=f7e4798]:
+                - link "ЖК «Городские истории (Рассказовка)»" [ref=f7e4800]:
+                  - /url: https://zhk-gorodskie-istorii-rasskazovka-i.cian.ru/
+                - generic [ref=f7e4801]:
+                  - link "Рассказовка" [ref=f7e4802]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=367&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e4808]: ・3 минуты пешком
+                - generic [ref=f7e4809]:
+                  - link "Москва" [ref=f7e4810]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "НАО (Новомосковский)" [ref=f7e4811]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=325&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Рассказовка" [ref=f7e4812]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=367&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Внуковское поселение" [ref=f7e4813]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&location%5B0%5D=189142&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Анны Ахматовой" [ref=f7e4814]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=893086
+                  - text: ","
+                  - link "11к3" [ref=f7e4815]:
+                    - /url: https://www.cian.ru/dom/moskva-vnukovskoe-ulica-anny-ahmatovoy-dom-11k3-8961613/
+              - generic [ref=f7e4818]:
+                - generic [ref=f7e4819]: 22 900 000 ₽
+                - generic [ref=f7e4821]: 319 832 ₽/м²
+              - generic [ref=f7e4823]: "Продается большая 2-х комнатная квартира с отделкой вайтбокс! О КВАРТИРЕ: • Площадь: общая площадь 71,6 кв.м., • Функциональная планировка евро 3-х комнатная квартира: по желанию можно сделать большую кухню гостиную 25 кв.м. или зонировать пространство и добавить комнату. Санузел раздельный, также есть пространство под гардеробную или прачечную. • Вид из окна: квартира \"распашенка\", благодаря высокому этажу открываются прекрасные виды на Боровский парк и Ульяновский лесопарк • Ремонт: White Box — идеальный фон для вашего интерьера! Выполнены штукатурка стен и шлифовка наплывов бетона потолков, устройство стяжки пола, подводка электрической сети - до щитка в квартире с его установкой, разводка кабелей по квартире, выпуск электропроводки в санузле. Вам останутся приятные хлопоты по выбору финишного покрытия стен и пола. ТРАНСПОРТНАЯ ДОСТУПНОСТЬ: • Всего 1 минута пешком и вы уже у м. Рассказовка • Для автомобилистов удобный выезд на Боровское шоссе. ДОМ И ИНФРАСТРУКТУРА: • Монолитный дом комфорт-класса. • Современные минималистичные пространства лобби наполнены светом. Для отделки используются высококачественные материалы. • На первых этажах комплекса — коммерческие помещения: отделения банков, супермаркеты, кафе, пункты выдачи все под рукой для комфортной жизни. • Вокруг дома в пешей доступности парк Рассказовка, Боровский парк, Ульяновский лесопарк, парк Переделкино, Чоботовский лес. Активности на любой вкус бегать, кататься на велосипедах, тренироваться на открытом воздухе, отдыхать с детьми, гулять с собакой, отмечать с друзьями праздники на открытом воздухе. • Государственная школа и детский садик и ясли напротив дома • До городской взрослой и детской поликлиник 10-15 минут пешком • Для любителей и профессионалов горнолыжный склон Ново-Переделкино • Для шоппинга ТЦ Сказка рядом с м. Рассказовка, Аутлет Внуково 10 минут на автомобиле Свободная продажа. Ипотека возможна."
+            - generic [ref=f7e4826]:
+              - generic [ref=f7e4827]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333023427/?context=4.mep6ot8SyE4.GlskCtpWZlq3ZXRmuamD2Cd9dW38iNZtwwcVR5SzXcAVzGR0iF88bNlXjmbK_H74mTJfmMyJpjymmA&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e4831]:
+                  - generic [ref=f7e4835]:
+                    - generic [ref=f7e4837]:
+                      - generic [ref=f7e4838]: Агентство недвижимости
+                      - link "ФСК Агент" [ref=f7e4840]:
+                        - /url: https://cian.ru/company/86432482/
+                    - generic [ref=f7e4842]: Суперагент
+                  - generic [ref=f7e4851]:
+                    - link "Посмотреть все объекты" [ref=f7e4852]:
+                      - /url: /cat.php?id_user=86432482&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 923 078-55-..." [ref=f7e4854]
+                    - button "Написать" [ref=f7e4858]
+                - generic [ref=f7e4862]:
+                  - button [ref=f7e4867]
+                  - button [ref=f7e4872]
+              - generic [ref=f7e4882]:
+                - generic [ref=f7e4883]: неделю назад
+                - generic [ref=f7e4885]: 23 окт, 11:37
+      - article [ref=f7e4888]:
+        - generic [ref=f7e4889] [cursor=pointer]:
+          - link [ref=f7e4890]:
+            - /url: https://www.cian.ru/sale/flat/333560963/?context=4.-khk4m1oPL4.WyEZNCzAv7gmc5tPPad4g3sv_VR2M5OuPWfrMEm4LbYaDmg0XTLjLEuw0wRXAMiOPcF2UhVRcMQI5Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e4893]:
+              - listitem [ref=f7e4894]
+              - listitem [ref=f7e4897]
+              - listitem [ref=f7e4900]
+              - listitem [ref=f7e4903]
+              - listitem [ref=f7e4906]
+              - listitem [ref=f7e4909]
+              - listitem [ref=f7e4912]
+              - listitem [ref=f7e4915]
+              - listitem [ref=f7e4918]
+              - listitem [ref=f7e4921]
+              - listitem [ref=f7e4924]
+              - listitem [ref=f7e4927]
+              - listitem [ref=f7e4930]
+              - listitem [ref=f7e4933]
+              - listitem [ref=f7e4936]
+              - listitem [ref=f7e4939]
+              - listitem [ref=f7e4942]
+              - listitem [ref=f7e4945]
+              - listitem [ref=f7e4948]
+              - listitem [ref=f7e4951]
+              - listitem [ref=f7e4954]
+              - listitem [ref=f7e4957]
+              - listitem [ref=f7e4960]
+          - generic [ref=f7e4963]:
+            - generic [ref=f7e4965]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/333560963/?context=4.-khk4m1oPL4.WyEZNCzAv7gmc5tPPad4g3sv_VR2M5OuPWfrMEm4LbYaDmg0XTLjLEuw0wRXAMiOPcF2UhVRcMQI5Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "Классная двушка! Распашонка! 2-комн. квартира, 51,8 м², 7/12 этаж" [ref=f7e4968]:
+                - /url: https://www.cian.ru/sale/flat/333560963/?context=4.-khk4m1oPL4.WyEZNCzAv7gmc5tPPad4g3sv_VR2M5OuPWfrMEm4LbYaDmg0XTLjLEuw0wRXAMiOPcF2UhVRcMQI5Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e4969]: Классная двушка! Распашонка!
+                - generic [ref=f7e4970]: 2-комн. квартира, 51,8 м², 7/12 этаж
+              - generic [ref=f7e4974]:
+                - generic [ref=f7e4975]: Хорошая цена
+                - generic [ref=f7e4978]: С мебелью
+              - generic [ref=f7e4986]:
+                - generic [ref=f7e4987]:
+                  - link "Воронцовская" [ref=f7e4988]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=390&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e4994]: ・10 минут пешком
+                - generic [ref=f7e4995]:
+                  - link "Москва" [ref=f7e4996]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "ЮЗАО" [ref=f7e4997]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=10&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Обручевский" [ref=f7e4998]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=106&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Воронцовская" [ref=f7e4999]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=390&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "улица Академика Челомея" [ref=f7e5000]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1&street%5B0%5D=2395
+                  - text: ","
+                  - link "8К2" [ref=f7e5001]:
+                    - /url: https://www.cian.ru/dom/moskva-ulica-akademika-chelomeya-dom-8k2-18564/
+              - generic [ref=f7e5004]:
+                - generic [ref=f7e5005]: 24 000 000 ₽
+                - generic [ref=f7e5007]: 463 320 ₽/м²
+              - generic [ref=f7e5009]: "Цена снижена! Быстрый выход на сделку. Предлагается к продаже уютная двухкомнатная квартира общей площадью 52 кв. м на 7 этаже панельного дома. В квартире окна на две стороны — много естественного света и солнца в течение всего дня. Просторная кухня, две изолированные комнаты, широкий коридор. Две застеклённые лоджии — готовая зона для отдыха или вместительная система хранения. Район со всей необходимой инфраструктурой в пешей доступности: метро, школы, детские сады, взрослая и детская поликлиники, родильный дом, супермаркеты, аптеки, пекарни, остановки наземного транспорта во все районы города. Во дворе детские и спортивные площадки, тихие аллеи для прогулок. В шаговой доступности два парка для активного отдыха по выходным. Идеальный вариант для семьи с детьми или сдачи в аренду. Полностью готова к сделке. Один взрослый собственник, свободная продажа, полная стоимость в дкп. Звоните и записывайтесь на просмотр!"
+            - generic [ref=f7e5012]:
+              - generic [ref=f7e5013]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/333560963/?context=4.-khk4m1oPL4.WyEZNCzAv7gmc5tPPad4g3sv_VR2M5OuPWfrMEm4LbYaDmg0XTLjLEuw0wRXAMiOPcF2UhVRcMQI5Q&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e5017]:
+                  - generic [ref=f7e5024]:
+                    - generic [ref=f7e5026]:
+                      - generic [ref=f7e5027]: Риелтор
+                      - link "Ольга Рыжкова" [ref=f7e5029]:
+                        - /url: https://cian.ru/agents/284704/
+                    - generic [ref=f7e5031]: Суперагент
+                  - generic [ref=f7e5040]:
+                    - button "+7 986 801-25-..." [ref=f7e5042]
+                    - button "Написать" [ref=f7e5046]
+                - generic [ref=f7e5050]:
+                  - button [ref=f7e5055]
+                  - button [ref=f7e5060]
+              - generic [ref=f7e5070]:
+                - generic [ref=f7e5071]: вчера
+                - generic [ref=f7e5073]: вчера, 13:31
+      - article [ref=f7e5077]:
+        - generic [ref=f7e5078] [cursor=pointer]:
+          - link "Ещё фото" [ref=f7e5079]:
+            - /url: https://www.cian.ru/sale/flat/335378256/?context=4.nmHzOLJpdSQ.y1iq9EwF192QLEkYKLpaxRwyGMmyRw1KJ5W3nCLB_UnrtvnGSsiLrAg8EIQfEz4eIUEQc3_lDaneDw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+            - list [ref=f7e5082]:
+              - listitem [ref=f7e5083]
+              - listitem [ref=f7e5086]
+              - listitem [ref=f7e5089]
+              - listitem [ref=f7e5092]
+              - listitem [ref=f7e5095]
+              - listitem [ref=f7e5098]
+              - listitem [ref=f7e5101]
+              - listitem [ref=f7e5104]
+              - listitem [ref=f7e5107]
+              - listitem [ref=f7e5110]
+          - generic [ref=f7e5128]:
+            - generic [ref=f7e5130]:
+              - link:
+                - /url: https://www.cian.ru/sale/flat/335378256/?context=4.nmHzOLJpdSQ.y1iq9EwF192QLEkYKLpaxRwyGMmyRw1KJ5W3nCLB_UnrtvnGSsiLrAg8EIQfEz4eIUEQc3_lDaneDw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - link "2-комн. апартаменты, 38,3 м², 11/23 этаж" [ref=f7e5133]:
+                - /url: https://www.cian.ru/sale/flat/335378256/?context=4.nmHzOLJpdSQ.y1iq9EwF192QLEkYKLpaxRwyGMmyRw1KJ5W3nCLB_UnrtvnGSsiLrAg8EIQfEz4eIUEQc3_lDaneDw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+              - generic [ref=f7e5135]: Сделка на Циане
+              - generic [ref=f7e5144]:
+                - link "ЖК «Зорге 9»" [ref=f7e5146]:
+                  - /url: https://zhk-zorge-9-i.cian.ru/
+                - generic [ref=f7e5147]:
+                  - link "Полежаевская" [ref=f7e5148]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=97&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - generic [ref=f7e5154]: ・11 минут пешком
+                - generic [ref=f7e5155]:
+                  - link "Москва" [ref=f7e5156]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&region=1&repair%5B0%5D=1
+                  - text: ","
+                  - link "САО" [ref=f7e5157]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=5&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "р-н Хорошевский" [ref=f7e5158]:
+                    - /url: /cat.php?currency=2&deal_type=sale&district%5B0%5D=38&engine_version=2&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "м. Полежаевская" [ref=f7e5159]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&maxprice=25000000&metro%5B0%5D=97&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "Зорге 9 ЖК" [ref=f7e5160]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&location%5B0%5D=344874&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+                  - text: ","
+                  - link "9Ак6" [ref=f7e5161]:
+                    - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&house%5B0%5D=12955358&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&repair%5B0%5D=1
+              - generic [ref=f7e5164]:
+                - generic [ref=f7e5165]: 20 500 000 ₽
+                - generic [ref=f7e5167]: 535 248 ₽/м²
+              - generic [ref=f7e5169]: "Предлагаем вашему вниманию апартаменты в современном жилом комплексе \"Зорге 9\" в Москве, Хорошёвский район. Общая площадь составляет 38,4 кв. м, из них жилая 12 кв. м, а кухня 17 кв. м. Апартаменты расположены на 11-м этаже 23-этажного здания. Высокие потолки 3,05 метра добавляют простора и света. Апартаменты без ремонта, что позволяет вам воплотить свои дизайнерские идеи и создать уникальное пространство по своему вкусу. Здесь есть совмещенный санузел, окна выходят на улицу, что обеспечивает естественное освещение в течение всего дня. Жилой комплекс оснащен подземной парковкой, поэтому можно не беспокоиться о месте для автомобиля. В доме есть один пассажирский и два грузовых лифта, поэтому можно легко и быстро добраться до своей квартиры. Район предлагает отличную инфраструктуру: в пешей доступности находятся школы, детские сады, клиники и разнообразные магазины. До станции метро \"Полежаевская\" можно дойти всего за 11 минут, что удобно для тех, кто предпочитает общественный транспорт. Апартаменты готовы к продаже. Ждем вас на просмотр, чтобы вы могли лично оценить все преимущества этого предложения. Записывайтесь на удобное время и приезжайте!"
+            - generic [ref=f7e5172]:
+              - generic [ref=f7e5173]:
+                - link:
+                  - /url: https://www.cian.ru/sale/flat/335378256/?context=4.nmHzOLJpdSQ.y1iq9EwF192QLEkYKLpaxRwyGMmyRw1KJ5W3nCLB_UnrtvnGSsiLrAg8EIQfEz4eIUEQc3_lDaneDw&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5
+                - generic [ref=f7e5177]:
+                  - generic [ref=f7e5181]:
+                    - generic [ref=f7e5183]:
+                      - generic [ref=f7e5184]: Риелтор
+                      - link "Ирина Булычева" [ref=f7e5186]:
+                        - /url: https://cian.ru/agents/104516050/
+                    - generic [ref=f7e5188]: Суперагент
+                  - generic [ref=f7e5197]:
+                    - link "Посмотреть все объекты" [ref=f7e5198]:
+                      - /url: /cat.php?id_user=104516050&deal_type=sale&flat=yes&engine_version=2
+                    - button "+7 919 105-25-..." [ref=f7e5200]
+                    - button "Написать" [ref=f7e5204]
+                - generic [ref=f7e5208]:
+                  - button [ref=f7e5213]
+                  - button [ref=f7e5218]
+              - generic [ref=f7e5228]:
+                - generic [ref=f7e5229]: 10 часов назад
+                - generic [ref=f7e5231]: сегодня, 02:41
+    - generic [ref=f7e5233]:
+      - navigation [ref=f7e5235]:
+        - button "Назад" [disabled]
+        - list [ref=f7e5236]:
+          - listitem [ref=f7e5237]:
+            - button "1" [disabled]
+          - listitem [ref=f7e5238]:
+            - link "2" [ref=f7e5239] [cursor=pointer]:
+              - /url: https://www.cian.ru/cat.php?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&p=2&region=1&repair%5B0%5D=1
+          - listitem [ref=f7e5242]:
+            - link "3" [ref=f7e5243] [cursor=pointer]:
+              - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&region=1&repair%5B0%5D=1&p=3
+          - listitem [ref=f7e5246]:
+            - link "4" [ref=f7e5247] [cursor=pointer]:
+              - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&region=1&repair%5B0%5D=1&p=4
+          - listitem [ref=f7e5250]:
+            - link "5" [ref=f7e5251] [cursor=pointer]:
+              - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&region=1&repair%5B0%5D=1&p=5
+          - listitem [ref=f7e5254]:
+            - link "6" [ref=f7e5255] [cursor=pointer]:
+              - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&region=1&repair%5B0%5D=1&p=6
+          - listitem [ref=f7e5258]:
+            - link "..." [ref=f7e5259] [cursor=pointer]:
+              - /url: /cat.php?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&region=1&repair%5B0%5D=1&p=7
+        - link "Дальше" [ref=f7e5262] [cursor=pointer]:
+          - /url: https://www.cian.ru/cat.php?currency=2&deal_type=sale&engine_version=2&foot_min=15&maxprice=25000000&object_type%5B0%5D=1&offer_type=flat&only_foot=2&p=2&region=1&repair%5B0%5D=1
+      - generic [ref=f7e5265]:
+        - button "Сохранить файл Excel" [ref=f7e5266] [cursor=pointer]
+        - button "Распечатать объявления" [ref=f7e5271] [cursor=pointer]
+    - generic [ref=f7e5279]:
+      - generic [ref=f7e5280]: Помощь надёжных риелторов
+      - generic [ref=f7e5282]: Риелтор партнёр Циан поможет купить или продать любую недвижимость
+      - link "Оставить заявку" [ref=f7e5285] [cursor=pointer]:
+        - /url: /application-form/
+  - contentinfo [ref=f7e5294]:
+    - generic [ref=f7e5297]:
+      - list [ref=f7e5299]:
+        - listitem [ref=f7e5300]:
+          - link "Справочный центр" [ref=f7e5301] [cursor=pointer]:
+            - /url: https://hc.cian.ru/hc/ru
+        - listitem [ref=f7e5302]:
+          - link "Юридические документы" [ref=f7e5303] [cursor=pointer]:
+            - /url: https://www.cian.ru/legal-documents/pravila_polzovaniya_sajtom_cian_0/
+        - listitem [ref=f7e5304]:
+          - link "Поиск на карте" [ref=f7e5305] [cursor=pointer]:
+            - /url: https://www.cian.ru/map/
+        - listitem [ref=f7e5306]:
+          - link "Аукцион" [ref=f7e5307] [cursor=pointer]:
+            - /url: https://www.cian.ru/help/auction/
+        - listitem [ref=f7e5308]:
+          - link "Реклама Циана на ТВ" [ref=f7e5309] [cursor=pointer]:
+            - /url: https://www.cian.ru/tv/
+        - listitem [ref=f7e5310]:
+          - link "Программа «Суперагенты»" [ref=f7e5311] [cursor=pointer]:
+            - /url: https://support.cian.ru/ru/knowledge_base/article/5311/category/69/
+        - listitem [ref=f7e5312]:
+          - link "Тарифы и цены" [ref=f7e5313] [cursor=pointer]:
+            - /url: /price/?from=footer
+        - listitem [ref=f7e5314]:
+          - link "Реклама на сайте" [ref=f7e5315] [cursor=pointer]:
+            - /url: https://www.cian.ru/help/re/advert/
+        - listitem [ref=f7e5316]:
+          - link "Продвижение" [ref=f7e5317] [cursor=pointer]:
+            - /url: https://www.cian.ru/promo/adv/
+        - listitem [ref=f7e5318]:
+          - link "Помощь" [ref=f7e5319] [cursor=pointer]:
+            - /url: https://www.cian.ru/contacts/
+        - listitem [ref=f7e5320]:
+          - link "Ипотечный калькулятор" [ref=f7e5321] [cursor=pointer]:
+            - /url: https://www.cian.ru/ipoteka/calculator/
+        - listitem [ref=f7e5322]:
+          - link "Проверка недвижимости" [ref=f7e5323] [cursor=pointer]:
+            - /url: https://www.cian.ru/legal-check/?source=footer
+        - listitem [ref=f7e5324]:
+          - link "Карта сайта" [ref=f7e5325] [cursor=pointer]:
+            - /url: /sitemap/
+        - listitem [ref=f7e5326]:
+          - link "Карьера в Циане" [ref=f7e5327] [cursor=pointer]:
+            - /url: https://www.cian.ru/vacancies/
+        - listitem [ref=f7e5328]:
+          - link "Сайт для инвесторов" [ref=f7e5329] [cursor=pointer]:
+            - /url: https://ir.ciangroup.ru/
+      - generic [ref=f7e5331]:
+        - text: Циан — база проверенных объявлений о продаже и аренде жилой, загородной и коммерческой недвижимости. Онлайн-сервис №1 в России в категории «Недвижимость», по данным Similarweb на сентябрь 2023 г. Используя сервис, вы соглашаетесь с
+        - link "Правилами пользования сайтом Циан" [ref=f7e5332] [cursor=pointer]:
+          - /url: https://www.cian.ru/legal-documents/pravila_polzovaniya_sajtom_cian_0/
+        - text: . Оплачивая услуги, вы принимаете
+        - link "Лицензионное соглашение" [ref=f7e5333] [cursor=pointer]:
+          - /url: https://www.cian.ru/legal-documents/licenzionnoe_soglashenie_0/
+        - text: . С условиями обработки ваших персональных данных вы можете ознакомиться в
+        - link "Политике конфиденциальности" [ref=f7e5334] [cursor=pointer]:
+          - /url: https://www.cian.ru/legal-documents/politika_konfidencialnosti_0/
+        - text: ". ООО «Айриэлтор», email:"
+        - link "support@cian.ru" [ref=f7e5335] [cursor=pointer]:
+          - /url: mailto:support@cian.ru
+        - text: . На информационном ресурсе применяются
+        - link "Рекомендательные технологии" [ref=f7e5336] [cursor=pointer]:
+          - /url: https://www.cian.ru/legal-documents/pravila_primeneniya_rekomendatelnyx_texnologij_na_sajte_cian_0/
+        - text: .
+      - generic [ref=f7e5337]:
+        - link "Мобильная версия сайта" [ref=f7e5344] [cursor=pointer]:
+          - /url: /
+        - link "О приложении" [ref=f7e5346] [cursor=pointer]:
+          - /url: https://www.cian.ru/mobile-app/
+        - generic [ref=f7e5347]:
+          - link [ref=f7e5348] [cursor=pointer]:
+            - /url: https://cian-gp.onelink.me/v0bP/kqcg49a5
+          - link [ref=f7e5349] [cursor=pointer]:
+            - /url: https://cian-appstore.onelink.me/VnoK/pk9enmmo
+          - link [ref=f7e5350] [cursor=pointer]:
+            - /url: https://cian-rustore.onelink.me/LwRA/pf5906mu
+          - link [ref=f7e5351] [cursor=pointer]:
+            - /url: https://cianag.onelink.me/LxJS/zsa0ui3o
+        - generic [ref=f7e5352]: 0+

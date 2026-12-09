@@ -1,0 +1,5 @@
+[    2537ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.cian.ru/price-estimator/v1/check-access-to-admin-api/:0
+[    6059ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[    6060ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[    6071ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[   12667ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://widget-api.uxfeedback.ru/v6/widgets/5bacd42022bf0b48cece6012?uid=749e5030-d76f-11f1-88f3-71b0620eaa7e&uidType=old:0

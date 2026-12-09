@@ -1,0 +1,4 @@
+[    4910ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.cian.ru/price-estimator/v1/check-access-to-admin-api/:0
+[   14055ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[   14056ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[   14066ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0

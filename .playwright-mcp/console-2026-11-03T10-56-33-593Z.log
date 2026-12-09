@@ -1,0 +1,3 @@
+[    6308ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-serp/main.a2e71b188460e7cf.js:0
+[    9538ms] [WARNING] [AdFox] Unknown bundle banner.interscroller {bannerId: 16489926, campaignId: 3680707, placeId: 1401987, eventConfirmVisibility: https://yandex.ru/adfox/202100/event?ad-session-id…k&ybv=0.1307428&ylv=0.1307428&ytt=442003674365957, adLabel: false} @ https://static.cdn-cian.ru/frontend/frontend-serp/main.a2e71b188460e7cf.js:0
+[   13173ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://widget-api.uxfeedback.ru/v6/widgets/5bacd42022bf0b48cece6012?uid=749e5030-d76f-11f1-88f3-71b0620eaa7e&uidType=old:0

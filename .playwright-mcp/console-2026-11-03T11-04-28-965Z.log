@@ -1,0 +1,6 @@
+[    3414ms] [ERROR] Access to script at 'https://vk.com/js/api/videoplayer.js' from origin 'https://www.cian.ru' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.cian.ru/sale/flat/335351753/?context=4.eDKYR8SxHUA.am5J4OxFoj9iVy7dIKSrodhfBM-KsIEHwUQbfOgfH-oJHmN3gpKuyDhZrpJ5yFFF-FYTtm4BsqJsCQ&mlSearchSessionGuid=631ce8cbeff25781935fae7b62a9cfd5:0
+[    3414ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://vk.com/js/api/videoplayer.js:0
+[    3866ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.cian.ru/price-estimator/v1/check-access-to-admin-api/:0
+[   11829ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[   11830ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
+[   11838ms] [WARNING] [AdFox] Unknown bundle undefined undefined @ https://static.cdn-cian.ru/frontend/frontend-offer-card/chunk.a0f27a85db024c53.js:0
